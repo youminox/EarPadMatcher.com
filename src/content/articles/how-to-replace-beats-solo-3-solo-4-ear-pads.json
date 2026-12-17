@@ -1,0 +1,138 @@
+{
+  "id": 148,
+  "slug": "how-to-replace-beats-solo-3-solo-4-ear-pads",
+  "type": "informational",
+  "cluster": "apple-beats-cushions",
+  "title": "How to Replace Beats Solo 3 & Solo 4 Ear Pads",
+  "metaDescription": "Step-by-step guide to prying off cracked on-ear Beats Solo 3 and Solo 4 cushions, cleaning speaker baffle adhesive, and aligning the power-button notch.",
+  "primaryKeyword": "how to replace beats solo 3 solo 4 ear pads",
+  "secondaryKeywords": [
+    "beats solo 3 pad removal",
+    "solo 4 ear cushion swap",
+    "beats solo alignment notch",
+    "3m adhesive beats solo"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "3M Adhesive + Notch",
+  "directSnippetAnswer": "Beats Solo 3 and Solo 4 ear pads mount with a 3M adhesive ring rather than snap clips. Slide a plastic pry tool beneath the old plastic backing rim to peel the worn cushion off, swab residual glue from the baffle with isopropyl alcohol, dry-fit the right-cup power-button notch over the alignment pins, then peel the 3M liner and press firmly.",
+  "keyTakeaways": [
+    "Beats Solo 3 Wireless and Solo 4 share a ~74 × 66 mm on-ear baffle secured with factory 3M pressure-sensitive ring adhesive—not snap-in clips.",
+    "Prying above the rigid backing ring splits the foam from the card and leaves torn vinyl behind; always slide your pry tool flush against the speaker housing plate.",
+    "Both models rely on tiny alignment pins and a contoured lower notch on the right earcup to clear the power button and charging port.",
+    "Clean 90% isopropyl prep and 60 seconds of firm thumb pressure let fresh 3M acrylic tape bond permanently without edge lifting."
+  ],
+  "toc": [
+    {
+      "id": "beats-solo-mounting-anatomy",
+      "label": "Beats Solo 3 vs. Solo 4 Mounting Anatomy"
+    },
+    {
+      "id": "tools-and-prep",
+      "label": "Tools Needed & Pre-Removal Safety Check"
+    },
+    {
+      "id": "step-by-step-solo-swap",
+      "label": "Step-by-Step Removal, Cleaning & Notch Alignment"
+    },
+    {
+      "id": "curing-and-troubleshooting",
+      "label": "Curing the 3M Bond & Fixing Lifted Edges"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "beats-solo-mounting-anatomy",
+      "heading": "Beats Solo 3 vs. Solo 4 Mounting Anatomy",
+      "html": "<p>Before pulling on your worn cushions, verify which Beats mounting hardware sits under the foam. While the Apple-era Beats lineup shares similar rounded styling, Apple and Beats use two completely different attachment methods across the Solo and Studio families.</p><p>Unlike the snap-in plate covered in our <a href=\"/best-beats-solo-pro-replacement-ear-pads\">Beats Solo Pro replacement ear pads guide</a>, both the Beats Solo 3 Wireless and the newer USB-C Beats Solo 4 bond their compact on-ear pads directly onto a flat plastic baffle using a die-cut 3M double-sided adhesive ring:</p><table><thead><tr><th>Beats Model</th><th>Mounting Method</th><th>Approx. Pad Size</th><th>Key Alignment Feature</th></tr></thead><tbody><tr><td>Beats Solo 3 Wireless</td><td>3M ring adhesive on flat baffle</td><td>74 × 66 mm on-ear</td><td>Dual alignment pegs + lower power/Micro-USB notch</td></tr><tr><td>Beats Solo 4</td><td>3M ring adhesive on flat baffle</td><td>74 × 66 mm on-ear</td><td>Alignment guide + lower USB-C/button contour notch</td></tr><tr><td>Beats Solo Pro</td><td>Rigid snap-in clip frame</td><td>75 × 67 mm on-ear</td><td>Plastic tabs (not adhesive-mounted)</td></tr><tr><td>Beats Studio 3 / Studio Pro</td><td>3M adhesive over-ear plate</td><td>92 × 74 mm over-ear</td><td>Wider oval baffle (see Studio pad guide)</td></tr></tbody></table><p>If you own the larger over-ear models instead, jump straight to our <a href=\"/how-to-replace-beats-studio-3-studio-pro-ear-pads\">Beats Studio 3 and Studio Pro pad swap walkthrough</a> so you order the right plate footprint.</p>"
+    },
+    {
+      "id": "tools-and-prep",
+      "heading": "Tools Needed & Pre-Removal Safety Check",
+      "html": "<p>You do not need metal screwdrivers or specialized electronics gear for a Solo 3 or Solo 4 cushion swap—and in fact, metal blades easily gouge the soft matte plastic earcup rim. Gather these four workbench items first:</p><ul><li><strong>Plastic spudger or guitar pick:</strong> A thin nylon card slides cleanly underneath the factory backing plate without scratching the painted earcup shell.</li><li><strong>70% to 90% isopropyl alcohol + cotton swabs:</strong> Dissolves stubborn old 3M acrylic glue residue cleanly and flashes off in seconds without leaving oily film.</li><li><strong>Lint-free microfiber cloth:</strong> Wipes away stray foam crumbs without shedding fibers onto the exposed acoustic grille.</li><li><strong>Optional warm hairdryer:</strong> Ten seconds of gentle warm air softens hardened five-year-old adhesive so the old pad lifts in one clean piece.</li></ul><div class=\"pro-tip\"><strong>Technician Tip:</strong> Never spray isopropyl alcohol directly onto the exposed Beats baffle. Dampen a cotton swab lightly and wipe only the outer perimeter plastic track—liquid dripping through the center speaker perforations can spot or stiffen the driver diaphragm.</div>"
+    },
+    {
+      "id": "step-by-step-solo-swap",
+      "heading": "Step-by-Step Removal, Cleaning & Notch Alignment",
+      "html": "<p>Work on one earcup at a time so you can reference the untouched cup's seam angle and notch placement if you lose your bearings halfway through.</p><h3>Step 1: Warm &amp; Break the Old 3M Perimeter Seal</h3><p>If your factory cushions feel rock-hard, sweep a hairdryer on low heat around the pad seam for 10 seconds from six inches away. Slide a plastic pry tool flush between the hard plastic earcup housing and the flat backing plate of the ear pad—never between the foam and the leatherette skirt. Work around the outer clockface in small rocking motions until the entire ring pops clear of the baffle.</p><h3>Step 2: Strip Residual Glue &amp; Inspect the Baffle</h3><p>Often, half of the old gray foam tape remains stuck to the plastic baffle rim. Roll thick chunks off slowly with your thumb first, then moisten a cotton swab with isopropyl alcohol and scrub the remaining sticky film around the outer track until the black plastic looks evenly matte. Let the surface air-dry completely for two full minutes before touching it with new adhesive.</p><h3>Step 3: Dry-Fit Left vs. Right &amp; Locate the Alignment Notch</h3><p>Before peeling a single millimeter of red or white 3M release paper, hold each new cushion dry against its corresponding earcup. Check the small recessed notch molded along the lower edge of the pad's plastic backing ring and match it to the lower housing step—right beside the small power/pairing button and charging port on the right cup—while ensuring the tiny plastic locating pins drop cleanly into the matching holes on the pad backer. Confirm the inner acoustic mesh sits flat and centered over the driver holes.</p><h3>Step 4: Peel, Anchor at the Notch &amp; Press Firmly</h3><p>Peel the backing liner off the 3M ring carefully without stretching the tape. Starting at the lower alignment notch and locating pins, lower the pad straight down onto the clean plastic baffle—avoid sliding or twisting once the adhesive touches down. Walk both thumbs firmly around the inner and outer edges of the ring for 45 to 60 seconds so the pressure-sensitive adhesive wets out evenly into the plastic grain.</p>"
+    },
+    {
+      "id": "curing-and-troubleshooting",
+      "heading": "Curing the 3M Bond & Fixing Lifted Edges",
+      "html": "<p>Pressure-sensitive 3M acrylic tape reaches roughly 60% of its holding strength immediately on contact and finishes curing over the next few hours. If you toss the headphones straight into a gym bag while the adhesive is still settling, torsional flex from the headband hinges can lift a corner near the hinge yoke.</p><ul><li><strong>Clamp lightly for 15 minutes:</strong> Fold the Solo 3 or Solo 4 earcups inward against one another or rest them flat under a light hardcover book for 15 minutes right after installation so uniform pressure seats every millimeter of the ring.</li><li><strong>Check the lower button clearance:</strong> Click the right-cup power button and plug in your charging cable to verify the fresh cushion skirt clears the port cleanly without rubbing.</li><li><strong>Inspect headband wear while you are at it:</strong> If your ear cushions were peeling, check the top silicone/rubber cushion and metal hinge screws too—worn hinges or split top rubber can be refreshed using parts from our <a href=\"/best-beats-studio-3-solo-3-headband-replacement-kits\">Beats Solo 3 headband and hinge repair kits guide</a>.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "beats-solo3-wicked",
+      "badge": "Best Solo 3 Upgrade",
+      "title": "Wicked Cushions Beats Solo 3 Pads",
+      "brand": "Wicked Cushions",
+      "subtitle": "Stitched PU leather cushions with pre-installed 3M adhesive and alignment notch",
+      "features": [
+        "Pre-cut 3M adhesive backing aligns cleanly with Solo 3 pins",
+        "Internal seam stitching prevents factory leatherette splitting",
+        "50 kg/m³ memory foam improves long-session ear comfort"
+      ],
+      "queryUS": "Wicked Cushions Beats Solo 3 replacement ear pads",
+      "queryES": "Wicked Cushions almohadillas Beats Solo 3",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "beats-solo4-soulwit",
+      "badge": "Best Solo 4 Fit",
+      "title": "Soulwit Protein Leather Beats Solo 4",
+      "brand": "Soulwit",
+      "subtitle": "OEM-profile protein leather pads tailored for Solo 4 & Solo 3 baffles",
+      "features": [
+        "Precision right-cup notch clears Solo 4 USB-C & power button",
+        "Supple protein leather restores stock bass punch",
+        "High-tack 3M adhesive ring resists warm gym sweat"
+      ],
+      "queryUS": "Soulwit Protein Leather Beats Solo 4 ear pads",
+      "queryES": "Soulwit almohadillas Beats Solo 4",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "beats-solo-geekria-kit",
+      "badge": "Best Value Kit",
+      "title": "Geekria QuickFit Beats Solo 3 / Solo 4 Pads",
+      "brand": "Geekria",
+      "subtitle": "Affordable replacement cushion pair with 3M tape rings and nylon pry tool",
+      "features": [
+        "Includes plastic pry spudger for scratch-free pad removal",
+        "Soft 45 kg/m³ foam matches stock Beats clamping feel",
+        "Compatible across Solo 2, Solo 3, and Solo 4 frames"
+      ],
+      "queryUS": "Geekria Beats Solo 3 Solo 4 replacement ear pads",
+      "queryES": "Geekria almohadillas Beats Solo 3 Solo 4",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do Beats Solo 3 ear pads fit the newer Beats Solo 4?",
+      "answer": "Yes, in most cases. Beats Solo 4 retains the same ~74 × 66 mm on-ear baffle footprint and adhesive mounting ring style as the Solo 3 Wireless. Just dry-fit the right cushion before peeling the 3M liner to confirm the lower cutout clears the Solo 4 USB-C port and power button without overhang."
+    },
+    {
+      "question": "Can I reuse the old 3M adhesive on my Beats Solo 3 baffle?",
+      "answer": "No. Once factory 3M acrylic foam tape is peeled apart, skin oils, dust, and torn release backing paper permanently ruin its shear strength and cause corners to lift. Always strip old glue cleanly with isopropyl alcohol and install replacement pads fitted with fresh pre-cut 3M adhesive rings."
+    },
+    {
+      "question": "How long should I wait before wearing Beats Solo 4 after replacing pads?",
+      "answer": "You can test the buttons right away, but pressing the cushions firmly for 60 seconds and letting them sit compressed together for 15 to 30 minutes helps the pressure-sensitive 3M bond settle evenly. Full adhesive cure strength builds over the first 12 to 24 hours."
+    }
+  ]
+}

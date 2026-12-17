@@ -1,0 +1,138 @@
+{
+  "id": 23,
+  "slug": "how-to-replace-sony-wh-1000xm4-ear-pads",
+  "type": "informational",
+  "cluster": "sony-ear-pads-parts",
+  "title": "How to Replace Sony WH-1000XM4 Ear Pads (No Damage)",
+  "metaDescription": "Exact pry-point map for removing Sony WH-1000XM4 ear cushions without cracking tabs or blocking the left-cup capacitive wear detection sensor.",
+  "primaryKeyword": "how to replace sony wh-1000xm4 ear pads",
+  "secondaryKeywords": [
+    "sony xm4 pry points",
+    "wh-1000xm4 ear pad install",
+    "xm4 auto pause sensor pad",
+    "remove sony xm4 cushions"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "6-Tab Snap Ring",
+  "directSnippetAnswer": "To replace Sony WH-1000XM4 ear pads safely, insert a flat nylon spudger or guitar pick between the ear pad's plastic backing ring and the cup housing at the 4 or 8 o'clock pry point, then lever gently outward to pop all six retention tabs free. Seat the replacement pad's 6-tab plate evenly while keeping the left cup's capacitive wear-detection sensor window unobstructed.",
+  "keyTakeaways": [
+    "Sony WH-1000XM4 ear pads use a 6-tab plastic snap ring pressed into recessed baffle slots—no adhesive or lip-groove channel holds them in place.",
+    "Prying from the inner foam edge or using metal screwdrivers risks tearing the left-cup capacitive proximity sensor ribbon or gouging the ABS rim.",
+    "The left ear cup contains a rectangular capacitive wear sensor window that must stay uncovered by thick foam or misaligned acoustic scrim.",
+    "After snapping in fresh cushions, verify all six perimeter hooks click flush so sub-150 Hz ANC sealing stays airtight."
+  ],
+  "toc": [
+    {
+      "id": "xm4-pry-point-map",
+      "label": "WH-1000XM4 6-Tab Pry Map & Left Wear Sensor"
+    },
+    {
+      "id": "removing-old-xm4-pads",
+      "label": "Step-by-Step Old Cushion Removal"
+    },
+    {
+      "id": "installing-xm4-replacement-pads",
+      "label": "Installing Replacement Pads & Sensor Alignment"
+    },
+    {
+      "id": "xm4-post-install-diagnostics",
+      "label": "Post-Install ANC Seal & Auto-Pause Checks"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "xm4-pry-point-map",
+      "heading": "WH-1000XM4 6-Tab Pry Map & Left Wear Sensor",
+      "html": "<p>Before touching a tool to your headphones, understand how the Sony WH-1000XM4 locks its cushions onto the housing. Each ear pad is bonded to a rigid oval ABS carrier plate featuring <strong>six perimeter snap tabs</strong>—located near 12, 2, 4, 6, 8, and 10 o'clock—that hook downward into matching slots molded into the ear-cup baffle.</p><p>On the surface, the WH-1000XM4 mount resembles the older <a href=\"/best-sony-wh-1000xm3-replacement-ear-pads\">Sony WH-1000XM3 ear pad chassis</a>, but Sony added one critical internal change: a <strong>capacitive proximity wear-detection sensor</strong> sitting inside the lower-rear corner of the left ear cup beneath a thin perforated window. Blocking that sensor with unslotted foam or loose adhesive tape tricks the headset into thinking it is permanently on or off your head, breaking auto-pause and automatic power-off. Meanwhile, newer units covered in our <a href=\"/best-sony-wh-1000xm5-replacement-ear-pads\">WH-1000XM5 ear pad roundup</a> use a taller oval clip layout that will not snap onto an XM4 cup at all.</p><table><thead><tr><th>Clock Position</th><th>Component Under Seam</th><th>Tool Entry Angle</th><th>Technician Caution</th></tr></thead><tbody><tr><td>12 &amp; 6 o'clock</td><td>Top &amp; bottom alignment tabs</td><td>Parallel to cup rim</td><td>Release last; seat first on install</td></tr><tr><td>4 &amp; 8 o'clock</td><td>Lower front &amp; rear snap hooks</td><td>45° outward lever</td><td>Safest initial pry points</td></tr><tr><td>2 &amp; 10 o'clock</td><td>Upper front &amp; rear snap hooks</td><td>Shallow 3 mm wedge</td><td>Avoid sliding deep into inner mesh</td></tr><tr><td>Left Cup Lower-Rear</td><td>Capacitive wear sensor window</td><td>Do not insert tools</td><td>Keep replacement cutout centered</td></tr></tbody></table>"
+    },
+    {
+      "id": "removing-old-xm4-pads",
+      "heading": "Step-by-Step Old Cushion Removal",
+      "html": "<p>Power off the WH-1000XM4 and lay the headphones flat on a clean microfiber towel so the matte soft-touch coating on the swivel yokes stays scuff-free. Gather a thin nylon pry spudger or thick 1.0 mm guitar pick and a soft dry brush.</p><h3>1. Expose the Backing Plate Seam</h3><p>Pinch the inner wall of the worn ear cushion slightly toward the center opening with your thumb. You will see a thin hairline seam separating the pad's hard black plastic ring from the recessed cup rim. Never grab the peeling faux leather alone—decayed protein leather tears cleanly away from the carrier plate, leaving the plastic ring stuck inside the cup.</p><h3>2. Pop the 4 or 8 o'Clock Latch First</h3><p>Slide the flat tip of your nylon spudger roughly 3 to 4 mm into the seam at 4 o'clock or 8 o'clock, resting the blade strictly against the ear-pad backing plate rather than the outer cup bevel. Twist or lever gently outward until you hear a crisp plastic snap. Work upward along that same side to pop the 2 o'clock (or 10 o'clock) tab free without bending the baffle.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> Never wedge a metal flathead screwdriver into the XM4 seam. Metal bites into soft-touch ABS edges permanently and can slice the internal ribbon cable feeding the left-cup wear sensor if the blade slips inward.</div><h3>3. Lift the Remaining Tabs &amp; Inspect the Inner Scrim</h3><p>Once one arc lifts 4–5 mm off the housing, slip your fingers gently under the freed backing plate and rock upward to release the 12 o'clock, 6 o'clock, and opposite-side clips. Before discarding the old pads, inspect the black acoustic foam insert resting inside the cup—keep the factory foam disc flat over the driver and lightly brush away loose skin flakes or hair with a dry brush. Never spray liquid cleaner directly onto the exposed feedback microphone dome in the center.</p>"
+    },
+    {
+      "id": "installing-xm4-replacement-pads",
+      "heading": "Installing Replacement Pads & Sensor Alignment",
+      "html": "<p>Quality aftermarket cushions—such as the options tested in our <a href=\"/best-sony-wh-1000xm4-replacement-ear-pads\">best Sony WH-1000XM4 replacement ear pads guide</a>—ship pre-mounted on a fresh 6-tab plastic plate with acoustic scrim already attached.</p><h3>1. Verify Left vs. Right Orientation</h3><p>Flip both new cushions over and check for stamped <strong>L</strong> and <strong>R</strong> markings or a rectangular window cutout in the left pad's inner foam/mesh backing. The left-cup replacement ring must expose—or stay acoustically transparent over—Sony's capacitive wear sensor patch near the lower-rear quadrant. If your aftermarket kit ships an adhesive-backed inner foam sheet, align its cutout carefully around the sensor grille before clicking the outer cushion in.</p><h3>2. Align 12 &amp; 6 o'Clock Before Pressing</h3><p>Position the oval carrier ring centered over the six baffle slots. Use both thumbs to press straight down onto the rigid inner lip of the plastic ring at 12 o'clock and 6 o'clock until you feel two distinct clicks. Pressing down on the soft 45–60 kg/m³ memory foam top simply squashes the cushion without driving the lower plastic tabs deep enough to latch.</p><h3>3. Lock All Four Side Clips Evenly</h3><p>Move your thumbs around the inner rim at 2, 4, 8, and 10 o'clock, pressing firmly until each tab clicks home. Trace a fingernail completely around the outer gap; the ring should sit flush within 0.5 mm all the way around. While the process mirrors our <a href=\"/how-to-replace-sony-wh-1000xm5-ear-pads\">Sony WH-1000XM5 replacement walkthrough</a>, the XM4's slightly softer ABS baffle rewards steady vertical pressure rather than twisting.</p>"
+    },
+    {
+      "id": "xm4-post-install-diagnostics",
+      "heading": "Post-Install ANC Seal & Auto-Pause Checks",
+      "html": "<p>Even a single unseated latch tab creates a sub-millimeter air channel between the pad plate and ear cup, degrading Sony's dual-microphone noise cancellation and introducing wind-like electronic hiss. Spend 60 seconds running these three bench checks right after installation:</p><ul><li><strong>Perimeter Tug Check:</strong> Pinch the base of the pleather gently near all six clock positions and tug slightly outward. If any corner lifts more than 1 mm, press firmly down inside the inner rim directly above that spot until the hook locks.</li><li><strong>Capacitive Auto-Pause Verification:</strong> Pair your WH-1000XM4 to your phone, start music playback, and remove the headphones for three seconds. Playback should pause automatically—and resume when you put them back on. If auto-pause fails, pop the left pad back off and inspect whether folded inner scrim or thick foam overhang is touching or shielding the sensor window.</li><li><strong>ANC Bass &amp; Symmetry Sweep:</strong> Turn Active Noise Cancellation to maximum in a room with steady fan or AC hum. Both cups should cancel low frequencies symmetrically without high-pitched feedback whistle. If you swapped to thicker 24 mm cooling-gel cushions, allow two days of normal wear for the viscoelastic foam to settle cleanly around eyeglass arms.</li></ul><div class=\"pro-tip\"><strong>Technician Tip:</strong> Save the original Sony plastic backing plates if the foam wore out but the 6-tab rings survived intact. Keeping undamaged OEM rings as spares lets you mount universal oval cushions later in an emergency if a third-party plastic clip ever snaps.</div>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "xm4-wc-padz",
+      "badge": "Top Upgrade Pick",
+      "title": "Wicked Cushions WC PadZ WH-1000XM4",
+      "brand": "Wicked Cushions",
+      "subtitle": "Thicker 24 mm memory foam pre-mounted on an exact XM4 6-tab snap ring",
+      "features": [
+        "Dedicated left-cup cutout preserves capacitive auto-pause sensor",
+        "Extra foam depth keeps ears off the internal driver mesh",
+        "Reinforced internal stitching outlasts stock protein leather"
+      ],
+      "queryUS": "Wicked Cushions WC PadZ Sony WH-1000XM4",
+      "queryES": "Wicked Cushions almohadillas Sony WH-1000XM4",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "xm4-soulwit-gel",
+      "badge": "Cooling Comfort",
+      "title": "Soulwit Cooling Gel WH-1000XM4",
+      "brand": "Soulwit",
+      "subtitle": "Ice-silk breathable face with cooling gel layer and XM4 clip plate",
+      "features": [
+        "Reduces cheek sweat buildup during warm-weather flights",
+        "Sealed PU outer sidewalls preserve strong sub-150 Hz ANC",
+        "Includes plastic pry tool and sensor-safe acoustic scrims"
+      ],
+      "queryUS": "Soulwit Cooling Gel Ear Pads Sony WH-1000XM4",
+      "queryES": "Soulwit gel frio almohadillas Sony WH-1000XM4",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "xm4-ifixit-spudger",
+      "badge": "Safe Pry Tool",
+      "title": "iFixit Nylon Pry Spudger Set",
+      "brand": "iFixit",
+      "subtitle": "ESD-safe nylon opening tools that unclip 6-tab rings without scarring cups",
+      "features": [
+        "Soft nylon blades never gouge matte soft-touch XM4 plastic",
+        "Thin beveled tip fits cleanly into 0.5 mm backing-plate seams",
+        "Reusable across Sony, Bose, and Beats snap-ring repairs"
+      ],
+      "queryUS": "iFixit Nylon Pry Spudger opening tool set",
+      "queryES": "iFixit Spudger herramienta apertura nylon",
+      "ctaLabel": "View Tool Kit on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put Sony WH-1000XM3 ear pads on a WH-1000XM4?",
+      "answer": "Physically, XM3 backing plates share the same 6-tab outer footprint as the XM4 and will snap onto the baffle. However, XM3 replacement kits lack the left-cup inner foam clearance for the XM4's capacitive wear sensor, which often breaks auto-pause and standby unless you trim the inner scrim yourself."
+    },
+    {
+      "question": "Do I need glue or double-sided tape to install WH-1000XM4 ear pads?",
+      "answer": "No. Genuine and reputable aftermarket WH-1000XM4 ear pads come pre-bonded onto a rigid 6-tab ABS plastic carrier plate that snaps mechanically into the ear cup. Only reuse or apply light adhesive if a replacement kit ships separate inner acoustic foam discs."
+    },
+    {
+      "question": "Why does my WH-1000XM4 squeal or whistle after installing new ear pads?",
+      "answer": "A high-pitched ANC whistle almost always indicates a small air leak between the plastic backing plate and the cup baffle—or a folded edge pushing against the feedback mic. Remove that ear pad, confirm the inner acoustic foam lies flat, and press firmly along all six clip points until they click flush."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": 170,
+  "slug": "how-to-replace-sony-wh-ch720n-xb910n-ear-pads",
+  "type": "informational",
+  "cluster": "sony-ear-pads-parts",
+  "title": "How to Replace Sony WH-CH720N & XB910N Ear Pads",
+  "metaDescription": "Step-by-step removal and installation instructions for Sony WH-CH720N, CH710N, WH-XB910N, and ULT Wear snap-in ear pad rings without snapping brittle clips.",
+  "primaryKeyword": "how to replace sony wh-ch720n xb910n ear pads",
+  "secondaryKeywords": [
+    "sony ch720n ear pad removal",
+    "xb910n snap ring install",
+    "ult wear pad swap",
+    "sony mid range ear pads"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Groove Lip vs Snap-In Clip Ring",
+  "directSnippetAnswer": "Sony splits its mid-range headphones into two distinct pad systems: the WH-CH720N and WH-CH710N tuck a flexible vinyl skirt into a 1.5 mm perimeter groove, whereas the WH-XB910N and ULT Wear lock onto a rigid 6-tab snap-in ABS ring. Peel groove pads gently by the lip; pry snap-ring cushions at each clip notch with a nylon spudger.",
+  "keyTakeaways": [
+    "Sony WH-CH720N and WH-CH710N cushions mount via a 4 mm flexible vinyl flange tucked into a continuous 1.5 mm cup channel—there are no rigid plastic clips to pry.",
+    "Sony WH-XB910N, older WH-XB900N, and newer ULT Wear (WH-ULT900N) headphones bolt cushions onto hard ABS snap-in carrier rings that require a flat nylon spudger near each clip tab.",
+    "Yanking straight up on a WH-XB910N or ULT Wear pad by the foam shears the thin baffle hooks and rips the stitched PU seam before releasing the ring.",
+    "Leaving even one snap clip unlatched on an Extra Bass or ULT Wear baffle drops 40–120 Hz bass punch by 5 dB and introduces feedback ANC hiss."
+  ],
+  "toc": [
+    {
+      "id": "sony-midrange-mounting-split",
+      "label": "Groove Tuck-In vs. Snap-In Rings Across Sony Mid-Range Models"
+    },
+    {
+      "id": "tools-and-bench-prep",
+      "label": "Bench Tools & Pre-Swap Baffle Inspection"
+    },
+    {
+      "id": "ch720n-ch710n-groove-install",
+      "label": "How to Replace Sony WH-CH720N & CH710N Ear Pads"
+    },
+    {
+      "id": "xb910n-ult-wear-clip-swap",
+      "label": "How to Swap Sony WH-XB910N & ULT Wear Snap-In Rings"
+    },
+    {
+      "id": "anc-seal-and-clip-troubleshooting",
+      "label": "Post-Swap ANC Seal Check & Broken Clip Prevention"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "sony-midrange-mounting-split",
+      "heading": "Groove Tuck-In vs. Snap-In Rings Across Sony Mid-Range Models",
+      "html": "<p>Owners upgrading from an older Sony Extra Bass set to a lighter V1-chip travel pair often assume every mid-range Sony headphone mounts ear pads the same way. In reality, Sony uses two mechanically incompatible attachment systems across its $100–$250 active noise-cancelling lineup, and mixing up the removal technique is the fastest way to crack a baffle post.</p><p>Before pulling on your peeling leatherette, check the model code printed inside the left headband slider. Lightweight travel units like the WH-CH720N and WH-CH710N use a continuous perimeter tuck-in channel, while bass-heavy models—the WH-XB910N, WH-XB900N, and ULT Wear (WH-ULT900N)—anchor their cushions to rigid ABS carrier plates fitted with perimeter snap tabs. Much like how flagship models diverged across generations in our <a href=\"/are-sony-wh-1000xm3-xm4-xm5-ear-pads-interchangeable\">Sony WH-1000XM3, XM4 &amp; XM5 ear pad compatibility breakdown</a>, none of these mid-range rings interchange freely.</p><table><thead><tr><th>Sony Model</th><th>Cup Outer Size</th><th>Mounting Hardware</th><th>Safe Removal Motion</th></tr></thead><tbody><tr><td>WH-CH720N / WH-CH710N</td><td>~96 × 76 mm oval</td><td>Flexible 4 mm vinyl skirt in 1.5 mm groove</td><td>Pinch cheek foam &amp; peel lip inward</td></tr><tr><td>WH-XB910N</td><td>~99 × 79 mm oval</td><td>Rigid 6-tab snap-in ABS carrier ring</td><td>Pry individual clips with blunt nylon spudger</td></tr><tr><td>WH-XB900N</td><td>~100 × 80 mm oval</td><td>Rigid 6-tab oval clip plate (different spacing)</td><td>Release clip notches one by one around rim</td></tr><tr><td>ULT Wear (WH-ULT900N)</td><td>~99 × 79 mm oval</td><td>Recessed 6-clip snap bezel + L/R acoustic scrim</td><td>Slide thin spudger behind ring at clip points</td></tr></tbody></table>"
+    },
+    {
+      "id": "tools-and-bench-prep",
+      "heading": "Bench Tools & Pre-Swap Baffle Inspection",
+      "html": "<p>You do not need screwdrivers, metal picks, or adhesives for any of these four Sony chassis. Metal flathead drivers chew up soft matte ABS housing edges and can puncture the delicate diaphragm mesh if they slip inside the baffle.</p><ul><li><strong>Blunt nylon spudger or guitar pick:</strong> Essential for lifting rigid snap tabs on the WH-XB910N and ULT Wear, and handy for tucking the final two inches of a thicker cooling-gel lip into a WH-CH720N channel.</li><li><strong>Microfiber cloth &amp; 70% isopropyl swab:</strong> Old polyurethane flakes and salt crust pack inside the 1.5 mm CH720N groove and coat the XB910N feedback microphone port.</li><li><strong>Good overhead lighting:</strong> On snap-ring Sony cups, angling a desk lamp into the seam between the ring and outer housing reveals the exact position of the recessed locking notches.</li></ul><p>If you have not ordered cushions yet, compare foam densities and cooling-gel options in our <a href=\"/best-sony-wh-ch720n-ch710n-replacement-ear-pads\">best Sony WH-CH720N &amp; CH710N replacement ear pads guide</a> or check sealed Extra Bass kits in our <a href=\"/best-sony-wh-xb910n-xb900n-replacement-ear-pads\">WH-XB910N &amp; XB900N pad reviews</a>.</p>"
+    },
+    {
+      "id": "ch720n-ch710n-groove-install",
+      "heading": "How to Replace Sony WH-CH720N & CH710N Ear Pads",
+      "html": "<p>Because the WH-CH720N and WH-CH710N contain no rigid snap clips, swapping cushions takes about four minutes per pair once you relax the vinyl skirt.</p><h3>Step 1: Peel Out the Old Tuck-In Skirt</h3><p>Hold the earcup body firmly with one hand, avoiding pressure on the outer swivel hinge. Pinch the worn cushion along the bottom 6 o'clock edge and tug gently upward and toward the center of the cup. The thin OEM skirt slides straight out of the 1.5 mm slot. Leave the inner black acoustic mesh glued over the 30 mm (CH720N) or 40 mm (CH710N) driver grille untouched unless your kit includes fresh scrims.</p><h3>Step 2: Clean the Channel &amp; Pre-Flex Thick Pads</h3><p>Run a dry microfiber corner or cotton swab around the exposed perimeter groove to clear compacted skin oils and crumbling pleather. If you are installing a thicker 24 mm pad like the Soulwit Cooling Gel WH-CH720N, flex its oval vinyl flap outward between your thumbs for 15 seconds so the stiffened lip tracks smoothly around tight top and bottom curves.</p><h3>Step 3: Anchor 12 O'Clock &amp; Walk the Skirt Around</h3><p>Slip the top 12 o'clock section of the replacement skirt into the upper slot and pin it with your left thumb. Use your right thumb to press the 3 o'clock and 9 o'clock sidewalls into the groove simultaneously, keeping tension centered. For the final stubborn inch at 6 o'clock—especially on ice-silk gel cushions with 50 kg/m³ foam—slide a blunt guitar pick behind the lip and sweep it along the rim until the flange drops flush.</p>"
+    },
+    {
+      "id": "xb910n-ult-wear-clip-swap",
+      "heading": "How to Swap Sony WH-XB910N & ULT Wear Snap-In Rings",
+      "html": "<p>Unlike the CH720N, pulling directly on the leatherette foam of a WH-XB910N, WH-XB900N, or ULT Wear does nothing useful and risks ripping the pad off its rigid plastic carrier plate before the clips release.</p><h3>Step 1: Locate &amp; Release the 6 Perimeter Clips</h3><p>Insert a thin plastic spudger about 4 mm deep into the seam between the cushion's rigid backing ring and the earcup baffle near the 2 o'clock or 10 o'clock position. Angle the tip slightly outward toward the earcup shell and lever gently until you hear a crisp click as the first ABS clip pops free. Work sequentially around the perimeter—2, 4, 6, 8, 10, and 12 o'clock—rather than torquing one side upward at a steep angle.</p><h3>Step 2: Inspect the Acoustic Scrim &amp; Orientation</h3><p>With the old ring lifted off, check the thin center scrim and tiny feedback ANC microphone hole on the baffle. Never leave stray foam debris near the mic port. Check your replacement Geekria QuickFit WH-XB910N or Soulwit kit for L/R markings or asymmetric tab spacing; many Sony plates have two closely spaced clips at the top or bottom that only seat in one orientation.</p><h3>Step 3: Align &amp; Snap the New Carrier Plate Flush</h3><p>Lay the new pad flat against the housing so all six guide tabs enter their mating slots cleanly. Press down firmly with both thumbs at opposing pairs—first 12 and 6 o'clock, then 3 and 9 o'clock, followed by the diagonal corners—until every tab clicks solidly into place with zero wobble.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> On cold winter days, ABS plastic clips on older WH-XB900N and WH-XB910N baffles turn brittle. Warm the earcup rim in your hands for 30 seconds before prying, and never twist the carrier ring sideways like a bayonet pad—Sony uses straight vertical snap posts, not twist-lock hooks.</div>"
+    },
+    {
+      "id": "anc-seal-and-clip-troubleshooting",
+      "heading": "Post-Swap ANC Seal Check & Broken Clip Prevention",
+      "html": "<p>Once both pads look seated, run a 60-second bench verification before packing your headphones. Note that unlike flagship WH-1000XM4 and WH-1000XM5 headsets with optical or capacitive auto-pause wear detection, the WH-CH720N and WH-XB910N do not have an optical proximity window inside the left cup—so you do not need to align a sensor cutout. However, their dual-noise-sensor ANC relies heavily on an airtight chamber.</p><ul><li><strong>Run the perimeter pinch test:</strong> Lightly pull outward around 12, 3, 6, and 9 o'clock. On a CH720N, no section of vinyl skirt should slip out; on an XB910N or ULT Wear, you should see zero hairline gap between the ABS plate and housing wall.</li><li><strong>Check 60 Hz Extra Bass symmetry:</strong> Switch ANC on and play a steady low-bass track while pressing gently on each cup. If bass volume surges on one side when pressed, one snap clip missed its slot or a section of tuck-in flange folded double inside the groove.</li><li><strong>Avoid porous all-cloth pads on ANC cups:</strong> If you swap to cooling gel, make sure the outer perimeter wall remains sealed PU leather so low-frequency cabin rumble cannot leak into the feedback mic.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "sony-soulwit-ch720n-gel",
+      "badge": "Best for WH-CH720N",
+      "title": "Soulwit Cooling Gel Ear Pads for Sony WH-CH720N",
+      "brand": "Soulwit",
+      "subtitle": "24 mm ice-silk cooling gel pads with flexible tuck-in skirt and 50 kg/m³ foam",
+      "features": [
+        "Cooling gel face prevents hot ears during long desk and commute sessions",
+        "Flexible vinyl mounting flange seats cleanly into 1.5 mm CH720N groove",
+        "Sealed PU outer sidewalls maintain factory V1 ANC sub-bass isolation"
+      ],
+      "queryUS": "Soulwit Cooling Gel Ear Pads Sony WH-CH720N",
+      "queryES": "Soulwit almohadillas gel frio Sony WH-CH720N",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "sony-geekria-xb910n",
+      "badge": "Best for WH-XB910N",
+      "title": "Geekria QuickFit Ear Pads for Sony WH-XB910N",
+      "brand": "Geekria",
+      "subtitle": "Pre-mounted 6-tab snap-in ABS ring with smooth protein leather and pry tool",
+      "features": [
+        "Exact WH-XB910N snap-in carrier ring clicks flush without gaps",
+        "Supple protein leather preserves airtight 30–100 Hz Extra Bass slam",
+        "Includes plastic opening tool to release factory clips safely"
+      ],
+      "queryUS": "Geekria QuickFit Ear Pads Sony WH-XB910N",
+      "queryES": "Geekria QuickFit almohadillas Sony WH-XB910N",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "sony-soulwit-xb910n-gel",
+      "badge": "Best Cooling XB910N",
+      "title": "Soulwit Cooling Gel Ear Pads for Sony WH-XB910N",
+      "brand": "Soulwit",
+      "subtitle": "Rigid XB910N snap plate paired with ice-silk gel top and dense memory foam",
+      "features": [
+        "Pre-assembled ABS clip ring installs in under two minutes",
+        "Sealed PU sidewalls keep dual-sensor ANC free from wind hiss",
+        "50 kg/m³ slow-rebound foam relieves clamp around eyeglass temples"
+      ],
+      "queryUS": "Soulwit Cooling Gel Ear Pads Sony WH-XB910N",
+      "queryES": "Soulwit almohadillas gel frio Sony WH-XB910N",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do Sony WH-CH720N ear pads have plastic clips like the WH-XB910N?",
+      "answer": "No. Both the Sony WH-CH720N and older WH-CH710N mount their cushions using a flexible 4 mm vinyl skirt tucked into a continuous 1.5 mm perimeter groove. By contrast, the WH-XB910N, WH-XB900N, and ULT Wear bolt their pads onto rigid 6-tab snap-in ABS plastic carrier plates."
+    },
+    {
+      "question": "Are Sony WH-XB910N and ULT Wear ear pads interchangeable with the WH-CH720N?",
+      "answer": "No. Aside from slightly different oval dimensions (~96 × 76 mm on the CH720N versus ~99 × 79 mm on the XB910N and ULT Wear), the mounting mechanisms are completely incompatible. You cannot tuck a rigid XB910N snap plate into a CH720N groove, nor lock a loose CH720N vinyl skirt onto XB910N clip slots."
+    },
+    {
+      "question": "What should I do if one plastic snap clip breaks while removing my WH-XB910N pads?",
+      "answer": "If a clip breaks on the old disposable pad ring, simply remove the loose fragment from the baffle slot before snapping on the new pad. If a receiving slot on the headphone housing cracks, seat the remaining five tabs firmly and reinforce that single corner with a tiny strip of 1 mm double-sided acrylic tape."
+    }
+  ]
+}

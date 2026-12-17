@@ -1,0 +1,138 @@
+{
+  "id": 68,
+  "slug": "how-to-replace-sennheiser-momentum-4-momentum-3-pads",
+  "type": "informational",
+  "cluster": "sennheiser-audiophile-pads",
+  "title": "How to Replace Sennheiser Momentum 4 & 3 Ear Pads",
+  "metaDescription": "Compare the snap-in mounting frame on Momentum 4 against the twist-and-tuck flange on Momentum 3 with exact removal pry points.",
+  "primaryKeyword": "how to replace sennheiser momentum 4 momentum 3 pads",
+  "secondaryKeywords": [
+    "momentum 4 pad removal",
+    "momentum 3 twist lock pads",
+    "install momentum 4 cushions",
+    "sennheiser momentum pad guide"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Snap Frame vs Groove Lip",
+  "directSnippetAnswer": "Sennheiser Momentum 4 cushions mount onto a rigid plastic snap-in carrier ring clipped at eight points around the baffle, so you pry the plastic frame edge gently at 6 o'clock with a plastic spudger. Older Momentum 3 cushions use a flexible leather skirt tucked into a thin perimeter groove, removed by pinching and sliding the lip out—and the two generations are not interchangeable.",
+  "keyTakeaways": [
+    "Momentum 4 uses an oval rigid plastic mounting frame with 8 snap clips; pulling only the soft pleather risks tearing the cushion off its carrier plate.",
+    "Momentum 3 uses a flexible tuck-in flange wrapped into a ~1.5 mm perimeter channel around the metal-trimmed cup, with no rigid snap ring.",
+    "Momentum 3 genuine sheepskin pads and Momentum 4 synthetic protein-leather pads have completely different diameters and mounting interfaces and cannot cross-fit.",
+    "On Momentum 4, always avoid poking near the 42 mm angled driver diaphragm or internal ANC feedback microphone port while prying the frame."
+  ],
+  "toc": [
+    {
+      "id": "momentum-4-vs-3-hardware-comparison",
+      "label": "Momentum 4 vs Momentum 3 Mounting Hardware Compared"
+    },
+    {
+      "id": "remove-install-momentum-4-frame",
+      "label": "How to Replace Momentum 4 Snap-In Frame Pads"
+    },
+    {
+      "id": "remove-install-momentum-3-flange",
+      "label": "How to Replace Momentum 3 Groove-Lip Pads"
+    },
+    {
+      "id": "post-swap-anc-and-material-check",
+      "label": "Post-Swap ANC Seal Check & Pad Material Impact"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "momentum-4-vs-3-hardware-comparison",
+      "heading": "Momentum 4 vs Momentum 3 Mounting Hardware Compared",
+      "html": "<p>Sennheiser redesigned the Momentum Wireless chassis from top to bottom between the third and fourth generations, replacing stainless-steel sliders and sheepskin leather with a lighter matte-plastic ANC housing. That mechanical shift also changed how the ear cushions attach—something that trips up owners upgrading from an older Momentum 3.</p><p>Before pulling on your worn cushions, verify which mounting architecture sits on your desk using the spec table below:</p><table><thead><tr><th>Specification</th><th>Sennheiser Momentum 4 Wireless</th><th>Sennheiser Momentum 3 Wireless</th></tr></thead><tbody><tr><td>Mounting Mechanism</td><td>Rigid plastic snap-in carrier ring (8 perimeter clips)</td><td>Flexible leatherette skirt in ~1.5 mm groove channel</td></tr><tr><td>Stock Outer Material</td><td>Synthetic protein leather (58 × 39 mm inner oval)</td><td>Genuine perforated/smooth sheepskin (~54 × 38 mm inner)</td></tr><tr><td>Primary Removal Tool</td><td>Thin plastic pry pick / old credit card at seam</td><td>Fingertips + gentle twist-and-peel lip release</td></tr><tr><td>Cross-Compatible?</td><td>No (proprietary Momentum 4 clip ring only)</td><td>No (smaller oval perimeter groove)</td></tr><tr><td>Integrated Dust Scrim</td><td>Pre-glued inside the snap-in plastic frame</td><td>Sewn across the back of the flexible cushion</td></tr></tbody></table>"
+    },
+    {
+      "id": "remove-install-momentum-4-frame",
+      "heading": "How to Replace Momentum 4 Snap-In Frame Pads",
+      "html": "<p>Unlike open-back audiophile housings covered in our <a href=\"/how-to-replace-sennheiser-hd-600-hd-650-hd-6xx-ear-pads\">Sennheiser HD 600, HD 650 &amp; HD 6XX pad replacement guide</a>, the Momentum 4 places sensitive ANC feedback microphones and a capacitive wear sensor directly behind its baffle plate. Follow these four steps so you unclip the plastic carrier cleanly without stressing the housing.</p><h3>1. Locate the 6 O'Clock Frame Seam</h3><p>Hold the earcup firmly in one hand with the cushion facing you. Using your thumb, peel back the soft foam slightly at the bottom 6 o'clock curve until you see the thin seam where the pad's hard black plastic backing ring meets the gray or white outer cup housing.</p><h3>2. Pry the Rigid Frame—Never the Leather</h3><p>Slide a nylon guitar pick or plastic spudger straight into that seam between the carrier ring and the cup shell—keep the blade parallel to the housing so it cannot slip inward toward the 42 mm driver diaphragm. Gently twist the pick to pop the first bottom retaining clip free.</p><h3>3. Walk Around All Eight Clips</h3><p>Once the bottom clip releases, slide your pick or fingertips upward along the 4 o'clock and 8 o'clock edges, popping each perimeter clip sequentially until the entire oval frame lifts off cleanly.</p><h3>4. Align and Snap the New Carrier Ring</h3><p>Match the L/R orientation and internal alignment notch on your replacement cushion (such as Wicked Cushions WC FreeZe Momentum 4) over the baffle rim. Press firmly with both thumbs at 12, 3, 6, and 9 o'clock until you hear eight crisp plastic clicks all the way around.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> If a Momentum 4 pad refuses to click flush on one side, lift it off and check that none of the eight plastic clips bent inward during shipping. Straightening a slightly curled clip tip takes two seconds and prevents an ANC air leak.</div>"
+    },
+    {
+      "id": "remove-install-momentum-3-flange",
+      "heading": "How to Replace Momentum 3 Groove-Lip Pads",
+      "html": "<p>Replacing ear pads on the Momentum 3 Wireless uses an entirely different technique closer to studio headphones—no rigid plastic snap ring is involved. Instead, the cushion edges terminate in a soft vinyl or sheepskin lip tucked inside a narrow 1.5 mm perimeter track around the cup rim.</p><h3>1. Twist and Un-Tuck the Old Skirt</h3><p>Pinch the middle of the worn Momentum 3 pad and rotate it gently back and forth while pulling the bottom lip outward from the groove. Because there are no brittle plastic clips to snap, the flexible flange peels cleanly out of the track in one motion.</p><h3>2. Stretch the New Flange into the Channel</h3><p>Hook the top 12 o'clock lip of your new Momentum 3 pad (such as Soulwit Sheepskin Pads) into the groove first. Hold it anchored with one thumb while stretching the left and right arcs down into the channel, finishing at the 6 o'clock notch. Run a smooth plastic card along the outer seam to tuck any remaining bunched vinyl completely inside the track.</p>"
+    },
+    {
+      "id": "post-swap-anc-and-material-check",
+      "heading": "Post-Swap ANC Seal Check & Pad Material Impact",
+      "html": "<p>After snapping on fresh pads, power up Adaptive ANC in a room with steady fan noise and press lightly around each cup perimeter. If background hum drops suddenly when you press one spot, a Momentum 4 clip isn't fully clicked or a Momentum 3 lip has popped out of the groove.</p><p>Material choice also shapes tuning noticeably—a principle we measure across studio models in our <a href=\"/how-ear-pad-material-changes-headphone-sound-signature\">guide to how ear pad material changes bass, treble, and soundstage</a>. Sealed protein-leather or genuine sheepskin pads preserve Momentum's tight sub-bass punch and ANC isolation, whereas porous velour like the cushions discussed in our <a href=\"/best-sennheiser-hd-599-hd-560s-replacement-ear-pads\">Sennheiser HD 599 &amp; HD 560S ear pad roundup</a> will leak low-end ANC pressure if installed on a closed-back Momentum cup. Hybrid cooling-gel pads with PU outer walls (like Wicked Cushions WC FreeZe) keep ears cooler while keeping the chamber sealed.</p>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "mom4-wc-freeze",
+      "badge": "Best Momentum 4 Cooling",
+      "title": "Wicked Cushions WC FreeZe Momentum 4",
+      "brand": "Wicked Cushions",
+      "subtitle": "Snap-in cooling gel + sealed PU sidewalls built for Momentum 4",
+      "features": [
+        "Pre-mounted rigid 8-clip carrier frame snaps right in",
+        "Dual-layer cooling gel delays heat buildup during flights",
+        "Internal seam stitching outlasts stock heat-welded leatherette"
+      ],
+      "queryUS": "Wicked Cushions WC FreeZe Sennheiser Momentum 4",
+      "queryES": "Wicked Cushions FreeZe Sennheiser Momentum 4 almohadillas",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "mom3-soulwit-sheepskin",
+      "badge": "Best Momentum 3 OEM Feel",
+      "title": "Soulwit Sheepskin Pads Momentum 3",
+      "brand": "Soulwit",
+      "subtitle": "Genuine lambskin-feel wrap with flexible groove lip for Momentum 3",
+      "features": [
+        "Flexible tuck-in flange fits Momentum 3 perimeter channel cleanly",
+        "Supple sheepskin restores factory Momentum 3 comfort & bass",
+        "High-density memory foam resists flattening over long travel"
+      ],
+      "queryUS": "Soulwit Sheepskin Ear Pads Sennheiser Momentum 3",
+      "queryES": "Soulwit piel almohadillas Sennheiser Momentum 3",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "mom4-soulwit-leather",
+      "badge": "Stock Momentum 4 Fit",
+      "title": "Soulwit Protein Leather Momentum 4",
+      "brand": "Soulwit",
+      "subtitle": "OEM-profile snap-in frame cushions matching factory sound",
+      "features": [
+        "Includes precision snap-in plastic frame and dust scrim",
+        "Preserves Momentum 4 factory ANC seal and sub-bass balance",
+        "Fits inside Sennheiser's zippered Momentum 4 case cleanly"
+      ],
+      "queryUS": "Soulwit Ear Pads Sennheiser Momentum 4 Wireless",
+      "queryES": "Soulwit almohadillas Sennheiser Momentum 4",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do Sennheiser Momentum 3 ear pads fit the Momentum 4 Wireless?",
+      "answer": "No. The Sennheiser Momentum 3 uses a smaller oval cushion with a flexible tuck-in lip that slides into a narrow groove around the cup, whereas the Momentum 4 uses a larger rigid plastic snap-in frame with eight perimeter clips. Always verify the exact generation before ordering replacements."
+    },
+    {
+      "question": "Can I break the Momentum 4 earcup clips when removing old pads?",
+      "answer": "Yes, if you yank sharply on one corner or pry against the thin driver baffle instead of the carrier ring seam. Slide a flat plastic pick between the hard black pad frame and the cup shell at 6 o'clock, twist gently, and pop each of the eight clips progressively around the rim."
+    },
+    {
+      "question": "Do aftermarket Momentum 4 pads affect the automatic wear sensor?",
+      "answer": "No, as long as the replacement pad snaps flush onto all eight clips and uses an acoustically thin inner dust scrim. Momentum 4's capacitive wear sensor sits inside the right cup behind the inner grill, so properly seated Wicked Cushions or Soulwit frames won't block auto-pause."
+    }
+  ]
+}

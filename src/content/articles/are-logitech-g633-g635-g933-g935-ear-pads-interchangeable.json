@@ -1,0 +1,147 @@
+{
+  "id": 190,
+  "slug": "are-logitech-g633-g635-g933-g935-ear-pads-interchangeable",
+  "type": "informational",
+  "cluster": "gaming-headset-pads",
+  "title": "Are Logitech G633, G635, G933 & G935 Pads Compatible?",
+  "metaDescription": "Confirm 100% ear pad and headband cushion interchangeability across Logitech Artemis Spectrum and Lightsync models—plus differences vs G432 and G Pro X.",
+  "primaryKeyword": "are logitech g633 g635 g933 g935 ear pads compatible",
+  "secondaryKeywords": [
+    "logitech g series pad compatibility",
+    "do g933 pads fit g935",
+    "g635 vs g935 ear cups",
+    "logitech headset cushion chart"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Perimeter Groove Lip + Headband Clip",
+  "directSnippetAnswer": "Yes—Logitech G633, G635, G933, and G935 share 100% interchangeable ear pads and headband cushions. All four Artemis Spectrum and Lightsync headsets use the same ~105 × 88 mm elongated D-shaped cup housing and rear perimeter tuck-in channel, whereas the smaller G432/G430 and oval G Pro X use completely different pad geometries.",
+  "keyTakeaways": [
+    "Logitech G633, G933 (Artemis Spectrum) and G635, G935 (Lightsync) use identical ~105 × 88 mm trapezoidal D-shaped earcup housings and 2 mm lip-tuck grooves.",
+    "The removable top headband pad also swaps freely across all four models via the same snap-in plastic backing strip.",
+    "G633/G933 shipped with breathable sports-mesh fabric while G635/G935 switched to smooth protein leatherette—both materials fit either generation seamlessly.",
+    "Logitech G432/G430/G230 (~96 × 78 mm) and Logitech G Pro / G Pro X (~100 × 84 mm oval) pads do not fit the G633/G935 chassis."
+  ],
+  "toc": [
+    {
+      "id": "logitech-g-series-compatibility-matrix",
+      "label": "Logitech G633, G635, G933 & G935 Compatibility Matrix"
+    },
+    {
+      "id": "why-artemis-and-lightsync-share-hardware",
+      "label": "Why Artemis Spectrum & Lightsync Cups Match Identically"
+    },
+    {
+      "id": "sports-mesh-vs-leatherette-acoustic-shift",
+      "label": "Sports Mesh (G933) vs. Leatherette (G935): Acoustic & Heat Trade-Offs"
+    },
+    {
+      "id": "incompatible-logitech-models-g432-g-pro-x",
+      "label": "Models That Do NOT Fit: G432, G430 & G Pro X"
+    },
+    {
+      "id": "installation-and-foam-upgrade-tips",
+      "label": "Quick Lip-Tuck Installation & Headband Swap Tips"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "logitech-g-series-compatibility-matrix",
+      "heading": "Logitech G633, G635, G933 & G935 Compatibility Matrix",
+      "html": "<p>Logitech kept the industrial tooling of its flagship winged RGB gaming headsets nearly untouched between the 2015 Artemis Spectrum series (G633 wired, G933 wireless) and the 2019 Lightsync refresh (G635 wired, G935 wireless). Even though the later generation upgraded from 40 mm Pro-G drivers to 50 mm drivers and changed the stock cushion wrap from sports fabric to leatherette, the outer baffle rim and headband cradle dimensions stayed locked in place.</p><table><thead><tr><th>Logitech Model</th><th>Outer Cup Footprint</th><th>Mounting System</th><th>Cross-Compatibility Verdict</th></tr></thead><tbody><tr><td>G633 Artemis Spectrum (Wired)</td><td>~105 × 88 mm angled D-shape</td><td>Perimeter tuck-in lip groove</td><td>100% compatible with G635, G933 &amp; G935 pads + headband</td></tr><tr><td>G933 Artemis Spectrum (Wireless)</td><td>~105 × 88 mm angled D-shape</td><td>Perimeter tuck-in lip groove</td><td>100% compatible with G633, G635 &amp; G935 pads + headband</td></tr><tr><td>G635 Lightsync (Wired)</td><td>~105 × 88 mm angled D-shape</td><td>Perimeter tuck-in lip groove</td><td>100% compatible with G633, G933 &amp; G935 pads + headband</td></tr><tr><td>G935 Lightsync (Wireless)</td><td>~105 × 88 mm angled D-shape</td><td>Perimeter tuck-in lip groove</td><td>100% compatible with G633, G933 &amp; G635 pads + headband</td></tr><tr><td>G432 / G430 / G230</td><td>~96 × 78 mm compact D-shape</td><td>Smaller perimeter lip groove</td><td>Incompatible—too small; tears if stretched over G935 rim</td></tr><tr><td>G Pro / G Pro X / G Pro X 2</td><td>~100 × 84 mm symmetric oval</td><td>Oval tuck-in bezel groove</td><td>Incompatible—wrong shape and shorter earwell height</td></tr></tbody></table>"
+    },
+    {
+      "id": "why-artemis-and-lightsync-share-hardware",
+      "heading": "Why Artemis Spectrum & Lightsync Cups Match Identically",
+      "html": "<p>Pull the ear cushions off a 2016 G933 and a 2020 G935 side by side on a caliper bench and you will measure the exact same ~105 mm vertical span and ~88 mm horizontal width across the chamfered D-shaped baffle plate. Both generations rely on a continuous 2 mm recessed channel carved around the rear edge of the plastic driver housing. Instead of proprietary bayonet snap rings or 3M double-sided adhesive tape, Logitech pads wrap a flexible vinyl or fabric skirt directly into that perimeter groove.</p><p>That mechanical continuity extends up to the crown as well. The removable headband cushion on the G633, G635, G933, and G935 sits on a curved ABS plastic carrier plate with six small retaining tabs that snap straight into the underside of the headband arch. When factory G935 pleather begins flaking after 18 months of daily gaming, a replacement headband pad sold for a G633 or G933 clicks into the exact same slots in seconds—no glue or disassembly required.</p><div class=\"pro-tip\"><strong>Bench Tip:</strong> Because Logitech uses a recessed lip groove rather than a rigid snap-on ring, double-check that aftermarket pads include a pre-stitched inner acoustic scrim. Running bare driver grilles without fabric damping lets loose hair or skin flakes settle directly onto the 50 mm Pro-G diaphragm.</div>"
+    },
+    {
+      "id": "sports-mesh-vs-leatherette-acoustic-shift",
+      "heading": "Sports Mesh (G933) vs. Leatherette (G935): Acoustic & Heat Trade-Offs",
+      "html": "<p>The biggest real-world difference between Artemis Spectrum and Lightsync pads is surface material rather than size. Logitech originally shipped the G633 and G933 with open-weave sports mesh filled with medium-soft polyurethane foam. That weave breathes surprisingly well during four-hour raid nights, though its porous texture lets 60–120 Hz sub-bass leak out and allows room fans or mechanical keyboard clatter to bleed in.</p><p>For the G635 and G935, Logitech switched to smooth synthetic leatherette to tighten low-end slam and passive isolation for the larger 50 mm drivers. The downside is faster heat buildup around the pinna—and eventual hydrolysis peeling once sweat breaks down the thin polyurethane coating. Fortunately, cross-compatibility gives you full freedom to pick the surface you prefer:</p><ul><li><strong>Putting G935 leatherette or aftermarket protein leather on a G633/G933:</strong> Adds roughly 2–3 dB of sub-bass weight and dampens background room noise noticeably.</li><li><strong>Putting G933 sports mesh or ice-silk cooling gel on a G635/G935:</strong> Cuts skin-contact heat dramatically during summer sessions—see our <a href=\"/cooling-gel-vs-sports-mesh-vs-velour-skin-temperature\">cooling gel vs. sports mesh vs. velour thermal comparison</a> for measured cup temperatures over 90 minutes.</li><li><strong>Upgrading to 50 kg/m³ viscoelastic foam:</strong> Both stock Logitech cushions compress down to ~14 mm after a year, letting the hard driver baffle touch your outer ear. Thick 24 mm cooling-gel upgrades like Wicked Cushions WC FreeZe or Soulwit pads restore ear clearance and relieve clamp pressure over eyeglasses.</li></ul>"
+    },
+    {
+      "id": "incompatible-logitech-models-g432-g-pro-x",
+      "heading": "Models That Do NOT Fit: G432, G430 & G Pro X",
+      "html": "<p>Many third-party marketplaces lump unrelated Logitech gaming headsets together in search results, leading buyers to order the wrong silhouette. Two popular Logitech families look deceptively close in thumbnail photos yet fail on the cup:</p><h3>Logitech G432, G430, G332 &amp; G230</h3><p>Although the G432 shares Logitech's angular blue-and-black aesthetic and also uses a perimeter lip groove, its earcups measure roughly 96 × 78 mm—almost a full centimeter shorter and narrower than the G935. Trying to stretch a G432 cushion onto a G935 rim tears the elastic vinyl skirt, while mounting oversized G935 pads onto a G432 leaves loose folds that slide off the bezel mid-match.</p><h3>Logitech G Pro, G Pro X &amp; G Pro X 2 Lightspeed</h3><p>Logitech's esports Pro lineup ditches the angular D-shape altogether in favor of a rounded ~100 × 84 mm studio-style oval inspired by Beyerdynamic/HyperX shells. Even though they also mount via a perimeter tuck-in channel, the oval curve never seats evenly around the squared-off corners of a G635 or G935. If you own a Pro-series headset instead, follow our <a href=\"/how-to-replace-logitech-g-pro-x-g-pro-x-2-ear-pads\">Logitech G Pro X and G Pro X 2 pad swap walkthrough</a>. Likewise, Razer owners checking cross-brand cushions should verify exact shell dimensions in our <a href=\"/best-razer-kraken-v3-v3-pro-replacement-ear-pads\">Razer Kraken V3 and V3 Pro replacement pad guide</a> before ordering.</p>"
+    },
+    {
+      "id": "installation-and-foam-upgrade-tips",
+      "heading": "Quick Lip-Tuck Installation & Headband Swap Tips",
+      "html": "<p>Swapping cushions on a G633, G635, G933, or G935 takes under five minutes per cup without tools:</p><h3>1. Seat the Top &amp; Bottom Corners First</h3><p>Peel the old pad out of the 2 mm perimeter groove and wipe away trapped dust with a dry microfiber cloth. Align the new pad's wider vertical edge toward the rear of the earcup and anchor the top-most and bottom-most corners of the vinyl skirt into the channel first.</p><h3>2. Walk the Skirt Around Using a Plastic Spudger</h3><p>Pinch the pad gently against the cup face with one hand while working the remaining skirt edge smoothly into the recess using your thumb or a flat plastic spudger. Never use a metal screwdriver—slipping across the thin vinyl rim punctures fresh leatherette instantly.</p><h3>3. Snap In a Fresh Headband Cushion</h3><p>Slide a fingernail under one end of the top headband carrier strip, pop the six plastic retaining clips upward, and snap the new G935/G633 headband strip straight down until every tab clicks flush.</p>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "logitech-g935-soulwit-gel",
+      "badge": "Best Overall Upgrade",
+      "title": "Soulwit Cooling Gel Ear Pads for Logitech G935/G635/G933/G633",
+      "brand": "Soulwit",
+      "subtitle": "Ice-silk top fabric over cooling gel layer and high-density memory foam",
+      "features": [
+        "Precision-cut D-shaped skirt fits G633, G635, G933, and G935 rims",
+        "Cooling gel + ice-silk wrap stays cooler than stock G935 pleather",
+        "Includes matching replacement headband cushion in most kits"
+      ],
+      "queryUS": "Soulwit Cooling Gel Ear Pads Logitech G935 G635 G933 G633",
+      "queryES": "Soulwit gel frio almohadillas Logitech G935 G635 G933",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "logitech-g935-wc-freeze",
+      "badge": "Best Heavy-Duty Build",
+      "title": "Wicked Cushions WC FreeZe G935 / G933 Cooling Pads",
+      "brand": "Wicked Cushions",
+      "subtitle": "Extra-thick reinforced stitching with sports-weave top and PU sidewalls",
+      "features": [
+        "24 mm slow-rebound memory foam prevents ears from touching driver grille",
+        "Internal reinforced seams stop tearing during tight lip installation",
+        "Dual-layer gel top relieves heat and glasses temple pressure"
+      ],
+      "queryUS": "Wicked Cushions WC FreeZe Logitech G935 G933 G635",
+      "queryES": "Wicked Cushions WC FreeZe almohadillas Logitech G935",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "logitech-g933-mesh-oem",
+      "badge": "Best Breathable OEM Feel",
+      "title": "Geekria Sport Mesh Ear Pads + Headband Kit for G633/G935",
+      "brand": "Geekria",
+      "subtitle": "Breathable open-weave sports fabric matching original G933 comfort",
+      "features": [
+        "Lightweight breathable mesh prevents sweat buildup during long sessions",
+        "Maintains familiar stock G933 acoustic openness and midrange clarity",
+        "Full kit refreshes both earcups and top headband strip at once"
+      ],
+      "queryUS": "Geekria Ear Pads Logitech G933 G935 G633 G635 mesh",
+      "queryES": "Geekria almohadillas malla Logitech G933 G935",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do Logitech G933 ear pads fit the newer Logitech G935?",
+      "answer": "Yes, they are 100% interchangeable across both generations. Logitech kept the identical ~105 × 88 mm elongated D-shaped earcup housing and 2 mm perimeter tuck-in channel from the G933 when releasing the G935, so you can mount breathable G933 sports-mesh cushions onto a G935 or smooth G935 leatherette onto a G933 without modification."
+    },
+    {
+      "question": "Are the headband cushions also interchangeable between G633, G635, G933, and G935?",
+      "answer": "Yes. All four models—G633, G635, G933, and G935—use the exact same curved ABS plastic headband carrier strip with matching snap-in clip spacing underneath the top arch. Replacement headband cushions labeled for any one of those four headsets pop cleanly into the others in seconds without glue or tools."
+    },
+    {
+      "question": "Will Logitech G935 pads fit a Logitech G432 or G Pro X headset?",
+      "answer": "No. The G432, G430, and G230 headsets use a noticeably smaller ~96 × 78 mm earcup frame, while the G Pro, G Pro X, and G Pro X 2 use a rounded ~100 × 84 mm studio oval. Neither chassis accepts G633 or G935 D-shaped cushions cleanly without tearing or slipping loose."
+    }
+  ]
+}

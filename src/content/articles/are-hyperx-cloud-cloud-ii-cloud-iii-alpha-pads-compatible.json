@@ -1,0 +1,138 @@
+{
+  "id": 182,
+  "slug": "are-hyperx-cloud-cloud-ii-cloud-iii-alpha-pads-compatible",
+  "type": "informational",
+  "cluster": "gaming-headset-pads",
+  "title": "HyperX Cloud, Cloud II, Cloud III & Alpha Pad Fit Chart",
+  "metaDescription": "Exact cross-compatibility table showing which HyperX Cloud models share the classic oval stretch flange and where Cloud Stinger or Orbit S differ.",
+  "primaryKeyword": "are hyperx cloud ii cloud iii alpha ear pads interchangeable",
+  "secondaryKeywords": [
+    "do cloud ii pads fit cloud iii",
+    "do cloud alpha pads fit cloud ii",
+    "hyperx ear pad sizing chart",
+    "cloud flight vs cloud alpha pads"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Universal 100×80 mm Oval Stretch Lip",
+  "directSnippetAnswer": "Yes—HyperX Cloud, Cloud II (wired and wireless), Cloud III (wired and wireless), Cloud Alpha, Cloud Alpha S, and Cloud Alpha Wireless all share the classic ~100 × 80 mm oval stretch-lip flange, making their replacement ear pads completely interchangeable. However, Cloud Stinger, Cloud Revolver, and planar-magnetic Cloud Orbit S use completely different dimensions or clip rings and will not swap.",
+  "keyTakeaways": [
+    "Every mainline Beyerdynamic-derived HyperX chassis—Cloud I, Cloud II, Cloud III, and all Cloud Alpha variants—uses a perimeter groove lip measuring roughly 100 mm tall by 80 mm wide.",
+    "Universal oval aftermarket pads such as Wicked Cushions WC FreeZe HyperX Cloud and Soulwit Cooling Gel HyperX Cloud fit across all three mainline generations without adapters.",
+    "Cloud Flight and Cloud Flight S use a slightly flatter ~103 × 83 mm oval skirt that stretches onto Cloud II in a pinch, though dedicated Flight pads seal cleaner.",
+    "Cloud Stinger (95 mm), Cloud Revolver (110 mm oversize), and Cloud Orbit S (plastic snap-ring) are mechanically incompatible with standard Cloud II / Alpha cushions."
+  ],
+  "toc": [
+    {
+      "id": "hyperx-cloud-compatibility-matrix",
+      "label": "Complete HyperX Cloud Ear Pad Compatibility Chart"
+    },
+    {
+      "id": "why-cloud-ii-iii-alpha-fit-identically",
+      "label": "Why Cloud II, Cloud III & Alpha Share the Same Flange"
+    },
+    {
+      "id": "models-that-do-not-fit",
+      "label": "Exceptions: Stinger, Revolver & Orbit S Differences"
+    },
+    {
+      "id": "stretching-replacement-pads-safely",
+      "label": "Installing Tight Cooling Gel Pads on HyperX Grooves"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "hyperx-cloud-compatibility-matrix",
+      "heading": "Complete HyperX Cloud Ear Pad Compatibility Chart",
+      "html": "<p>HyperX has released over a dozen headsets carrying the \"Cloud\" badge since 2014, creating plenty of confusion when your original pleather starts peeling or you want deeper cooling cushions. Fortunately, Kingston and HP kept the core metal-fork earcup molding virtually unchanged across the flagship lineup. Use the bench measurements below before ordering a replacement pair:</p><table><thead><tr><th>HyperX Headset Model</th><th>Cup Outer Dimensions</th><th>Mounting Hardware</th><th>Fits Cloud II / III / Alpha Pads?</th><th>Notes &amp; Fit Nuances</th></tr></thead><tbody><tr><td>HyperX Cloud / Cloud II (Wired &amp; Wireless)</td><td>~100 × 80 mm oval</td><td>Perimeter stretch-lip groove</td><td>Yes (Reference standard)</td><td>Original Takstar Pro 80 chassis</td></tr><tr><td>HyperX Cloud III (Wired &amp; Wireless)</td><td>~101 × 81 mm oval</td><td>Perimeter stretch-lip groove</td><td>Yes (100% compatible)</td><td>Slightly angled baffle; pads fit flush</td></tr><tr><td>HyperX Cloud Alpha / Alpha S / Alpha Wireless</td><td>~100 × 80 mm oval</td><td>Perimeter stretch-lip groove</td><td>Yes (100% compatible)</td><td>Dual-chamber cup uses identical lip</td></tr><tr><td>HyperX Cloud Core / CloudX / Cloud Pro</td><td>~100 × 80 mm oval</td><td>Perimeter stretch-lip groove</td><td>Yes (100% compatible)</td><td>Shares exact Cloud II housing mold</td></tr><tr><td>HyperX Cloud Flight / Cloud Flight S</td><td>~103 × 83 mm oval</td><td>Shallow perimeter lip</td><td>Partial (slightly loose)</td><td>Cloud II pads fit tightly; Flight pads preferred</td></tr><tr><td>HyperX Cloud Stinger / Stinger 2 / Core</td><td>~95 × 78 mm compact oval</td><td>Narrow shallow lip</td><td>No (Oversized &amp; slips off)</td><td>Requires smaller Stinger-specific pads</td></tr><tr><td>HyperX Cloud Revolver / Revolver S</td><td>~110 × 90 mm large oval</td><td>Wide perimeter lip</td><td>No (Too small to stretch)</td><td>Needs oversized 110 mm cushions</td></tr><tr><td>HyperX Cloud Orbit / Orbit S</td><td>~102 × 88 mm contoured</td><td>4-tab plastic snap-in plate</td><td>No (Incompatible ring)</td><td>Uses Audeze Mobius clip plate</td></tr></tbody></table>"
+    },
+    {
+      "id": "why-cloud-ii-iii-alpha-fit-identically",
+      "heading": "Why Cloud II, Cloud III & Alpha Share the Same Flange",
+      "html": "<p>From a repair-bench standpoint, the original HyperX Cloud inherited its aluminum fork yokes and 100 × 80 mm oval ABS cup shell from the Takstar Pro 80 studio monitor. Every flagship follow-up—including the Cloud II, dual-chamber Cloud Alpha, 300-hour Cloud Alpha Wireless, and the redesigned 53 mm angled-driver Cloud III—retained that same continuous 4 mm recessed mounting channel around the cup perimeter.</p><p>Because the retention groove relies purely on an elastic PU skirt (just like the standard lip-groove mounts we document across Razer headsets in our <a href=\"/how-to-replace-razer-kraken-ear-pads-round-vs-oval\">Razer Kraken round vs. oval ear pad guide</a>), any cushion built with a matching ~100 × 80 mm elastic collar drops straight onto all three generations. The only subtle mechanical difference lies inside the baffle: the Cloud III tilts its 53 mm drivers slightly inward, which means thick 28 mm aftermarket pads like Wicked Cushions WC FreeZe HyperX Cloud actually give your ear tips extra breathing room without touching the angled grille.</p><p>Acoustically, swapping between HyperX's stock velour, stock protein leather, and aftermarket cooling gel pads shifts bass response just like other closed-back gaming headsets covered in our <a href=\"/best-razer-blackshark-v2-pro-replacement-ear-pads\">Razer BlackShark V2 Pro ear pad guide</a>: solid PU keeps sub-bass punchy and isolates LAN room noise, whereas breathable sports weave opens up treble air and drops ear temperature during six-hour sessions.</p>"
+    },
+    {
+      "id": "models-that-do-not-fit",
+      "heading": "Exceptions: Stinger, Revolver & Orbit S Differences",
+      "html": "<p>Three HyperX families break universal compatibility and trap buyers who search only for \"HyperX Cloud pads\":</p><ul><li><strong>Cloud Stinger Series:</strong> Budget Stinger and Stinger 2 cups shrink to ~95 × 78 mm. Trying to stretch Cloud II pads onto a Stinger leaves excess elastic slack that pops off the groove the moment you adjust the headband.</li><li><strong>Cloud Revolver &amp; Revolver S:</strong> Built on a wider suspension-arch frame with massive 110 × 90 mm cups, Revolver housings tear standard 100 mm Alpha pad skirts if forced over the rim.</li><li><strong>Cloud Orbit &amp; Orbit S:</strong> Based on the Audeze Mobius planar-magnetic frame, Orbit cups ditch the stretch-groove entirely for a proprietary 4-tab snap ring—similar in philosophy to dedicated magnetic or bayonet systems examined in our <a href=\"/best-steelseries-arctis-nova-pro-wireless-ear-pads\">SteelSeries Arctis Nova Pro Wireless pad roundup</a>. Check our <a href=\"/how-to-replace-razer-barracuda-x-nari-ear-pads\">Razer Barracuda X &amp; Nari replacement walkthrough</a> if you also maintain headsets that mix groove and clip mounts across generations.</li></ul>"
+    },
+    {
+      "id": "stretching-replacement-pads-safely",
+      "heading": "Installing Tight Cooling Gel Pads on HyperX Grooves",
+      "html": "<p>Premium aftermarket cushions such as Wicked Cushions WC FreeZe HyperX Cloud and Soulwit Cooling Gel HyperX Cloud intentionally use firmer elastic skirts than floppy stock pads so thick cooling gel walls stay anchored under high clamping force. Never yank the cushion straight downward—here is the clean bench method:</p><h3>Step 1: Anchor the Top Lip First</h3><p>Peel off the worn OEM cushion, verify the thin factory driver cloth is intact, and hook the top 12 o'clock edge of your new pad's elastic skirt completely inside the recessed cup slot.</p><h3>Step 2: Walk the Skirt Around with a Nylon Spudger</h3><p>Hold the anchored top edge with your left thumb while sliding your right thumb around both sides down toward 3 o'clock and 9 o'clock. As the final bottom 6 o'clock curve resists, use the flat edge of a plastic pry tool—or the smooth tip of a butter knife—to tuck the remaining skirt neatly into the channel without nicking the PU leather.</p><h3>Step 3: Rotate 15 Degrees to Seat Evenly</h3><p>Once the collar sits inside the channel, grip the outer foam wall and twist the pad gently back and forth by 10–15 degrees. That slight rotation pulls hidden elastic wrinkles smooth and seats the cooling gel face flush around the oval perimeter.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> HyperX's Cloud Alpha S and Cloud III stock boxes include both leatherette and breathable cloth pads, or just leatherette depending on the SKU. If your Cloud III feels slightly muffled out of the box, installing perforated or cooling-gel hybrid pads restores upper-midrange vocal clarity for footsteps without harshness.</div>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "hyperx-wc-freeze",
+      "badge": "Best Cooling Upgrade",
+      "title": "Wicked Cushions WC FreeZe HyperX Cloud",
+      "brand": "Wicked Cushions",
+      "subtitle": "Dual-layer cooling gel + sports weave ear pads fitting Cloud I, II, III & Alpha",
+      "features": [
+        "Confirmed universal 100 × 80 mm fit across Cloud II, Cloud III, and Alpha",
+        "Extra-thick 28 mm foam keeps ears completely off angled Cloud III drivers",
+        "Reinforced stitched seams outlast peeling stock HyperX protein leather"
+      ],
+      "queryUS": "Wicked Cushions WC FreeZe HyperX Cloud II Alpha",
+      "queryES": "Wicked Cushions WC FreeZe HyperX Cloud almohadillas",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "hyperx-soulwit-gel",
+      "badge": "Best Value Cooling",
+      "title": "Soulwit Cooling Gel HyperX Cloud",
+      "brand": "Soulwit",
+      "subtitle": "Ice-silk breathable cooling gel cushions for Cloud II, Alpha, and Cloud III",
+      "features": [
+        "Budget-friendly cooling gel upgrade typically under $20",
+        "Smooth ice-silk contact layer glides easily over gaming glasses",
+        "Precision elastic lip installs cleanly in the standard HyperX groove"
+      ],
+      "queryUS": "Soulwit Cooling Gel Ear Pads HyperX Cloud II Alpha",
+      "queryES": "Soulwit almohadillas gel refrigerante HyperX Cloud",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "hyperx-wc-padz-pu",
+      "badge": "Best Noise Isolation",
+      "title": "Wicked Cushions WC PadZ HyperX Cloud",
+      "brand": "Wicked Cushions",
+      "subtitle": "Thickened 0.7 mm PU leather cushions with 55 kg/m³ memory foam",
+      "features": [
+        "Locks in full bass impact and blocks background fan or PC noise",
+        "55 kg/m³ high-density foam resists flattening over multi-year use",
+        "Universal stretch skirt fits Cloud I/II/III, Alpha, and Audio-Technica M50x"
+      ],
+      "queryUS": "Wicked Cushions WC PadZ HyperX Cloud",
+      "queryES": "Wicked Cushions PU cuero HyperX Cloud almohadillas",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do HyperX Cloud II ear pads fit the HyperX Cloud III wired and wireless?",
+      "answer": "Yes. Both the wired and wireless HyperX Cloud III retained the classic ~101 × 81 mm oval perimeter stretch-lip groove from the Cloud II. Any genuine or third-party Cloud II / Cloud Alpha replacement pad stretches straight onto the Cloud III without adapters or loose overhang."
+    },
+    {
+      "question": "Are HyperX Cloud Alpha ear pads identical in size to Cloud II pads?",
+      "answer": "Yes, their mounting dimensions are virtually identical (~100 × 80 mm oval groove). Stock Cloud Alpha pads came with slightly plushier memory foam than early Cloud I/II leatherette pads, so installing Cloud Alpha or aftermarket cooling pads onto a Cloud II is actually a popular comfort upgrade."
+    },
+    {
+      "question": "Will Audio-Technica ATH-M50x ear pads fit on HyperX Cloud headphones?",
+      "answer": "Yes, in most cases. Standard ATH-M50x cushions share the same ~100 × 80 mm oval stretch-lip footprint as the HyperX Cloud II, Cloud III, and Cloud Alpha. Aftermarket pads from Wicked Cushions and Soulwit are frequently cross-listed for both ATH-M50x and HyperX Cloud models."
+    }
+  ]
+}

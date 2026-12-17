@@ -1,0 +1,138 @@
+{
+  "id": 94,
+  "slug": "oval-vs-round-vs-d-shaped-ear-pads-sizing-matrix",
+  "type": "informational",
+  "cluster": "jbl-universal-aftermarket",
+  "title": "Oval vs Round vs D-Shaped Ear Pads: Sizing Matrix",
+  "metaDescription": "Match universal ear pad geometry from 70mm on-ear rounds to 110mm XL studio ovals with real stretch-tolerance limits (±5mm) for secure seating.",
+  "primaryKeyword": "oval vs round vs d shaped ear pads sizing chart",
+  "secondaryKeywords": [
+    "can round ear pads fit oval cups",
+    "70mm to 110mm ear pad chart",
+    "d shaped gaming ear pads",
+    "universal ear pad stretch limit"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Universal ±5 mm Sizing Chart",
+  "directSnippetAnswer": "Match universal ear pads by measuring your headphone baffle's outer height, width, and mounting lip shape, keeping pad size within ±5 mm of the cup diameter. Round pads (70–110 mm) stretch onto slightly oval cups only within that ±5 mm elastic limit, whereas asymmetric D-shaped pads require model-matched frames or universal ovals sized to their widest span.",
+  "keyTakeaways": [
+    "Flexible PU or vinyl mounting skirts tolerate roughly ±5 mm of stretch or slack; forcing a pad smaller than 5 mm tears seam stitching and curls the flange.",
+    "Round universal pads span from 70 mm on-ear commuter cups up to 110 mm XL studio bowls (such as Brainwavz Round XL 110mm).",
+    "Standard 100 × 80 mm universal ovals (like Brainwavz Oval) fit dozens of classic studio monitors, whereas compact consumer ANC cans often drop to 90 × 72 mm.",
+    "D-shaped gaming and modern ANC pads usually hide keyed snap rings—never order a generic oval until you verify the pad slides into a lip channel rather than clicking on clips."
+  ],
+  "toc": [
+    {
+      "id": "universal-ear-pad-sizing-matrix",
+      "label": "Complete 70 mm to 110 mm Universal Ear Pad Sizing Matrix"
+    },
+    {
+      "id": "five-millimeter-stretch-limit",
+      "label": "The ±5 mm Elastic Skirt Rule Explained"
+    },
+    {
+      "id": "round-vs-oval-vs-d-shaped-fit",
+      "label": "Can Round Pads Fit Oval Cups—and What About D-Shaped Cups?"
+    },
+    {
+      "id": "inner-opening-and-pinna-clearance",
+      "label": "Checking Inner Ear Opening & Pad Thickness"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "universal-ear-pad-sizing-matrix",
+      "heading": "Complete 70 mm to 110 mm Universal Ear Pad Sizing Matrix",
+      "html": "<p>Shopping for replacement ear pads on older, discontinued, or off-brand headphones quickly turns frustrating when listings throw out numbers like \"70 mm,\" \"100 mm,\" \"XL Oval,\" or \"D-Shaped\" without explaining whether those figures measure the pad's outer rim or the headphone baffle shelf. If you haven't pulled calipers or a millimeter ruler out yet, start with our <a href=\"/how-to-measure-headphone-ear-cups-universal-ear-pads\">how to measure headphone ear cups guide</a> before ordering.</p><p>Once you have outer cup height and width in millimeters, use this shop-bench reference matrix to pick the exact universal footprint:</p><table><thead><tr><th>Pad Geometry &amp; Class</th><th>Outer Dimensions</th><th>Typical Inner Opening</th><th>Safe Cup Fit Range (±5 mm)</th><th>Common Headphone Examples</th></tr></thead><tbody><tr><td>70 mm Compact On-Ear Round</td><td>70 × 70 mm</td><td>32–36 mm</td><td>66–74 mm</td><td>JBL Tune 510BT/520BT, Sony MDR-ZX110, compact travel cans</td></tr><tr><td>80–90 mm Mid-Size Round</td><td>85 × 85 mm</td><td>42–48 mm</td><td>80–93 mm</td><td>Koss Porta/Pro mods, vintage DJ &amp; smaller studio cans</td></tr><tr><td>100 mm Standard Studio Round</td><td>100 × 100 mm</td><td>55–58 mm</td><td>95–105 mm</td><td>Beyerdynamic DT 770/990, AKG K240, HyperX Cloud (round mod)</td></tr><tr><td>110 mm XL Studio Round</td><td>110 × 110 mm</td><td>62–65 mm</td><td>105–114 mm</td><td>Brainwavz Round XL 110mm, HiFiMAN HE400se, Philips SHP9500 (adapter)</td></tr><tr><td>Standard Universal Oval</td><td>105 × 85 mm</td><td>60 × 40 mm</td><td>98–110 × 78–89 mm</td><td>Brainwavz Oval, Audio-Technica ATH-M50x, Sony MDR-7506</td></tr><tr><td>Compact Consumer Oval</td><td>92 × 74 mm</td><td>54 × 36 mm</td><td>88–96 × 70–78 mm</td><td><a href=\"/best-jbl-tune-710bt-720bt-760nc-770nc-ear-pads\">JBL Tune 710BT/720BT/770NC</a>, JBL Live 650BTNC/770NC</td></tr><tr><td>Asymmetric D-Shaped</td><td>102 × 88 mm (contoured)</td><td>62 × 42 mm</td><td>Model-specific clip ring</td><td>JBL Quantum gaming series, Razer Kraken V3, SteelSeries Arctis</td></tr></tbody></table>"
+    },
+    {
+      "id": "five-millimeter-stretch-limit",
+      "heading": "The ±5 mm Elastic Skirt Rule Explained",
+      "html": "<p>Every universal slip-on pad mounts via a thin vinyl or stitched fabric flange (often called a mounting lip or skirt) tucked behind the pad's base plate. That skirt is flexible, not infinitely stretchy. Across hundreds of aftermarket installations, ±5 mm is the hard mechanical limit before fitment fails:</p><ul><li><strong>More than 5 mm too small:</strong> Trying to stretch a 95 mm universal pad onto a 105 mm studio baffle puts severe tension on the skirt stitching. Either the vinyl lip rips halfway around the groove, or the elastic tension pulls the foam base inward so the baffle edge sits exposed and leaks sub-bass.</li><li><strong>More than 5 mm too large:</strong> Slipping a 110 mm Brainwavz Round XL onto a 98 mm cup leaves loose puckers in the skirt. Every time you adjust the headset, the pad rotates sideways or slides straight off the rim, ruining both passive noise isolation and stereo imaging.</li></ul><div class=\"pro-tip\"><strong>Technician Tip:</strong> If your oval cup measures right between two universal sizes (for example, 96 × 78 mm), pick the slightly smaller Brainwavz Oval rather than an XL round. Warm the flexible mounting lip gently in your hands for 20 seconds so the vinyl softens cleanly over the final corner without tearing.</div>"
+    },
+    {
+      "id": "round-vs-oval-vs-d-shaped-fit",
+      "heading": "Can Round Pads Fit Oval Cups—and What About D-Shaped Cups?",
+      "html": "<p>A question we get constantly from DIY modders is whether a big 100 mm or 110 mm round pad can stretch onto an oval earcup like an Audio-Technica ATH-M50x or a JBL over-ear model. Compare circumferences first: a 100 × 80 mm oval baffle has a perimeter of roughly 284 mm, whereas a 90 mm circle has a perimeter of ~283 mm. Because the circumferences match closely, a 90 mm flexible-lip round pad can technically stretch onto a 100 × 80 mm oval cup—yet it often pulls the foam unevenly and narrows the vertical inner hole for your ear.</p><p>By contrast, forcing a 110 mm round pad like Brainwavz Round XL 110mm onto a standard 100 × 80 mm oval cup leaves a 345 mm circle dangling loosely around a 284 mm rim—guaranteed slippage and severe bass leakage. Stick with Brainwavz Oval Memory Foam Pads for elliptical housings and reserve 110 mm XL rounds strictly for big circular studio baffles.</p><h3>Why D-Shaped Pads Rarely Accept Generic Universal Rings</h3><p>Asymmetric D-shaped pads feature a straight, flatter rear wall behind the earlobe and a curved front contour toward the jaw. More importantly, most modern D-shaped headsets—including models covered in our <a href=\"/how-to-replace-jbl-quantum-gaming-headset-ear-pads\">JBL Quantum headset ear pad replacement guide</a>—do not use a universal slip-on lip at all; they lock onto rigid plastic clip plates or glued bayonet frames. Attempting to stretch a generic symmetrical oval onto a D-shaped clip housing leaves air gaps along the straight rear edge unless you reuse the original plastic ring or buy an exact model-matched cushion.</p>"
+    },
+    {
+      "id": "inner-opening-and-pinna-clearance",
+      "heading": "Checking Inner Ear Opening & Pad Thickness",
+      "html": "<p>Even when an outer skirt matches your cup within ±2 mm, comfort fails if the inner cavity pinches your outer ear (pinna). Adult human pinna height averages 60 to 65 mm vertically. Universal 70 mm rounds with tiny 34 mm inner holes sit squarely <em>on</em> your ear cartilage (supra-aural), which guarantees pinch pain past 90 minutes unless headband clamp is light. True over-ear (circumaural) relief requires an inner opening at least 58 mm tall and 38 mm wide, paired with 22–28 mm of dense 48–55 kg/m³ memory foam so your ear tip clears the hard plastic driver grille.</p>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "sizing-brainwavz-xl-110",
+      "badge": "Best 110 mm Round",
+      "title": "Brainwavz Round XL 110mm Pads",
+      "brand": "Brainwavz",
+      "subtitle": "Oversized 110 mm circular memory foam cushions with 65 mm inner ear cavity",
+      "features": [
+        "Fits 105–114 mm circular studio & planar earcups",
+        "Generous 30 mm thickness keeps ears off driver baffles",
+        "High-density foam holds shape for multi-year studio use"
+      ],
+      "queryUS": "Brainwavz Round XL 110mm Replacement Ear Pads",
+      "queryES": "Brainwavz Round XL 110mm almohadillas",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "sizing-brainwavz-oval",
+      "badge": "Best Universal Oval",
+      "title": "Brainwavz Oval Memory Foam Pads",
+      "brand": "Brainwavz",
+      "subtitle": "Classic 105 × 85 mm universal oval cushions fitting dozens of studio headphones",
+      "features": [
+        "60 × 40 mm inner opening clears most adult ears cleanly",
+        "Flexible mounting skirt fits ~98–110 mm tall oval cups",
+        "Available in PU leather, velour, sheepskin & cooling gel"
+      ],
+      "queryUS": "Brainwavz Oval Memory Foam Ear Pads",
+      "queryES": "Brainwavz Oval almohadillas espuma viscoelastica",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "sizing-geekria-70mm",
+      "badge": "Best 70 mm On-Ear",
+      "title": "Geekria 70mm Universal Round Ear Pads",
+      "brand": "Geekria",
+      "subtitle": "Compact 70 mm protein-leather slip-on pads for on-ear Bluetooth and travel cans",
+      "features": [
+        "Exact 70 mm diameter for JBL Tune 510BT/520BT & Sony on-ears",
+        "Soft 45 kg/m³ memory foam eases supra-aural clamp",
+        "Stretchable back skirt mounts cleanly onto 66–74 mm rims"
+      ],
+      "queryUS": "Geekria 70mm Replacement Ear Pads Round",
+      "queryES": "Geekria 70mm almohadillas redondas auriculares",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put 100 mm round ear pads onto an oval headphone earcup?",
+      "answer": "Sometimes, if the perimeter circumferences match within ±5 mm—for instance, a 90 mm round pad can stretch onto a 100 × 80 mm oval baffle. However, a 100 mm or 110 mm round pad usually has too large a circumference for standard compact ovals, causing loose sliding and bass leaks."
+    },
+    {
+      "question": "What happens if replacement universal ear pads are 10 mm bigger or smaller than my cup?",
+      "answer": "Exceeding the ±5 mm stretch limit causes immediate fitment failure. Pads more than 5 mm too small either tear at the mounting skirt seam or fold the lip off the rim; pads more than 5 mm too big hang loosely, spin around the cup, and break your closed-back acoustic seal."
+    },
+    {
+      "question": "Are D-shaped gaming headset ear pads universal?",
+      "answer": "Rarely. Although their outer height (~100–105 mm) looks similar to standard universal ovals, most asymmetric D-shaped ear pads—such as those found on JBL Quantum or Razer Kraken V3 headsets—lock onto proprietary 4-clip or 6-clip plastic rings instead of universal slip-on channels. Always confirm the mounting backplate before ordering."
+    }
+  ]
+}

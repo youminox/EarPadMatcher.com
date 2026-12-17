@@ -1,0 +1,138 @@
+{
+  "id": 106,
+  "slug": "how-to-replace-bose-qc25-qc15-ae2-ear-pads",
+  "type": "informational",
+  "cluster": "bose-ear-pads-parts",
+  "title": "How to Replace Bose QC25, QC15 & AE2 Ear Pads",
+  "metaDescription": "Step-by-step installation guide for older Bose QuietComfort 25, QC15, and SoundLink Around-Ear II cushions including foam tab seating and glue cleanup.",
+  "primaryKeyword": "how to replace bose qc25 qc15 ae2 ear pads",
+  "secondaryKeywords": [
+    "bose qc15 cushion swap",
+    "bose ae2 ear pad install",
+    "qc25 foam scrim replacement",
+    "legacy bose ear pad guide"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "10-Tab Skirt + Adhesive L/R Scrims",
+  "directSnippetAnswer": "To replace Bose QC25, QC15, or AE2 ear pads, peel the worn cushion lip out from under the ten perimeter retaining tabs and lift off the old L/R cloth scrims. Clean sticky baffle residue with 70% isopropyl alcohol, stick down model-matched L/R scrims, then tuck the new pad's thin vinyl skirt firmly beneath all ten tabs until flat.",
+  "keyTakeaways": [
+    "Bose QC15, QC25, and SoundLink Around-Ear II (AE2 / SoundTrue AE2) share the same ~94 × 74 mm oval cup rim and 10-tab tuck-in groove.",
+    "Always clean degraded scrim adhesive off the inner plastic shelf with a barely damp 70% isopropyl swab before sticking down new L/R scrims.",
+    "QC15 headphones require solid-weave acoustic scrims tuned for their analog feedback mic, whereas QC25 and AE2 use distinct open-weave or non-ANC cloth.",
+    "Leaving even a single retaining tab unseated creates a perimeter air leak that kills sub-120 Hz bass and triggers ANC whistling on QC15 and QC25."
+  ],
+  "toc": [
+    {
+      "id": "legacy-bose-pad-differences",
+      "label": "QC25 vs. QC15 vs. AE2 Mounting & Scrim Differences"
+    },
+    {
+      "id": "tools-and-prep",
+      "label": "Tools Needed & Driver Safety Precautions"
+    },
+    {
+      "id": "step-by-step-install",
+      "label": "Step-by-Step Removal, Glue Cleanup & Tab Seating"
+    },
+    {
+      "id": "post-install-anc-seal-check",
+      "label": "Testing Your Acoustic Seal & Fixing Tab Pop-Outs"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "legacy-bose-pad-differences",
+      "heading": "QC25 vs. QC15 vs. AE2 Mounting & Scrim Differences",
+      "html": "<p>If you are keeping a classic wired Bose headset alive, good news: the outer cushion mounting system is identical across the QuietComfort 15, QuietComfort 25, and SoundLink Around-Ear II (plus older wired AE2/SoundTrue AE2 models). Each earcup uses a ~94 × 74 mm oval plastic baffle ringed by ten small retaining tabs spaced evenly around a recessed perimeter channel. A flexible 0.9 mm vinyl skirt sewn onto the back of the cushion tucks underneath those ten hooks without glue or screws.</p><p>Where these three legacy models differ is the thin adhesive-backed cloth dust mat—the acoustic scrim—covering the 40 mm driver cavity. Matching the right scrim keeps noise cancellation stable and prevents dust from settling on the driver cone.</p><table><thead><tr><th>Bose Model</th><th>Outer Pad Lip</th><th>Acoustic Scrim Type</th><th>Critical Fit Note</th></tr></thead><tbody><tr><td>QuietComfort 25 (QC25)</td><td>10-tab flexible skirt</td><td>Slotted L/R acoustic scrim</td><td>Clear feedback mic opening must stay unobstructed</td></tr><tr><td>QuietComfort 15 (QC15)</td><td>10-tab flexible skirt</td><td>Solid-weave QC15 L/R scrim</td><td>Using overly porous QC35 scrims can cause ANC hiss</td></tr><tr><td>AE2 / SoundLink AE2</td><td>10-tab flexible skirt</td><td>Lightweight dust scrim (non-ANC)</td><td>Accepts standard 10-tab pads; check seam stitching</td></tr></tbody></table><p>If you also own newer Bose headphones, note that the 10-tab interface carries forward through the QC35 II and <a href=\"/best-bose-quietcomfort-2023-qc-sc-ear-pads\">Bose QuietComfort (2023) &amp; QC SC ear pads</a>, whereas the Bose NC 700 switches to a rigid snap-on ring.</p>"
+    },
+    {
+      "id": "tools-and-prep",
+      "heading": "Tools Needed & Driver Safety Precautions",
+      "html": "<p>Unlike glued Beats pads, replacing Bose 10-tab cushions requires zero heat guns or sharp blades. Gather these safe bench items before pulling off the old rings:</p><ul><li><strong>Plastic spudger or guitar pick:</strong> Helps nudge the final two vinyl skirt sections under tight tabs without puncturing the thin pleather seam.</li><li><strong>70% isopropyl alcohol &amp; lint-free cotton swabs:</strong> Dissolves gummy, 8-year-old scrim adhesive on the outer plastic shelf safely.</li><li><strong>Dry microfiber towel:</strong> Catches crumbling black foam flakes before they fall onto the exposed driver diaphragm.</li></ul><div class=\"pro-tip\"><strong>Technician Warning:</strong> Never spray isopropyl alcohol directly into the earcup or press downward on the white/clear driver dome or tiny ANC microphone mesh. Always dampen a cotton swab lightly, wring excess liquid out on a paper towel, and wipe only the raised outer plastic bezel shelf.</div>"
+    },
+    {
+      "id": "step-by-step-install",
+      "heading": "Step-by-Step Removal, Glue Cleanup & Tab Seating",
+      "html": "<p>Set aside ten minutes at a clean, well-lit table and tackle one earcup at a time so you always have the intact cup as a visual reference.</p><h3>Step 1: Peel Out the Old Cushion &amp; Scrim</h3><p>Pinch the inner rim of the worn pad at the 6 o'clock position and pull firmly upward. The flexible vinyl flange will slide out from underneath the bottom retaining tabs, letting you peel the rest of the ring off cleanly. Next, grasp one corner of the old L or R cloth scrim and peel it slowly off the inner baffle shelf. On older QC15 and AE2 units, the perimeter glue often splits and leaves sticky gray foam streaks behind.</p><h3>Step 2: Clean Degraded Adhesive Residue</h3><p>Roll up stubborn adhesive boogers with a dry fingertip first, then trace around the narrow recessed shelf using a cotton swab barely dampened with 70% isopropyl alcohol. Let the plastic dry completely for two minutes—sticking a new scrim onto wet alcohol ruins its acrylic backing immediately. If your old pads split wide open along the bottom seam before failing, check our guide on <a href=\"/why-bose-ear-pad-seams-split-open-at-the-bottom\">why Bose ear pad seams separate</a> so your new pair avoids the same heat and moisture stress.</p><h3>Step 3: Align and Press the Fresh L/R Scrims</h3><p>Peel the backing paper off the new L and R acoustic scrims. Match the straight edge or orientation notch to the earcup housing so the printed \"L\" sits right-side up when the headband is held upright, then run a clean finger firmly around the sticky outer border for five seconds to lock the fabric flat.</p><h3>Step 4: Seat the New Skirt Using the Clock-Face Method</h3><p>Hold the new cushion over the earcup with its thickest profile toward the rear of the cup (if contoured). Tuck the vinyl skirt underneath the top 12 o'clock tab and bottom 6 o'clock tab first, then lock 3 o'clock and 9 o'clock. Work clockwise around the perimeter, pressing the cushion edge outward slightly with your thumb while sliding a plastic spudger along the groove until all ten tabs click audibly onto the skirt lip. Remember to wipe down new protein leather occasionally using our <a href=\"/how-to-clean-bose-qc35-qc45-ear-pads-safely\">Bose ear pad cleaning routine</a> to keep sweat from stiffening the skirt.</p>"
+    },
+    {
+      "id": "post-install-anc-seal-check",
+      "heading": "Testing Your Acoustic Seal & Fixing Tab Pop-Outs",
+      "html": "<p>Before calling the repair finished, run your thumb around the outer seam between the cushion and earcup shell. Every single section of the vinyl skirt should sit buried below the plastic rim lip with zero visible gaps or wavy puckering. Put the headphones on and flip the power/ANC switch on (for QC25 and QC15): an unseated tab at 5 or 7 o'clock lets ambient mid-bass leak in and can cause an electronic hum or faint wind-like feedback whistle inside the active earcup. If one corner pops back out after ten minutes, warm the vinyl skirt gently between your fingers for fifteen seconds to relax factory packaging creases, then re-tuck that tab cleanly with your plastic pick.</p>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "legacy-bose-wicked",
+      "badge": "Most Durable Seam",
+      "title": "Wicked Cushions Bose QC25/QC15 Pads",
+      "brand": "Wicked Cushions",
+      "subtitle": "Internally stitched PU leather + 50 kg/m³ memory foam for QC15, QC25 & AE2",
+      "features": [
+        "Reinforced internal stitching prevents bottom-seam splitting",
+        "Dense memory foam restores factory ANC bass depth",
+        "Includes fresh L/R acoustic scrims and clear install guide"
+      ],
+      "queryUS": "Wicked Cushions Bose QC25 QC15 AE2 ear pads",
+      "queryES": "Wicked Cushions Bose QC25 QC15 AE2 almohadillas",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "legacy-bose-soulwit",
+      "badge": "Best Value AE2 / QC25",
+      "title": "Soulwit Protein Leather Bose AE2",
+      "brand": "Soulwit",
+      "subtitle": "Soft protein-leather 10-tab cushions tailored for SoundLink AE2 & QC25",
+      "features": [
+        "Flexible 0.9 mm mounting skirt tucks smoothly under all 10 tabs",
+        "High-density foam isolates outside chatter without clamping",
+        "Bundled with L/R scrims for clean driver protection"
+      ],
+      "queryUS": "Soulwit Protein Leather Ear Pads Bose AE2 QC25",
+      "queryES": "Soulwit almohadillas Bose AE2 QC25",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "legacy-bose-geekria",
+      "badge": "OEM Depth Match",
+      "title": "Geekria QuickFit Bose QC15 / QC25 / AE2 Pads",
+      "brand": "Geekria",
+      "subtitle": "19 mm stock-thickness cushions preserving original Bose case clearance",
+      "features": [
+        "Matches original 19 mm OEM pad thickness and oval opening",
+        "Includes plastic tucking tool and L/R dust scrims",
+        "Lightweight protein leather ideal for long travel days"
+      ],
+      "queryUS": "Geekria QuickFit Ear Pads Bose QC15 QC25 AE2",
+      "queryES": "Geekria QuickFit almohadillas Bose QC15 QC25 AE2",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I reuse my old Bose QC25 or QC15 inner cloth scrims?",
+      "answer": "Only if the original scrims stayed firmly glued in place with zero tears, foam rot, or dust caking. In most 5-to-10-year-old QC15 and QC25 units, the scrim adhesive dries out and crumbles; swapping in fresh L/R scrims takes two minutes and keeps dust out of the 40 mm driver."
+    },
+    {
+      "question": "Why does my Bose QC15 whistle or hiss after installing new ear pads?",
+      "answer": "An ANC whistle almost always points to either an unseated skirt tab around the 10-hook perimeter or an overly porous aftermarket scrim. Verify all ten tabs grip the vinyl skirt tightly, and make sure a QC15 uses solid-weave QC15-matched scrims rather than thin open-mesh replacements."
+    },
+    {
+      "question": "Do Bose QC35 ear pads fit the older AE2 and SoundLink Around-Ear II?",
+      "answer": "Yes. The wired AE2, SoundTrue AE2, and wireless SoundLink Around-Ear II use the exact same ~94 × 74 mm oval baffle and 10-tab mounting groove as the QC25 and QC35 II. Just keep the scrim flat over the driver and seat every tab evenly around the oval."
+    }
+  ]
+}

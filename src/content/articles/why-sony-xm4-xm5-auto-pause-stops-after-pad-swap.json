@@ -1,0 +1,138 @@
+{
+  "id": 146,
+  "slug": "why-sony-xm4-xm5-auto-pause-stops-after-pad-swap",
+  "type": "informational",
+  "cluster": "sony-ear-pads-parts",
+  "title": "Fix Sony XM4 & XM5 Auto-Pause After Ear Pad Swap",
+  "metaDescription": "Troubleshoot broken wear-detection auto-pause on Sony WH-1000XM4 and XM5 caused by misaligned inner scrim foam, thick pad walls, or optical sensor blockage.",
+  "primaryKeyword": "sony xm4 xm5 auto pause stops working after ear pads",
+  "secondaryKeywords": [
+    "xm4 proximity sensor blocked",
+    "xm5 wear detection calibration",
+    "sony ear pad foam covering sensor",
+    "fix xm4 auto pause"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Left-Cup Wear Sensor",
+  "directSnippetAnswer": "Auto-pause usually fails after an ear pad swap because the left-cup wear sensor is obstructed or pushed out of range. On the WH-1000XM4, misaligned inner scrim foam blocks the optical infrared window. On the WH-1000XM5, unseated snap plates, damp sweat, or overly thick aftermarket foam walls disrupt the capacitive proximity sensor inside the left housing.",
+  "keyTakeaways": [
+    "Both WH-1000XM4 and WH-1000XM5 house their wear-detection hardware exclusively inside the left earcup—never the right.",
+    "XM4 uses an optical infrared proximity window on the baffle; installing generic XM3 pads or rotated inner foam blocks the window and locks playback on.",
+    "XM5 uses an internal capacitive sensor sensitive to ear-to-baffle distance, moisture, and plastic carrier plate seating.",
+    "Checking inner scrim orientation, reseating all mounting clips flush, and toggling Sound Connect wear detection resolves over 90% of post-swap failures."
+  ],
+  "toc": [
+    {
+      "id": "xm4-vs-xm5-sensor-hardware",
+      "label": "How XM4 Optical & XM5 Capacitive Sensors Differ"
+    },
+    {
+      "id": "four-pad-swap-culprits",
+      "label": "Why New Ear Pads Break Wear Detection"
+    },
+    {
+      "id": "step-by-step-diagnostic-fix",
+      "label": "Step-by-Step Repair & Sensor Check"
+    },
+    {
+      "id": "reset-calibrate-sound-connect",
+      "label": "Software Toggles & Sensor Calibration Reset"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "xm4-vs-xm5-sensor-hardware",
+      "heading": "How XM4 Optical & XM5 Capacitive Sensors Differ",
+      "html": "<p>When music keeps playing on your desk after you pull off a freshly padded Sony headset—or pauses randomly while sitting on your head—the culprit almost always lives inside the <strong>left earcup</strong>. Even though WH-1000XM4 and WH-1000XM5 pads look superficially similar in profile, Sony completely changed how the two generations detect your ear.</p><p>Understanding which sensor sits behind your left cushion determines whether you need a trimmed scrim, a flatter clip seat, or a different pad thickness altogether:</p><table><thead><tr><th>Headphone Model</th><th>Wear Sensor Type</th><th>Left-Cup Location</th><th>Primary Pad-Swap Failure Mode</th></tr></thead><tbody><tr><td>Sony WH-1000XM4</td><td>Infrared optical proximity window</td><td>Recessed smoked lens near inner baffle edge</td><td>Scrim foam flap, rotated ring, or XM3 pad blocking IR beam</td></tr><tr><td>Sony WH-1000XM5</td><td>Capacitive electrostatic sensor</td><td>Beneath inner left housing ring behind mesh</td><td>Excessive pad depth (&gt;24 mm), unclipped ring gap, or trapped moisture</td></tr></tbody></table><p>If you bought pads marketed loosely across multiple Sony generations, verify physical frame differences first in our <a href=\"/are-sony-wh-1000xm3-xm4-xm5-ear-pads-interchangeable\">Sony XM3, XM4, and XM5 pad interchangeability guide</a> before blaming the headphone PCB.</p>"
+    },
+    {
+      "id": "four-pad-swap-culprits",
+      "heading": "Why New Ear Pads Break Wear Detection",
+      "html": "<p>On the bench, four mechanical mistakes account for nearly every auto-pause failure right after a cushion replacement:</p><h3>1. Installing WH-1000XM3 Pads or Uncut Scrims on an XM4</h3><p>The older WH-1000XM3 has no optical wear sensor, so its replacement inner foam insert is solid from edge to edge. Many multi-model budget listings ship XM3-style solid inserts inside boxes labeled for the XM4. The instant that solid black foam sits over the XM4's smoked IR lens, reflected infrared light tricks the firmware into believing your ear is permanently present—disabling auto-pause completely.</p><h3>2. Rotated Left-Cup Inner Foam or Pinched Mesh</h3><p>Even when you order dedicated XM4 cushions with a die-cut sensor window, installing the left plastic mounting ring upside down or letting the loose scrim shift 8–10 mm off-center obscures half the optical diode. A partially covered IR window produces erratic pausing whenever you turn your jaw.</p><h3>3. Overly Thick Walls or Unseated XM5 Snap Plates</h3><p>The WH-1000XM5 relies on capacitive field coupling rather than line-of-sight infrared light. If you snap on extra-tall 25–28 mm aftermarket cushions, stack thick outer wraps like those compared in our <a href=\"/best-sony-wh-1000xm4-xm5-silicone-sweat-covers\">Sony XM5 and XM4 silicone sweat cover guide</a>, or leave one of the plastic retaining clips hovering 2 mm proud of the baffle, your ear sits too far from the left capacitive plate for reliable detection.</p><h3>4. Static Buildup, Finger Oils, or Residual Scrim Glue</h3><p>Tearing off factory XM4 or XM5 pads often leaves smeared pressure-sensitive adhesive or greasy fingerprints across the optical lens or capacitive zone. On the XM4, smudged glue scatters the IR beam; on the XM5, trapped sweat condensation inside a non-breathable seam holds false capacitance even after you set the headphones down.</p>"
+    },
+    {
+      "id": "step-by-step-diagnostic-fix",
+      "heading": "Step-by-Step Repair & Sensor Check",
+      "html": "<p>Grab a plastic spudger or guitar pick and inspect only the left earcup first—there is no need to pry off the right pad unless you want to inspect both scrims for dust.</p><h3>Step 1: Unclip the Left Ear Pad Cleanly</h3><p>Insert a flat plastic card between the outer leather skirt and housing rim on the left cup, then pop the five plastic clips (XM5) or six perimeter tabs (XM4) free without bending the carrier ring. On the newer flagship, follow the exact clip locations shown in our <a href=\"/how-to-replace-sony-wh-1000xm5-ear-pads\">Sony WH-1000XM5 ear pad replacement walkthrough</a> so you do not stress the thin snap posts.</p><h3>Step 2: Expose and Clean the Left Sensor Zone</h3><p>With the left pad removed, inspect the inner baffle face. On an XM4, locate the small rectangular dark window near the inner rim and wipe it gently with a dry lens cloth (avoid soaking the driver mesh with alcohol). On an XM5, dry any condensation along the inner ring with a microfiber towel and inspect the thin dust sheet for torn corners bunched over the perimeter.</p><h3>Step 3: Verify Scrim Cutout Alignment (XM4) or Pad Thickness (XM5)</h3><p>Hold the left replacement pad and foam insert over the baffle before snapping it down. On an XM4, confirm the rectangular cutout in the black scrim foam aligns dead-center over the optical window—if your kit shipped with solid foam, use sharp manicure scissors to cut a clean 10 × 6 mm notch matching the factory opening, or upgrade to precut cushions with dedicated sensor framing. On an XM5, check that the cushion uncompressed depth sits near 20–22 mm and every perimeter clip locks completely flush with zero wobble.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> Before clipping the left pad back in, test the bare sensor while streaming music from your phone. Cover the XM4 optical window with your thumb and pull it away—music should pause within 1–2 seconds. On an XM5, hover your palm flat over the left baffle mesh and withdraw it. If the bare sensor responds instantly, the hardware is healthy and the replacement pad geometry or scrim was solely to blame.</div>"
+    },
+    {
+      "id": "reset-calibrate-sound-connect",
+      "heading": "Software Toggles & Sensor Calibration Reset",
+      "html": "<p>Occasionally, swapping pads while the headset is powered on leaves Sony's wear-detection baseline calibrated to the old collapsed cushion spacing. Refreshing the firmware state clears stubborn false triggers:</p><ul><li><strong>Toggle Wear Detection in Sony Sound Connect:</strong> Open the app, navigate to <em>System</em>, switch <em>Pause when headphones are taken off</em> off, wait 10 seconds, and turn it back on while wearing the headphones properly.</li><li><strong>Check Automatic Power Off Interaction:</strong> Confirm <em>Automatic Power Off</em> is set to your preferred timer so you can tell whether auto-pause failed or the headset simply stayed awake on standby.</li><li><strong>Run a Soft Hardware Reset:</strong> Power the headphones off, hold the Power button and NC/AMB button simultaneously for 7 seconds until the blue LED flashes four times, then re-test playback removal.</li><li><strong>Avoid Crushing Left-Cup Foam in Storage:</strong> Storing oversized pads face-down inside an undersized pouch compresses one wall unevenly and tilts capacitive distance; keep extra cushion depth protected inside a deeper contoured travel shell rather than forcing the stock zipper shut.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "xm4-soulwit-cutout",
+      "badge": "Best Sensor-Ready XM4",
+      "title": "Soulwit Replacement Pads with Sensor Cutout",
+      "brand": "Soulwit",
+      "subtitle": "WH-1000XM4 pads with precut left optical window scrim and 50 kg/m³ foam",
+      "features": [
+        "Dedicated rectangular cutout keeps XM4 IR sensor unobstructed",
+        "High-density protein leather preserves factory ANC seal",
+        "Pre-installed plastic mounting ring snaps in cleanly"
+      ],
+      "queryUS": "Soulwit WH-1000XM4 replacement ear pads sensor cutout",
+      "queryES": "Soulwit almohadillas WH-1000XM4 sensor",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "xm4-wicked-cushions",
+      "badge": "Most Durable XM4",
+      "title": "Wicked Cushions WH-1000XM4 Pads",
+      "brand": "Wicked Cushions",
+      "subtitle": "Stitched PU leather XM4 cushions engineered with left sensor alignment",
+      "features": [
+        "Correct left-cup IR cutout keeps auto-pause working reliably",
+        "Reinforced stitched seams resist splitting over years of travel",
+        "Added foam depth relieves ear-tip contact against driver mesh"
+      ],
+      "queryUS": "Wicked Cushions Sony WH-1000XM4 ear pads",
+      "queryES": "Wicked Cushions almohadillas Sony WH-1000XM4",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "xm5-soulwit-pads",
+      "badge": "Best XM5 Fit",
+      "title": "Soulwit WH-1000XM5 Replacement Ear Pads",
+      "brand": "Soulwit",
+      "subtitle": "Slim 20 mm OEM-profile XM5 cushions calibrated for capacitive wear detection",
+      "features": [
+        "Accurate 20 mm wall depth preserves XM5 capacitive sensor range",
+        "Exact 5-clip rigid backing plate locks flush with zero gap",
+        "Smooth protein leather restores stock comfort and ANC"
+      ],
+      "queryUS": "Soulwit Sony WH-1000XM5 replacement ear pads",
+      "queryES": "Soulwit almohadillas Sony WH-1000XM5",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which earcup contains the auto-pause sensor on Sony WH-1000XM4 and XM5?",
+      "answer": "Both the Sony WH-1000XM4 and WH-1000XM5 place their wear-detection sensor solely inside the left earcup. The right earcup contains acoustic damping mesh and drivers only, so post-swap auto-pause issues almost always trace back to the left cushion, left inner scrim, or left snap-in mounting plate."
+    },
+    {
+      "question": "Can I cut a hole in generic XM3 pads to restore auto-pause on my XM4?",
+      "answer": "Yes, carefully. If you already installed solid-foam WH-1000XM3 inserts onto an XM4, unclip the left pad, mark the exact outline of the rectangular optical window on the inner foam scrim, and trim a clean 10 × 6 mm opening with sharp scissors so infrared light reaches the lens without stray fiber blockage."
+    },
+    {
+      "question": "Why does my Sony WH-1000XM5 keep playing with thick aftermarket pads?",
+      "answer": "The XM5 uses a capacitive proximity sensor rather than an optical window. Extra-thick 25 mm+ pads, unclipped mounting plates, or stacked silicone sweat covers push your ear slightly outside the capacitive sensing threshold. Switching back to 20–21 mm OEM-profile pads and seating all five clips flush usually restores detection."
+    }
+  ]
+}

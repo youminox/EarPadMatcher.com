@@ -1,0 +1,147 @@
+{
+  "id": 32,
+  "slug": "how-to-replace-sennheiser-hd-600-hd-650-hd-6xx-ear-pads",
+  "type": "informational",
+  "cluster": "sennheiser-audiophile-pads",
+  "title": "How to Replace Sennheiser HD 600, HD 650 & 6XX Pads",
+  "metaDescription": "Step-by-step snap-bezel removal and installation guide for Sennheiser HD 600, HD 650, HD 6XX, and HD 660S2 ear pads and inner acoustic foam disks.",
+  "primaryKeyword": "how to replace sennheiser hd 600 hd 650 hd 6xx ear pads",
+  "secondaryKeywords": [
+    "sennheiser hd 6xx pad installation",
+    "hd 650 ear pad snap ring",
+    "replace hd 600 foam disk",
+    "pull off sennheiser 650 pads"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Snap-In Oval Retention Ring",
+  "directSnippetAnswer": "To replace Sennheiser HD 600, HD 650, or HD 6XX ear pads, grip the inner edge of the worn cushion firmly and pull straight outward perpendicular to the earcup until the oval plastic snap ring pops free with a sharp click. Lay the thin inner acoustic foam disk flat inside the baffle recess, align the replacement pad's backing frame, and press evenly around 12, 3, 6, and 9 o'clock until every perimeter tab locks flush.",
+  "keyTakeaways": [
+    "Sennheiser HD 580, HD 600, HD 650, Drop HD 6XX, HD 58X Jubilee, HD 660S, and HD 660S2 share the exact same oval snap-bezel mounting frame.",
+    "A loud plastic snap when pulling old pads off is completely normal—the retention ring pops out of an injection-molded groove without glue or screws.",
+    "Never throw away or skip the loose oval inner foam disk unless your new kit includes a fresh pair; it protects the exposed 300-ohm voice coil capsule and tames 6 kHz treble peaks.",
+    "Press straight down along the rigid inner plastic flange rather than crushing the soft velour dome so all locking tabs click cleanly beneath the housing lip."
+  ],
+  "toc": [
+    {
+      "id": "hd600-chassis-compatibility",
+      "label": "HD 600-Series Snap-Ring & Foam Disk Compatibility"
+    },
+    {
+      "id": "removing-worn-pads-safely",
+      "label": "Pulling Old Pads Off Without Damaging the Baffle"
+    },
+    {
+      "id": "replacing-inner-foam-disk",
+      "label": "Inspecting & Seating the Inner Acoustic Foam Disk"
+    },
+    {
+      "id": "snapping-new-hd600-pads",
+      "label": "Snapping Replacement Oval Cushions Flush"
+    },
+    {
+      "id": "post-swap-checks-and-care",
+      "label": "Post-Install Acoustic Checks & Longevity Tips"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "hd600-chassis-compatibility",
+      "heading": "HD 600-Series Snap-Ring & Foam Disk Compatibility",
+      "html": "<p>For over three decades, Sennheiser has built its flagship reference open-back chassis around a uniform oval earcup mold. Whether you own a vintage HD 580 Precision, a marbled HD 600, an HD 650, a Massdrop/Drop x Sennheiser HD 6XX, an HD 58X Jubilee, an HD 660S, or the newer HD 660S2, every ear pad attaches through the exact same oval snap-in plastic retention bezel (~102 × 78 mm outer footprint) paired with a loose ~2 mm thin oval inner foam disk.</p><p>Keep in mind that this narrow oval snap frame is strictly limited to the 600-family chassis. It will not clip onto the wider angled 500-series housings profiled in our <a href=\"/best-sennheiser-hd-599-hd-560s-replacement-ear-pads\">Sennheiser HD 599 and HD 560S ear pad comparison</a>, nor does it use the stretchable perimeter skirt found on closed-back studio models like those in our <a href=\"/best-audio-technica-ath-m50x-replacement-ear-pads\">Audio-Technica ATH-M50x pad guide</a>.</p><table><thead><tr><th>Headphone Model</th><th>Nominal Pad Depth</th><th>Inner Foam Disk</th><th>Stock Pad Part / Material</th><th>Shared Snap Ring</th></tr></thead><tbody><tr><td>Sennheiser HD 580 / HD 600</td><td>24 mm</td><td>Included loose oval sponge</td><td>OEM 050635 Open-Cell Velour</td><td>Yes</td></tr><tr><td>Sennheiser HD 650 / Drop HD 6XX</td><td>24 mm</td><td>Included loose oval sponge</td><td>OEM 050635 Open-Cell Velour</td><td>Yes</td></tr><tr><td>Drop x Sennheiser HD 58X Jubilee</td><td>24 mm</td><td>Slightly denser acoustic felt/foam</td><td>OEM Velour (050635 fit)</td><td>Yes</td></tr><tr><td>Sennheiser HD 660S / HD 660S2</td><td>24 mm</td><td>Included loose oval sponge</td><td>OEM 050635 Open-Cell Velour</td><td>Yes</td></tr></tbody></table>"
+    },
+    {
+      "id": "removing-worn-pads-safely",
+      "heading": "Pulling Old Pads Off Without Damaging the Baffle",
+      "html": "<p>You need zero screwdrivers, pry tools, or adhesive solvents for an HD 600-series cushion change. Extend both stainless-steel headband sliders three clicks so the ear cups hang comfortably over a clean microfiber mat.</p><h3>1. Pinch Inside the Oval Ear Opening</h3><p>Slide two fingertips inside the ear opening near 6 o'clock (the bottom curve of the oval) and hook underneath the rigid plastic backing ring—not just the compressed velour upholstery. Pulling solely on old fabric can peel decaying foam away from the snap frame while leaving the plastic ring stuck inside the cup.</p><h3>2. Pull Straight Perpendicular to the Grille</h3><p>Hold the matte plastic outer earcup shell steady with your other hand and pull firmly straight away from the driver baffle. Expect a crisp, surprisingly loud <em>pop</em> as the ABS retention ring clears the recessed housing groove. Once the bottom arch releases, work your fingers smoothly up both sides until the entire oval cushion lifts clean.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> Never touch or poke the exposed white acoustic silk baffle ring or shimmering transducer dome sitting underneath the foam disk. Even light fingernail pressure can dimple the delicate 300-ohm diaphragm foil.</div>"
+    },
+    {
+      "id": "replacing-inner-foam-disk",
+      "heading": "Inspecting & Seating the Inner Acoustic Foam Disk",
+      "html": "<p>Sitting directly inside the plastic baffle lip beneath each pad is a thin, oval dark-gray acoustic foam disk. On five- to ten-year-old HD 600 or HD 650 headphones, that thin sponge frequently suffers from polyurethane dry rot—turning sticky, crumbly, or flaking black dust onto the driver mesh.</p><h3>1. Clean Out Crumbling Foam Residue Safely</h3><p>If your existing foam disks remain flexible and springy, reuse them after lifting stray hairs with a dry soft artist brush or rubber air-blower bulb. If they crumble or smear black tar when pinched, discard them carefully, tilt the earcup face-down so dust falls outward away from the driver, and install a fresh pair of genuine Sennheiser foam disks.</p><h3>2. Tuck the Oval Disk Under the Baffle Lip</h3><p>Lay the new or cleaned foam disk completely flat over the transducer baffle inside the recessed perimeter ridge. Make sure no corner curls upward across the snap groove—otherwise the pad's plastic ring will pinch the foam edge and fail to seat flush.</p>"
+    },
+    {
+      "id": "snapping-new-hd600-pads",
+      "heading": "Snapping Replacement Oval Cushions Flush",
+      "html": "<p>Before pressing your replacement pair into place—whether genuine factory velour or an aftermarket set chosen from our <a href=\"/best-sennheiser-hd-600-hd-650-hd-6xx-ear-pads\">best Sennheiser HD 600, HD 650, and HD 6XX ear pads guide</a>—inspect the back of the cushion. Some third-party pads (like Dekoni) include a fixed rear acoustic mesh fused onto the ring; if so, double-check whether the manufacturer advises keeping or removing the loose Sennheiser foam disk so you don't double-damp treble.</p><h3>1. Center the Oval Backing Plate</h3><p>Sennheiser 050635 cushions are symmetrical left-to-right and top-to-bottom. Position the oval pad squarely over the cup recess so the thin inner foam disk stays centered underneath without sliding sideways.</p><h3>2. Click at 12, 6, 3, and 9 O'Clock</h3><p>Press your thumbs firmly along the <strong>inner plastic flange edge</strong> (around the inside rim of the ear opening) at 12 o'clock and 6 o'clock first until you hear and feel two sharp clicks. Repeat at 3 o'clock and 9 o'clock, then run thumb pressure around the diagonal corners until the entire backing ring locks underneath the bezel ledge.</p><h3>3. Inspect Under Bright Light</h3><p>Tilt each earcup sideways against a desk lamp and trace the seam where the velour lip meets the housing. Gently tug the outer cushion edge at four points: a properly seated pad feels rock-solid with zero vertical play or visible gap.</p>"
+    },
+    {
+      "id": "post-swap-checks-and-care",
+      "heading": "Post-Install Acoustic Checks & Longevity Tips",
+      "html": "<p>Once both pads lock in, play a familiar vocal track at moderate volume. Fresh 24 mm open-cell pads restore exact driver-to-ear spacing, tightening upper-midrange shoutiness at 3 kHz and opening treble air back to factory levels—a direct demonstration of the physics covered in our <a href=\"/how-ear-pad-material-changes-headphone-sound-signature\">guide to how ear pad material changes sound signature</a>.</p><ul><li><strong>Expect a Brief Break-In:</strong> Brand-new Sennheiser 050635 cushions feel firmer for the first 10 to 15 hours of clamping before warming and contouring cleanly around eyeglass arms.</li><li><strong>Rotate & Lint-Roll Monthly:</strong> Because open-cell velour grabs dust and pet hair easily, swipe a mild lint roller across the cushion faces every few weeks rather than waiting for oils to mat the nap down.</li><li><strong>Know When Foam Is Spent:</strong> Once compressed pad depth drops near 15 mm (roughly every 12 to 18 months of daily listening), washing no longer restores elasticity—swap in a fresh pair to protect your neutral HD 600/650 midrange.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "hd6xx-oem-050635",
+      "badge": "Factory OEM Kit",
+      "title": "Sennheiser Genuine OEM 050635 Velour Ear Pads",
+      "brand": "Sennheiser",
+      "subtitle": "Original replacement velour pads + pair of inner acoustic foam disks",
+      "features": [
+        "Preserves exact HD 600, HD 650 & HD 6XX reference midrange",
+        "Includes fresh pair of loose oval inner transducer foam disks",
+        "Factory snap-in bezel clicks cleanly with zero edge gaps"
+      ],
+      "queryUS": "Sennheiser 050635 Replacement Ear Pads HD 650 HD 600",
+      "queryES": "Sennheiser 050635 almohadillas originales HD 650 HD 600",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "hd6xx-oem-foam-disks",
+      "badge": "Essential Inner Screen",
+      "title": "Sennheiser Genuine HD 600 / HD 650 Inner Foam Disks",
+      "brand": "Sennheiser",
+      "subtitle": "Replacement oval transducer dust & treble-damping sponge inserts",
+      "features": [
+        "Replaces sticky, crumbling dry-rotted foam on older HD 580/600/650 sets",
+        "Protects exposed 300-ohm driver capsules from hair and dust",
+        "Exact OEM acoustic porosity prevents unwanted 6 kHz treble spikes"
+      ],
+      "queryUS": "Sennheiser HD 600 HD 650 replacement foam disks",
+      "queryES": "Sennheiser HD 600 HD 650 discos espuma repuesto",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "hd6xx-dekoni-velour",
+      "badge": "Long-Life Upgrade",
+      "title": "Dekoni Audio Elite Velour for HD 600 / HD 650 / 6XX",
+      "brand": "Dekoni Audio",
+      "subtitle": "55 kg/m³ slow-rebound memory foam velour cushions with snap bezel",
+      "features": [
+        "Lasts 2–3× longer than factory open-cell sponge under tight clamp",
+        "Integrated snap-in frame installs with the same 4-point thumb click",
+        "Ultra-plush velour reduces temple pressure over eyeglass frames"
+      ],
+      "queryUS": "Dekoni Audio Elite Velour Sennheiser HD 600 HD 650",
+      "queryES": "Dekoni Elite Velour almohadillas Sennheiser HD 650",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the loud popping sound normal when pulling off Sennheiser HD 650 or HD 6XX ear pads?",
+      "answer": "Yes. Sennheiser secures its 600-series cushions using a stiff oval plastic retention ring snapped firmly underneath an injection-molded bezel lip. Pulling straight outward produces a sharp, loud plastic click as the ring pops past the groove—provided you pull perpendicular to the baffle, it will not harm the earcup."
+    },
+    {
+      "question": "Do I still use the thin inner foam disk when installing Dekoni pads on my HD 6XX?",
+      "answer": "Dekoni Elite pads for the HD 600 series already include a thin rear acoustic scrim stitched onto the backing plate, so you can remove disintegrating factory foam disks without leaving the driver completely bare. Keeping clean OEM foam disks underneath Dekoni pads slightly softens upper treble by another ~1 dB if you prefer a darker tilt."
+    },
+    {
+      "question": "Are left and right Sennheiser HD 600 / HD 650 ear pads different?",
+      "answer": "No. Genuine Sennheiser 050635 cushions and matching aftermarket snap-ring pads are completely symmetrical left-to-right and top-to-bottom. Simply align the oval mounting plate cleanly over either earcup and press along the inner rim until all perimeter tabs click flush."
+    }
+  ]
+}

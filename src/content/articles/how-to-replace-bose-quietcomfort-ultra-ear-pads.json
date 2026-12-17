@@ -1,0 +1,147 @@
+{
+  "id": 60,
+  "slug": "how-to-replace-bose-quietcomfort-ultra-ear-pads",
+  "type": "informational",
+  "cluster": "bose-ear-pads-parts",
+  "title": "How to Replace Bose QuietComfort Ultra Ear Pads",
+  "metaDescription": "Step-by-step installation guide for Bose QuietComfort Ultra's 2-piece outer trim ring and cushion flange so CustomTune ANC stays calibrated.",
+  "primaryKeyword": "how to replace bose quietcomfort ultra ear pads",
+  "secondaryKeywords": [
+    "qc ultra ear pad removal",
+    "bose ultra cushion ring install",
+    "qc ultra scrim orientation",
+    "replace bose ultra pads"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Ultra Snap-In Collar",
+  "directSnippetAnswer": "To replace Bose QuietComfort Ultra ear pads, grip the cushion's flexible mounting flange—never the metallic outer cup ring—and peel it outward from the recessed bezel groove. Peel off the worn L and R acoustic scrims, align the new scrims around the feedback microphone and wear-sensor window, then tuck the replacement flange evenly around the rim.",
+  "keyTakeaways": [
+    "Bose QuietComfort Ultra uses a proprietary recessed perimeter channel and cushion flange that is incompatible with QC35 II, QC45, or QC (2023) pads.",
+    "Always pull from the inner cushion mounting skirt rather than prying the anodized outer decorative trim ring on the earcup shell.",
+    "Proper L and R acoustic scrim orientation prevents blocking the right-cup optical wear sensor and keeps CustomTune calibration accurate.",
+    "Even a tiny 2 mm gap along the lower jaw seam disrupts the CustomTune startup chime and causes audible sub-150 Hz ANC wobble."
+  ],
+  "toc": [
+    {
+      "id": "qc-ultra-2-piece-bezel-anatomy",
+      "label": "Anatomy of the QC Ultra Outer Trim Ring & Cushion Flange"
+    },
+    {
+      "id": "removing-worn-qc-ultra-pads-safely",
+      "label": "Step 1: Removing Worn Pads Without Stressing the Trim Ring"
+    },
+    {
+      "id": "qc-ultra-scrim-and-sensor-alignment",
+      "label": "Step 2: Replacing & Orienting the L/R Acoustic Scrims"
+    },
+    {
+      "id": "seating-new-qc-ultra-cushion-flange",
+      "label": "Step 3: Seating the Cushion Flange Into the Perimeter Channel"
+    },
+    {
+      "id": "customtune-anc-post-install-check",
+      "label": "Step 4: Verifying CustomTune Calibration & Acoustic Seal"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "qc-ultra-2-piece-bezel-anatomy",
+      "heading": "Anatomy of the QC Ultra Outer Trim Ring & Cushion Flange",
+      "html": "<p>If you have swapped pads on older QuietComfort models before, pause before pulling on the Bose QuietComfort Ultra. Unlike the exposed 10-tab rim on the <a href=\"/how-to-replace-bose-qc35-ii-qc45-ear-pads\">Bose QC35 II and QC45 ear pads</a>, the QC Ultra features a tighter, two-layer perimeter interface: a fixed metallic-finish outer trim ring integrated into the earcup housing and a recessed retention groove where the cushion's semi-rigid TPU mounting flange locks in.</p><p>Because the QC Ultra relies on Bose CustomTune—which fires a brief calibration tone into your ear canal each time you put the headphones on—both the mechanical flange seal and the inner acoustic scrim directly govern bass weight and Quiet Mode stability. Before ordering spares, verify you are buying Ultra-specific parts in our <a href=\"/best-bose-quietcomfort-ultra-replacement-ear-pads\">best Bose QuietComfort Ultra replacement ear pads guide</a>, as older pads listed in our <a href=\"/are-bose-qc25-qc35-qc45-qc2023-ear-pads-compatible\">Bose QuietComfort compatibility matrix</a> will not seat cleanly into the Ultra groove.</p><table><thead><tr><th>QC Ultra Cup Component</th><th>Design Role</th><th>Replaceable?</th><th>Technician Watchout</th></tr></thead><tbody><tr><td>Outer Decorative Trim Ring</td><td>Forms outer wall of bezel retention slot</td><td>No (part of shell)</td><td>Do not wedge metal pry tools under outer edge</td></tr><tr><td>Cushion TPU Mounting Flange</td><td>Locks pad airtight into perimeter groove</td><td>Yes (bonded to pad)</td><td>Must sit flush 360° for CustomTune lock</td></tr><tr><td>Adhesive L / R Acoustic Scrims</td><td>Damps airflow &amp; shields driver/mic</td><td>Yes (included in kits)</td><td>Avoid covering optical wear-sensor cutout</td></tr><tr><td>Feedback Mic &amp; Wear Sensor</td><td>Reads cabin pressure &amp; head placement</td><td>Permanent baffle part</td><td>Never spray liquid cleaner onto baffle</td></tr></tbody></table>"
+    },
+    {
+      "id": "removing-worn-qc-ultra-pads-safely",
+      "heading": "Step 1: Removing Worn Pads Without Stressing the Trim Ring",
+      "html": "<p>Power off the headphones completely and set them on a soft microfiber towel so the brushed aluminum yokes do not scuff against your desk. Extend both headband sliders two notches to give your fingers room around the inner earcup hinge.</p><h3>1. Locate the Inner Mounting Lip</h3><p>Slide one fingertip inside the ear cavity until you feel the firm plastic-vinyl backing ring sitting underneath the soft memory foam. Do not grab only the flaking protein leather on top—older OEM seams split easily there and leave the flange stuck in the channel.</p><h3>2. Peel Outward From 3 O'Clock Around the Rim</h3><p>Pinch the base of the cushion between your thumb inside the cup and your index finger just above the metallic trim ring. Pull steadily upward and slightly toward the center of the ear opening. The perimeter flange will pop cleanly out of the recessed groove section by section without flexing the decorative outer ring.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> Never insert a flathead screwdriver or metal blade between the painted outer trim bezel and the earcup body. That outer ring is part of the shell assembly—levering beneath it cracks the housing clips and creates permanent wind whistle.</div>"
+    },
+    {
+      "id": "qc-ultra-scrim-and-sensor-alignment",
+      "heading": "Step 2: Replacing & Orienting the L/R Acoustic Scrims",
+      "html": "<p>With both cushions removed, inspect the dark fabric scrims glued over the angled driver baffle. Even if the old scrims look intact, sweat salt and fine skin oils clog the acoustic weave over 12–18 months, altering high-frequency damping and feedback microphone sensitivity.</p><h3>1. Lift Old Scrims &amp; Clean Only the Outer Shelf</h3><p>Pick up one corner of the old scrim with a fingernail or dull nylon spudger and peel slowly across the cup so the narrow adhesive ring lifts away intact. If gummy residue lingers on the flat outer plastic shelf, wipe it lightly with a barely damp isopropyl cotton swab while keeping at least 10 mm away from the driver vents and microphone mesh.</p><h3>2. Align Left, Right &amp; Sensor Windows</h3><p>Match the printed <strong>L</strong> scrim to the left cup and the <strong>R</strong> scrim to the right cup with the headband yokes pointing upward at 12 o'clock. Check that the right scrim's adhesive perimeter and cutout align cleanly around the recessed optical wear-detection sensor and internal feedback mic port. Peel the backing liner halfway, tack the top arc flat, and smooth the adhesive edge downward with zero wrinkles.</p>"
+    },
+    {
+      "id": "seating-new-qc-ultra-cushion-flange",
+      "heading": "Step 3: Seating the Cushion Flange Into the Perimeter Channel",
+      "html": "<p>Inspect the underside of your replacement pads—whether Bose Official 20 mm OEM cushions or 22 mm Soulwit Cooling Gel upgrades—and confirm left/right orientation if your pads use asymmetrical jawline foam tapering.</p><h3>1. Anchor the 12 O'Clock Notch First</h3><p>Hold the pad centered over the baffle and feed the top edge of the TPU mounting flange straight into the recessed channel at 12 o'clock. Press inward with your thumb until you feel the lip drop underneath the retaining rim.</p><h3>2. Walk Both Thumbs Down to 6 O'Clock</h3><p>Keep one thumb pinning the top anchor while your opposite thumb guides the mounting flange into the groove down the left and right arcs toward the bottom. Because aftermarket flanges on 48–52 kg/m³ foam pads are slightly stiffer than stock, use the rounded edge of a nylon spudger—not a sharp tip—if the final 6 o'clock curve resists sliding under the bezel.</p><h3>3. Tactile 360-Degree Flush Check</h3><p>Run a fingertip smoothly around the outer seam where the leather meets the metallic trim ring. The cushion skirt should sit evenly recessed all the way around with zero raised waves or pinched flaps.</p>"
+    },
+    {
+      "id": "customtune-anc-post-install-check",
+      "heading": "Step 4: Verifying CustomTune Calibration & Acoustic Seal",
+      "html": "<p>Because Bose QuietComfort Ultra dynamically tunes both EQ and ANC at power-on, verifying your installation takes less than a minute:</p><ul><li><strong>Power-On Chime Inspection:</strong> Put the headphones on firmly over bare ears first (without glasses) and switch them on. The CustomTune chime should sound balanced left-to-right with zero metallic rattle or delayed chime misfire.</li><li><strong>Steady-Noise Seal Audit:</strong> Stand near a steady HVAC vent or box fan in Quiet Mode. Gently press each earcup inward by 2 mm; if low-frequency rumble suddenly drops quieter when pressed, an unseated flange section is leaking along that side—usually between 5 and 7 o'clock.</li><li><strong>Break-In Around Eyeglass Temples:</strong> Fresh 45–52 kg/m³ viscoelastic foam softens across your first 3–4 hours of listening, sealing more smoothly behind eyewear arms without sacrificing CustomTune repeatability.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "qc-ultra-soulwit-gel",
+      "badge": "Best Cooling Upgrade",
+      "title": "Soulwit Cooling Gel Bose QC Ultra",
+      "brand": "Soulwit",
+      "subtitle": "Ice-silk gel contact ring with sealed PU sidewalls built for QC Ultra",
+      "features": [
+        "22 mm viscoelastic foam clears ears while fitting the slim travel case",
+        "Sealed outer PU walls keep CustomTune ANC calibrated",
+        "Includes clearly marked L/R adhesive acoustic scrims"
+      ],
+      "queryUS": "Soulwit Cooling Gel Bose QC Ultra",
+      "queryES": "Soulwit almohadillas gel frio Bose QC Ultra",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "qc-ultra-bose-official",
+      "badge": "Factory Original",
+      "title": "Bose Official QC Ultra Cushion Kit",
+      "brand": "Bose",
+      "subtitle": "Genuine OEM 20 mm pleated cushions and factory L/R acoustic scrims",
+      "features": [
+        "Exact 42 kg/m³ factory foam requires zero break-in over glasses",
+        "Precision-matched acoustic scrims for stock CustomTune EQ",
+        "Drops effortlessly into the original Ultra zippered shell"
+      ],
+      "queryUS": "Bose Official QC Ultra Cushion Kit",
+      "queryES": "Bose almohadillas originales QC Ultra",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "qc-ultra-spudger-tool",
+      "badge": "Safe Install Tool",
+      "title": "iFixit Nylon Pry Spudger Opening Set",
+      "brand": "iFixit",
+      "subtitle": "Non-marring nylon tools for lifting old scrims and tucking tight flanges",
+      "features": [
+        "Soft nylon tip avoids scratching QC Ultra metallic cup trim",
+        "Peels old scrim adhesive cleanly from the outer baffle shelf",
+        "Reusable across Bose, Sony, Sennheiser, and gaming headsets"
+      ],
+      "queryUS": "iFixit Nylon Pry Spudger opening tool set",
+      "queryES": "iFixit Spudger herramienta apertura nylon",
+      "ctaLabel": "View Tool Kit on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use Bose QC45 or QC35 II ear pads on the Bose QuietComfort Ultra?",
+      "answer": "No. While the earcups look similar in overall oval height, the Bose QuietComfort Ultra uses a narrower recessed perimeter bezel groove and slightly shifted cup proportions. Forcing a QC45 or QC35 II cushion onto an Ultra shell leaves bottom air leaks that disrupt CustomTune calibration and weaken Quiet Mode attenuation."
+    },
+    {
+      "question": "Do I really need to replace the L and R acoustic scrims inside my QC Ultra?",
+      "answer": "Yes. Reusing sweat-saturated or torn factory scrims exposes the driver diaphragm and feedback microphone to dust and alters airflow resistance inside the cup. Installing the fresh L and R scrims included with quality kits keeps both left and right channels balanced and protects the optical wear sensor."
+    },
+    {
+      "question": "Why does CustomTune sound uneven right after installing new Ultra ear pads?",
+      "answer": "Uneven CustomTune sound almost always points to a small unseated section of the cushion flange—typically near the bottom 6 o'clock curve—or a wrinkled acoustic scrim touching the inner baffle mic. Run a finger along the entire bezel seam to press the flange flush, then power-cycle the headset."
+    }
+  ]
+}

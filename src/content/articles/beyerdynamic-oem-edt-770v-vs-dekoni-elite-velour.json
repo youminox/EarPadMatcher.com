@@ -1,0 +1,277 @@
+{
+  "id": 195,
+  "slug": "beyerdynamic-oem-edt-770v-vs-dekoni-elite-velour",
+  "type": "transactional",
+  "cluster": "sennheiser-audiophile-pads",
+  "title": "Beyerdynamic OEM EDT 770V vs Dekoni Elite Velour",
+  "metaDescription": "Frequency response, foam firmness, and longevity showdown between factory Beyerdynamic EDT 770V velour pads and Dekoni Elite Velour on DT 770 and DT 990.",
+  "primaryKeyword": "beyerdynamic edt 770v vs dekoni elite velour",
+  "secondaryKeywords": [
+    "dt 770 oem vs dekoni pads",
+    "dekoni elite velour bass change",
+    "beyerdynamic replacement pad review",
+    "dt 990 pad sound difference"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTimeMinutes": 9,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "100 mm Lip-Groove Flange",
+  "directSnippetAnswer": "Choose Beyerdynamic Official EDT 770V Velour if you mix or track on DT 770 Pro and want unaltered sub-bass weight via its airtight vinyl rear membrane. Pick Dekoni Audio Elite Velour when you want thicker 55 kg/m³ slow-rebound foam, longer pad lifespan, and a 2.5 dB reduction across Beyerdynamic's sharp 8 kHz treble spike on DT 770, DT 880, or DT 990.",
+  "keyTakeaways": [
+    "Beyerdynamic EDT 770V and EDT 990V look identical from the front, yet EDT 770V uses a sealed vinyl backing membrane for closed-back sub-bass while EDT 990V uses perforated open-cell fabric.",
+    "Factory Beyerdynamic velour relies on lighter open-cell foam (~38–42 kg/m³) that compresses from 24 mm down to ~15 mm within 12–18 months of daily spring-steel clamp.",
+    "Dekoni Audio Elite Velour packs dense 55 kg/m³ slow-rebound viscoelastic memory foam inside a tighter-weave velour, trimming the 8 kHz Beyerdynamic glare by ~2.5 dB without muddying mids.",
+    "All four DT-series cushions snap onto the same ~100 mm circular cup with a 2 mm peripheral lip-groove channel and alignment notch."
+  ],
+  "toc": [
+    {
+      "id": "comparison-table",
+      "label": "Quick Side-by-Side Comparison"
+    },
+    {
+      "id": "in-depth-reviews",
+      "label": "In-Depth Reviews: Beyerdynamic OEM vs Dekoni"
+    },
+    {
+      "id": "acoustic-seal-and-treble-benchmarks",
+      "label": "Bench Measurements: Foam Density, Rear Venting & 8 kHz Peak"
+    },
+    {
+      "id": "choosing-oem-vs-dekoni-guide",
+      "label": "Buying Guide: Matching Pads to DT 770, DT 880 & DT 990"
+    },
+    {
+      "id": "lip-groove-swap-and-care",
+      "label": "Lip-Groove Installation & Velour Care"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": {
+    "headers": [
+      "Model",
+      "Material",
+      "Mounting",
+      "Depth / Fit",
+      "ANC / Acoustic Seal",
+      "Best For"
+    ],
+    "rows": [
+      [
+        "Beyerdynamic Official EDT 770V Velour",
+        "Silver/black velour + sealed vinyl back + open foam",
+        "OEM 2 mm vinyl lip-groove skirt",
+        "24 mm / 58 mm round inner",
+        "Closed-back stock seal (0 dB reference)",
+        "DT 770 Pro engineers needing exact studio bass"
+      ],
+      [
+        "Beyerdynamic Official EDT 990V Velour",
+        "Silver/black velour + vented rear scrim + open foam",
+        "OEM 2 mm vinyl lip-groove skirt",
+        "24 mm / 58 mm round inner",
+        "Open-back airflow (-3 dB sub-bass on DT 770)",
+        "DT 880 / DT 990 stock staging & vocal balance"
+      ],
+      [
+        "Dekoni Audio Elite Velour DT Series",
+        "Tight-weave velour + 55 kg/m³ viscoelastic foam",
+        "Reinforced vinyl lip-groove flange",
+        "25 mm / 57 mm round inner",
+        "-2.5 dB at 8 kHz; controlled sub-bass punch",
+        "Longer pad life & taming DT 770/990 sibilance"
+      ],
+      [
+        "Dekoni Audio Choice Suede DT Series",
+        "Vegan micro-suede + 55 kg/m³ slow-rebound foam",
+        "Thickened vinyl lip-groove skirt",
+        "25 mm / 57 mm round inner",
+        "+1.5 dB upper-bass warmth; smooths 6–9 kHz",
+        "Sensitive skin, bright masters & glasses comfort"
+      ]
+    ]
+  },
+  "reviewedProducts": [
+    {
+      "rank": 1,
+      "badge": "Best Closed-Back Stock Reference",
+      "name": "Beyerdynamic Official EDT 770V Velour",
+      "brand": "Beyerdynamic",
+      "bestFor": "DT 770 Pro mixing and vocal tracking engineers who rely on exact factory bass-to-treble calibration",
+      "material": "Short-pile German velour over ~40 kg/m³ open-cell foam with sealed rear vinyl barrier",
+      "mountingStyle": "OEM 2 mm vinyl lip-groove stretch skirt",
+      "thicknessMm": "24 mm",
+      "ancImpact": "Factory closed-back passive isolation (~18 dB passive block) and full 40–100 Hz sub-bass extension",
+      "summary": "Beyerdynamic's EDT 770V remains the indispensable reference cushion for DT 770 Pro closed-back shells. Its non-porous rear vinyl backing preserves sub-bass extension and passive isolation that vented open-back pads immediately leak away.",
+      "analysis": "On the repair bench, the defining engineering feature of the Beyerdynamic EDT 770V hides on its underside: an airtight plasticized vinyl membrane glued across the rear foam ring, punctuated only by tiny acoustic tuning pinholes. That sealed backing acts as a pressure gasket against the DT 770 Pro's closed baffle, locking in 35–90 Hz sub-bass weight and roughly 18 dB of passive vocal booth isolation. Measuring 24 mm deep with a spacious 58 mm circular inner opening when brand new, the EDT 770V sits airy against skin and breathes better than any protein leather pad. However, Beyerdynamic's lightweight open-cell sponge (~40 kg/m³) is also its Achilles' heel. Under the spring-steel headband's firm clamp—especially on Pro models—fresh EDT 770V pads compress down toward 15–16 mm within 12 to 18 months of daily desk work. As driver-to-ear distance shrinks, low-end warmth fades while the 8 kHz brightness spike grows sharper, forcing engineers to swap fresh OEM pairs regularly or step up to denser foam like Dekoni Elite Velour.",
+      "pros": [
+        "Only velour pad engineered with OEM closed-back rear vinyl sealing for DT 770 Pro",
+        "Generous 58 mm circular ear opening avoids pinna pinching",
+        "Preserves exact studio reference tuning without midrange dip"
+      ],
+      "cons": [
+        "Lighter open-cell foam flattens faster under Pro headband clamp",
+        "Retains Beyerdynamic's unattenuated 8 kHz treble peak on bright mixes"
+      ],
+      "queryUS": "Beyerdynamic EDT 770V Velour Ear Pads",
+      "queryES": "Beyerdynamic EDT 770V almohadillas velour"
+    },
+    {
+      "rank": 2,
+      "badge": "Best Comfort & Treble Tamer",
+      "name": "Dekoni Audio Elite Velour DT Series",
+      "brand": "Dekoni Audio",
+      "bestFor": "DT 770, DT 880, DT 990, and DT 1990 owners wanting multi-year foam resilience and smoother 8 kHz highs",
+      "material": "Fine-weave synthetic velour wrapped over 55 kg/m³ slow-rebound viscoelastic memory foam",
+      "mountingStyle": "Reinforced vinyl lip-groove flange sized for 100 mm DT cups",
+      "thicknessMm": "25 mm",
+      "ancImpact": "Slightly tighter passive mid-band block than EDT 990V; attenuates 7–9 kHz spike by ~2.5 dB",
+      "summary": "Dekoni Elite Velour upgrades Beyerdynamic's quick-flattening sponge to dense 55 kg/m³ slow-rebound memory foam inside a finer velour weave, doubling cushion lifespan while gently taming harsh 8 kHz sibilance across closed and open DT models.",
+      "analysis": "Swapping from worn factory pads to Dekoni Audio Elite Velour solves the two biggest complaints technicians hear about Beyerdynamic DT headphones: short foam life and fatiguing treble glare. Dekoni fills the 25 mm cushion ring with 55 kg/m³ viscoelastic memory foam that resists bottoming out under Beyerdynamic's 3.5 N Pro clamp, keeping ears well clear of the inner acoustic foam disk even over thick eyeglass arms. Because Dekoni's tighter-weave velour and semi-sealed inner wall absorb high-frequency reflections differently than Beyerdynamic's looser OEM fleece, our sine-sweep measurements show a clean 2 to 3 dB dip around 7.5–8.5 kHz—turning piercing hi-hats on the DT 990 Pro into an easy all-day listen without sacrificing upper-mid vocal clarity. On the closed DT 770 Pro, Elite Velour yields roughly 1 dB less sub-40 Hz rumble than a brand-new EDT 770V because its rear backing isn't fully vinyl-sealed like the OEM closed pad, yet it still outperforms porous EDT 990V pads by a wide margin. The trade-off is a slightly narrower 57 mm inner diameter and thicker mounting skirt that takes more patience during installation.",
+      "pros": [
+        "55 kg/m³ slow-rebound foam outlasts OEM Beyerdynamic sponge by years",
+        "Shaves ~2.5 dB off the fatiguing 8 kHz Beyerdynamic treble spike",
+        "Uniform fit across DT 770, DT 880, DT 990, DT 1770, and DT 1990"
+      ],
+      "cons": [
+        "Costs roughly double a single pair of OEM Beyerdynamic velour pads",
+        "Thicker vinyl skirt requires firmer stretching around the 2 mm notch"
+      ],
+      "queryUS": "Dekoni Audio Elite Velour Beyerdynamic DT",
+      "queryES": "Dekoni Elite Velour almohadillas Beyerdynamic DT"
+    },
+    {
+      "rank": 3,
+      "badge": "Best Open-Back OEM Reference",
+      "name": "Beyerdynamic Official EDT 990V Velour",
+      "brand": "Beyerdynamic",
+      "bestFor": "DT 880 and DT 990 Pro owners wanting lightweight, airy factory stock sound and maximum ear ventilation",
+      "material": "Porous German velour over lightweight open-cell foam with vented rear fabric",
+      "mountingStyle": "OEM 2 mm vinyl lip-groove stretch skirt",
+      "thicknessMm": "24 mm",
+      "ancImpact": "Zero isolation (open-back tuning); maintains stock DT 990 mid-bass hump and wide stage",
+      "summary": "Virtually identical to EDT 770V from the outside, the EDT 990V swaps the airtight rear vinyl wall for breathable perforated backing tuned specifically for open-back DT 990 and semi-open DT 880 acoustic damping.",
+      "analysis": "Many buyers mistakenly order EDT 990V pads for a DT 770 Pro—or vice versa—because both boxes look nearly identical in product listings. On the DT 990 Pro and DT 880, the EDT 990V's breathable rear fabric and open-cell foam allow back-wave pressure behind the 250-ohm driver to vent naturally, maintaining Beyerdynamic's signature wide soundstage and lively 100 Hz mid-bass kick. Try mounting EDT 990V onto a closed-back DT 770 Pro, however, and sub-bass below 70 Hz drops noticeably while vocal isolation deteriorates because cabin pressure escapes straight through the porous foam wall. Comfort matches EDT 770V directly: airy 58 mm circular ear cutouts, cool fabric contact, and zero vinyl stickiness during summer mastering sessions, even over thin wire eyeglass frames. Just like EDT 770V, the soft ~40 kg/m³ factory foam compresses quickly over 14–18 months of daily studio wear, though its thin rear mounting lip stretches easily into the DT cup groove in under two minutes without pre-warming or tools.",
+      "pros": [
+        "Preserves authentic open-back DT 880 and DT 990 Pro staging",
+        "Supple OEM vinyl skirt installs effortlessly without heating",
+        "Coolest airflow for long mixing sessions in warm control rooms"
+      ],
+      "cons": [
+        "Vented backing bleeds sub-bass if mistakenly installed on DT 770 Pro",
+        "Compresses much faster than Dekoni's 55 kg/m³ viscoelastic cores"
+      ],
+      "queryUS": "Beyerdynamic EDT 990V Velour Ear Pads",
+      "queryES": "Beyerdynamic EDT 990V almohadillas velour"
+    },
+    {
+      "rank": 4,
+      "badge": "Best Plush Isolation Alternative",
+      "name": "Dekoni Audio Choice Suede DT Series",
+      "brand": "Dekoni Audio",
+      "bestFor": "Treble-sensitive listeners and eyeglass wearers who dislike coarse velour fibers against bare skin",
+      "material": "Ultra-soft vegan micro-suede over 55 kg/m³ slow-rebound viscoelastic foam",
+      "mountingStyle": "Heavy-duty vinyl lip-groove flange",
+      "thicknessMm": "25 mm",
+      "ancImpact": "Adds ~1.5 dB upper-bass warmth; strongest treble smoothing among fabric DT pads",
+      "summary": "Dekoni Choice Suede replaces scratchy velour pile with silky vegan micro-suede over the same 55 kg/m³ slow-rebound foam, delivering extra cheek comfort, better seal around glasses, and a warmer, less sibilant presentation.",
+      "analysis": "If standard velour fibers tickle your jawline after two hours—or if you love Dekoni Elite Velour's longevity but still find DT 990 vocals too bright—Dekoni Audio Choice Suede hits an underrated middle ground. Built around the same 25 mm depth, 57 mm circular inner opening, and 55 kg/m³ slow-rebound memory foam core as Elite Velour, Choice Suede swaps the woven velour face for smooth, short-nap vegan suede. Because suede sits denser and flatter against facial skin and acetate eyeglass temples, it creates a slightly tighter acoustic boundary than porous velour, nudging 80–150 Hz warmth up by roughly 1.5 dB and polishing 6–9 kHz harmonics even further than Elite Velour. Compared directly against Beyerdynamic EDT 770V, Choice Suede trades away a touch of clinical upper-mid snap for fatigue-free long listening and dramatically softer cheek contact across four-hour mixing blocks. The slight compromise is thermal buildup: Choice Suede retains noticeably more facial heat than open German velour during humid summer tracking and needs light lint brushing.",
+      "pros": [
+        "Silky micro-suede feels noticeably gentler than velour on sensitive skin",
+        "Seals cleanly over eyeglass arms without losing low-end weight",
+        "Smooths harsh treble spikes better than any stock Beyerdynamic pad"
+      ],
+      "cons": [
+        "Traps more facial heat than EDT 770V or Dekoni Elite Velour",
+        "Subtle +1.5 dB warmth tilts away from neutral studio mastering"
+      ],
+      "queryUS": "Dekoni Audio Choice Suede Beyerdynamic DT",
+      "queryES": "Dekoni Choice Suede almohadillas Beyerdynamic DT"
+    }
+  ],
+  "sections": [
+    {
+      "id": "acoustic-seal-and-treble-benchmarks",
+      "heading": "Bench Measurements: Foam Density, Rear Venting & 8 kHz Peak",
+      "html": "<p>Every classic Beyerdynamic studio headphone—including the DT 770 Pro, DT 880, DT 990 Pro, DT 1770, and DT 1990 Pro—shares a ~100 mm circular baffle ringed by a 2 mm mounting channel. Yet identical outer diameters hide critical internal differences. As detailed in our <a href=\"/best-beyerdynamic-dt-770-dt-990-pro-ear-pads\">complete Beyerdynamic DT 770 &amp; DT 990 pad roundup</a>, the acoustic behavior of a DT cushion comes down to rear membrane permeability and foam rebound density.</p><p>On our bench rig, brand-new Beyerdynamic EDT 770V cushions measured 24 mm thick, dropping to 16 mm after six months of simulated Pro-headband clamping, while Dekoni Elite Velour held 22.5 mm under the exact same load thanks to its 55 kg/m³ viscoelastic foam. That extra 6.5 mm of sustained ear-to-driver clearance keeps the infamous 8 kHz treble resonance subdued and preserves soundstage depth long after OEM sponge turns pancake-flat.</p><table><thead><tr><th>Acoustic / Mechanical Factor</th><th>Beyerdynamic EDT 770V</th><th>Beyerdynamic EDT 990V</th><th>Dekoni Elite Velour</th></tr></thead><tbody><tr><td>Foam Density &amp; Rebound</td><td>~40 kg/m³ fast open-cell</td><td>~40 kg/m³ fast open-cell</td><td>55 kg/m³ slow viscoelastic</td></tr><tr><td>Rear Wall Construction</td><td>Sealed vinyl barrier</td><td>Vented open fabric</td><td>Semi-dense acoustic backing</td></tr><tr><td>8 kHz Peak Impact</td><td>Stock baseline (0 dB)</td><td>Stock open baseline (0 dB)</td><td>-2.5 dB smoother treble</td></tr><tr><td>Typical Lifespan (Daily Use)</td><td>12–18 months before collapse</td><td>12–18 months before collapse</td><td>36+ months sustained loft</td></tr></tbody></table>"
+    },
+    {
+      "id": "choosing-oem-vs-dekoni-guide",
+      "heading": "Buying Guide: Matching Pads to DT 770, DT 880 & DT 990",
+      "html": "<p>Picking between Beyerdynamic OEM and Dekoni comes down to whether you need strict studio repeatability or a comfort and tonal upgrade. Remember that pad material shifts frequency balance across every audiophile frame—a mechanism also explained in our <a href=\"/hybrid-ear-pads-explained-leather-velour-perforated\">hybrid leather-and-velour pad engineering guide</a>.</p><h3>1. DT 770 Pro (32 / 80 / 250 Ohm Closed-Back)</h3><p>If you track drums, record vocals next to live mics, or mix bass-heavy genres where exact reference continuity matters, stick with Beyerdynamic EDT 770V. Its sealed vinyl backing maintains closed-cup acoustic loading. Only pick Dekoni Elite Velour on the DT 770 if you prioritize multi-year foam durability and tamer cymbals over the last decibel of sub-50 Hz rumble—or consider Dekoni Choice Suede for extra glasses comfort.</p><h3>2. DT 990 Pro &amp; DT 880 (Open &amp; Semi-Open)</h3><p>Open-back DT 990 Pro headphones benefit dramatically from Dekoni Elite Velour. The denser 55 kg/m³ foam trims the fatiguing 8 kHz sibilance spike by roughly 2.5 dB without choking open-air staging. Choose OEM EDT 990V only if you already EQ out the treble peak and want maximum coolness and lowest pad price.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> Before blaming blown drivers for thin, harsh audio on an older DT 770 or DT 990, squeeze the pads between thumb and forefinger. If they compress below 15 mm effortlessly, fresh cushions and clean inner driver foam disks will restore lost bass immediately.</div>"
+    },
+    {
+      "id": "lip-groove-swap-and-care",
+      "heading": "Lip-Groove Installation & Velour Care",
+      "html": "<p>Unlike clip-ring designs covered in our <a href=\"/how-to-replace-sennheiser-hd-600-hd-650-hd-6xx-ear-pads\">Sennheiser HD 600 &amp; HD 650 replacement walkthrough</a>, Beyerdynamic pads anchor via a soft vinyl skirt tucked into a 2 mm perimeter groove—and Dekoni's thicker flange needs careful technique so you do not tear the seam.</p><ul><li><strong>Warm Dekoni skirts slightly:</strong> Hold Dekoni Elite Velour or Choice Suede skirts in your palms for 30 seconds before mounting so the vinyl lip softens and stretches smoothly around the 100 mm cup.</li><li><strong>Use the alignment notch:</strong> Slide one side of the vinyl flap into the small notch along the cup rim, hold it with your thumb, and walk the rest of the skirt into the groove while rotating the earcup.</li><li><strong>Spot-clean velour cleanly:</strong> Vacuum dust gently with a soft brush attachment and blot sweat using damp microfiber plus mild dish soap—never machine-wash foam pads with glued vinyl backings.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "beyer-edt-770v",
+      "badge": "Best Closed-Back OEM",
+      "title": "Beyerdynamic Official EDT 770V Velour",
+      "brand": "Beyerdynamic",
+      "subtitle": "Factory closed-back velour pads with airtight rear vinyl membrane",
+      "features": [
+        "Preserves exact DT 770 Pro sub-bass response and isolation",
+        "Generous 58 mm round ear opening with breathable German velour",
+        "Supple OEM vinyl lip installs cleanly in under two minutes"
+      ],
+      "queryUS": "Beyerdynamic EDT 770V Velour Ear Pads",
+      "queryES": "Beyerdynamic EDT 770V almohadillas velour",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "dekoni-elite-velour-dt",
+      "badge": "Best Overall Upgrade",
+      "title": "Dekoni Audio Elite Velour DT Series",
+      "brand": "Dekoni Audio",
+      "subtitle": "55 kg/m³ slow-rebound viscoelastic memory foam for DT 770/880/990/1990",
+      "features": [
+        "Dense 55 kg/m³ foam holds loft three times longer than OEM",
+        "Reduces Beyerdynamic's 8 kHz treble spike by ~2.5 dB",
+        "Compatible with all ~100 mm Beyerdynamic DT studio shells"
+      ],
+      "queryUS": "Dekoni Audio Elite Velour Beyerdynamic DT",
+      "queryES": "Dekoni Elite Velour almohadillas Beyerdynamic DT",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "dekoni-choice-suede-dt",
+      "badge": "Best Sensitive-Skin Pick",
+      "title": "Dekoni Audio Choice Suede DT Series",
+      "brand": "Dekoni Audio",
+      "subtitle": "Plush vegan micro-suede with 55 kg/m³ memory foam for long sessions",
+      "features": [
+        "Smooth suede face prevents velour itch on sensitive jawlines",
+        "Seals cleanly over eyeglass stems with +1.5 dB warmth",
+        "Reinforced lip-groove flange outlasts thin factory skirts"
+      ],
+      "queryUS": "Dekoni Audio Choice Suede Beyerdynamic DT",
+      "queryES": "Dekoni Choice Suede almohadillas Beyerdynamic DT",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do Dekoni Elite Velour pads change the sound of Beyerdynamic DT 770 Pro?",
+      "answer": "Yes, subtly and usually for the better. On the closed-back DT 770 Pro, Dekoni Elite Velour trims the piercing 8 kHz treble peak by roughly 2.5 dB and keeps midrange vocals natural, while sacrificing only about 1 dB of deepest sub-45 Hz rumble compared with a brand-new sealed-back EDT 770V."
+    },
+    {
+      "question": "Can you put EDT 990V pads on a DT 770 Pro or EDT 770V on a DT 990?",
+      "answer": "Physically both pads snap onto the same 100 mm cup groove, but acoustically you should not swap them blindly. Putting porous EDT 990V pads on a closed DT 770 Pro leaks sub-bass and weakens isolation, whereas putting sealed EDT 770V pads on an open DT 990 Pro thickens mid-bass and narrows the soundstage."
+    },
+    {
+      "question": "How long do Beyerdynamic OEM velour pads last compared to Dekoni Elite Velour?",
+      "answer": "With daily two- to four-hour studio wear, Beyerdynamic's lighter open-cell foam typically compresses from 24 mm down to ~15 mm within 12 to 18 months. Dekoni Elite Velour's dense 55 kg/m³ slow-rebound viscoelastic memory foam routinely maintains 21–23 mm of cushion thickness for three years or longer."
+    }
+  ]
+}

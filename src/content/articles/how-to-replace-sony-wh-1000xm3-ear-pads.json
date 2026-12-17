@@ -1,0 +1,147 @@
+{
+  "id": 154,
+  "slug": "how-to-replace-sony-wh-1000xm3-ear-pads",
+  "type": "informational",
+  "cluster": "sony-ear-pads-parts",
+  "title": "How to Replace Sony WH-1000XM3 Ear Pads & Foam",
+  "metaDescription": "Complete Sony WH-1000XM3 ear cushion replacement guide including transferring the OEM gray acoustic damping foam ring and snapping all 6 tabs flush.",
+  "primaryKeyword": "how to replace sony wh-1000xm3 ear pads",
+  "secondaryKeywords": [
+    "sony xm3 acoustic foam transfer",
+    "wh-1000xm3 ear pad clips",
+    "install sony xm3 cushions",
+    "xm3 anc mic foam"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "6-Tab Ring + Damping Foam",
+  "directSnippetAnswer": "To replace Sony WH-1000XM3 ear pads safely, insert a flat nylon pry tool between the rigid 6-tab plastic ring and the earcup housing to pop all six clips free without tearing the cushion. Preserve or transfer the original ~2 mm gray acoustic damping foam layer sitting over the driver baffle, then snap the replacement 6-tab ring flush until zero perimeter air gap remains.",
+  "keyTakeaways": [
+    "Sony WH-1000XM3 cushions attach via a ~98 × 78 mm rigid 6-tab ABS plastic carrier plate—never pull strictly on the pleather seam or you may snap baffle hooks.",
+    "Beneath the pad sits a thin ~2 mm gray open-cell acoustic damping foam insert covering the driver mesh and feedback ANC microphone port; keep it flat and intact.",
+    "Discarding or tearing the OEM gray damping foam introduces harsh 3–6 kHz treble glare and increases ANC wind hiss.",
+    "Because the WH-1000XM3 lacks the WH-1000XM4's left-cup optical wear sensor, you do not have to align a sensor window—just confirm all 6 clips click flush."
+  ],
+  "toc": [
+    {
+      "id": "xm3-mounting-anatomy",
+      "label": "Sony WH-1000XM3 Clip Frame & Acoustic Foam Anatomy"
+    },
+    {
+      "id": "safe-spudger-removal",
+      "label": "Step 1: Popping All 6 Tabs Safely With a Nylon Pry Tool"
+    },
+    {
+      "id": "transferring-gray-damping-foam",
+      "label": "Step 2: Preserving & Seating the Gray Acoustic Damping Foam"
+    },
+    {
+      "id": "snapping-new-xm3-pads",
+      "label": "Step 3: Aligning & Locking Replacement XM3 Rings Flush"
+    },
+    {
+      "id": "anc-leak-verification",
+      "label": "Post-Swap ANC Seal & Driver Check"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "xm3-mounting-anatomy",
+      "heading": "Sony WH-1000XM3 Clip Frame & Acoustic Foam Anatomy",
+      "html": "<p>Unlike slip-on studio cushions or Bose's flexible vinyl skirt, Sony's WH-1000XM3 seals its ~98 × 78 mm cushions onto a rigid 6-tab ABS carrier plate. Six recessed slots molded around the earcup perimeter lock matching plastic hooks on the pad ring tightly against the housing.</p><p>Before ordering parts, confirm your headset really is an XM3 rather than an older or newer sibling—as detailed in our <a href=\"/are-sony-wh-1000xm3-xm4-xm5-ear-pads-interchangeable\">Sony XM3, XM4, and XM5 pad compatibility breakdown</a>, XM4 pads shift several clip angles and add a left optical sensor cutout, while <a href=\"/best-sony-wh-1000xm2-mdr-1000x-ear-pads\">Sony WH-1000XM2 and MDR-1000X ear pads</a> use slightly different rim tolerances.</p><table><thead><tr><th>XM3 Internal Layer</th><th>Material &amp; Thickness</th><th>Primary Acoustic Role</th><th>Replace or Reuse?</th></tr></thead><tbody><tr><td>Outer Ear Cushion</td><td>Protein leather + ~18 mm foam</td><td>Cheek comfort &amp; sub-150 Hz ANC air seal</td><td>Replace with new 6-tab kit</td></tr><tr><td>Rigid Carrier Plate</td><td>~98 × 78 mm 6-tab ABS frame</td><td>Locks cushion flush into cup baffle slots</td><td>Pre-installed on new XM3 pads</td></tr><tr><td>Inner Damping Foam Insert</td><td>~2 mm open-cell gray acoustic foam</td><td>Tames 3–6 kHz treble &amp; shields feedback ANC mic</td><td>Reuse OEM gray foam if clean</td></tr></tbody></table>"
+    },
+    {
+      "id": "safe-spudger-removal",
+      "heading": "Step 1: Popping All 6 Tabs Safely With a Nylon Pry Tool",
+      "html": "<p>Grabbing the flaking leather edge by hand and yanking upward is the fastest way to snap a fragile plastic baffle tab or rip the cushion clean off its backing plate while leaving the ring trapped inside the cup.</p><h3>Insert a Flat Nylon Tool at the Seam</h3><p>Hold the earcup steady on a soft cloth. Slide a flat nylon spudger—such as the Geekria Ear Pad Pry Tool or the pry stick bundled with Wicked Cushions WH-1000XM3 pads—horizontally into the hairline gap between the earcup plastic shell and the rigid pad baseplate near the 12 o'clock top edge.</p><h3>Work Around the Six Clip Positions</h3><p>Twist the pry tip gently outward (levering away from the center driver, never digging inward toward the delicate diaphragm) until you hear a crisp click. Walk the tool clockwise every 60 degrees—12, 2, 4, 6, 8, and 10 o'clock—popping each of the six perimeter hooks free one by one until the entire oval pad lifts cleanly off.</p>"
+    },
+    {
+      "id": "transferring-gray-damping-foam",
+      "heading": "Step 2: Preserving & Seating the Gray Acoustic Damping Foam",
+      "html": "<p>Once the old pad lifts clear, look directly at the angled 40 mm driver baffle. Resting loosely or lightly tacked over the speaker mesh and the small internal feedback ANC microphone hole is a thin ~2 mm sheet of gray open-cell acoustic damping foam.</p><p>Many generic replacement kits arrive with thin black dust cloth glued to the new pad but omit that thicker acoustic damping layer—and tossing the factory gray foam in the trash changes how the XM3 sounds and cancels noise. Leave the OEM gray foam resting smoothly in place if it is dry and intact, or gently lift and transfer it flat onto the baffle cavity if it stuck to the underside of your old pad.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> Never vacuum directly over the exposed WH-1000XM3 baffle or poke a finger through the circular feedback microphone mesh while the gray foam is lifted. Use a soft dry brush or a light puff of air to clear stray hairs, and note that unlike newer Sony generations covered in our <a href=\"/why-sony-xm4-xm5-auto-pause-stops-after-pad-swap\">XM4 and XM5 auto-pause troubleshooting guide</a>, the XM3 has no internal wear sensor to calibrate.</div>"
+    },
+    {
+      "id": "snapping-new-xm3-pads",
+      "heading": "Step 3: Aligning & Locking Replacement XM3 Rings Flush",
+      "html": "<p>Before pressing the new pads home, check the rear carrier plate for <code>L</code> and <code>R</code> markings or subtle asymmetric clip spacing so the slightly thicker rear side of angled cushions faces behind your ear.</p><ul><li><strong>Seat the OEM gray foam flat:</strong> Confirm the gray damping sheet sits centered inside the recessed driver well without bunching over the outer plastic clip slots.</li><li><strong>Index the top and bottom hooks first:</strong> Line up the 12 o'clock and 6 o'clock tabs over their matching baffle slots and press firmly along the rigid rim until both snap audibly.</li><li><strong>Click all remaining four perimeter clips:</strong> Work your thumbs along both left and right flanks until every single clip clicks into place.</li><li><strong>Run the fingernail gap check:</strong> Slide a fingertip along the full seam between pad plate and earcup—any subtle rocking or spongy bounce indicates an unlatched tab that needs one firm downward press.</li></ul>"
+    },
+    {
+      "id": "anc-leak-verification",
+      "heading": "Post-Swap ANC Seal & Driver Check",
+      "html": "<p>Power on your WH-1000XM3, switch active noise cancellation to full ANC mode, and play a steady low-bass track while gently turning your head left and right. If you hear faint wind-like hiss, metallic clicking, or asymmetric bass drop-off in one ear, pop that side off with your spudger and recheck two items: make sure the gray damping foam is not pinched inside a clip slot, and ensure all six ABS hooks locked flush around the perimeter.</p><p>If you also maintain Sony's lighter mid-tier wireless headphones, see our <a href=\"/best-sony-wh-ch720n-ch710n-replacement-ear-pads\">Sony WH-CH720N and CH710N ear pad guide</a>—those models use flexible tuck-in skirts rather than rigid 6-tab XM3 carrier frames.</p>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "xm3-wc-pads",
+      "badge": "Best Overall XM3 Pad",
+      "title": "Wicked Cushions WH-1000XM3 Pads",
+      "brand": "Wicked Cushions",
+      "subtitle": "Model-specific 6-tab XM3 carrier frame with reinforced PU seams & pry tool",
+      "features": [
+        "Exact 98 × 78 mm 6-clip ABS plate snaps flush with zero air leaks",
+        "Extra-thick viscoelastic memory foam restores deep cabin ANC",
+        "Includes plastic prying tool and acoustic scrim liners"
+      ],
+      "queryUS": "Wicked Cushions Sony WH-1000XM3 Replacement Ear Pads",
+      "queryES": "Wicked Cushions almohadillas Sony WH-1000XM3",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "xm3-geekria-pry-tool",
+      "badge": "Best Removal Tool",
+      "title": "Geekria Ear Pad Pry Tool",
+      "brand": "Geekria",
+      "subtitle": "Non-marring flat nylon spudger sticks built for rigid Sony 6-clip frames",
+      "features": [
+        "Rounded nylon edge pops 6-tab rings without scratching matte cups",
+        "Slim profile slides cleanly into tight XM3 perimeter seams",
+        "Reusable across Sony, Beats, and Bose snap-in headphone repairs"
+      ],
+      "queryUS": "Geekria Ear Pad Replacement Pry Tool Spudger",
+      "queryES": "Geekria herramienta desmontaje almohadillas auriculares",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "xm3-soulwit-pads",
+      "badge": "Best OEM Feel",
+      "title": "Soulwit Protein Leather Pads for Sony WH-1000XM3",
+      "brand": "Soulwit",
+      "subtitle": "OEM-thickness XM3 protein leather cushions with pre-fitted 6-tab ring",
+      "features": [
+        "Matches original XM3 depth to keep stock travel case fit effortless",
+        "Soft protein leather mimics factory Sony cheek feel",
+        "Precision clip alignment stops low-frequency ANC howl"
+      ],
+      "queryUS": "Soulwit Replacement Ear Pads Sony WH-1000XM3",
+      "queryES": "Soulwit almohadillas Sony WH-1000XM3",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I throw away the gray foam inside my Sony WH-1000XM3 earcups?",
+      "answer": "No. Keep and reuse the thin ~2 mm gray acoustic damping foam sitting over the WH-1000XM3 driver grille unless it is crumbling or soaked with sweat. Sony calibrated that foam layer to smooth 3–6 kHz treble energy and shield the internal feedback ANC microphone from wind turbulence."
+    },
+    {
+      "question": "Why does my WH-1000XM3 hiss or whistle after installing new ear pads?",
+      "answer": "Post-swap ANC hiss or feedback whistling almost always happens when one of the six plastic carrier clips did not snap completely flush, or when the inner gray damping foam got pinched between the ring and the baffle. Pop the ring off carefully with a nylon tool, flatten the foam, and click all six tabs cleanly."
+    },
+    {
+      "question": "Can I use WH-1000XM4 replacement ear pads on a Sony WH-1000XM3?",
+      "answer": "You should avoid doing so. While XM3 and XM4 cups look nearly identical in size, Sony shifted several locking-tab angles on the XM4 frame and cut an open window into the left XM4 pad for its optical wear sensor, which an XM3 lacks and which can leave loose clip fit or uneven acoustic damping."
+    }
+  ]
+}

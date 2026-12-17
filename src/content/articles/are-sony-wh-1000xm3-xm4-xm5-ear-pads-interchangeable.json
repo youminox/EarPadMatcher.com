@@ -1,0 +1,147 @@
+{
+  "id": 54,
+  "slug": "are-sony-wh-1000xm3-xm4-xm5-ear-pads-interchangeable",
+  "type": "informational",
+  "cluster": "sony-ear-pads-parts",
+  "title": "Are Sony XM3, XM4 & XM5 Ear Pads Interchangeable?",
+  "metaDescription": "Exact mounting ring, clip spacing, and sensor cutout compatibility breakdown comparing Sony WH-1000XM3, WH-1000XM4, and WH-1000XM5 ear pads.",
+  "primaryKeyword": "are sony xm3 xm4 xm5 ear pads interchangeable",
+  "secondaryKeywords": [
+    "do xm4 pads fit xm5",
+    "do xm3 pads fit xm4",
+    "sony wh-1000x pad compatibility",
+    "xm4 vs xm5 ear cup size"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Rigid Clip-Frame Compatibility",
+  "directSnippetAnswer": "No—Sony WH-1000XM3, WH-1000XM4, and WH-1000XM5 ear pads are NOT interchangeable. Although XM3 and XM4 pads share similar ~98 × 78 mm outer dimensions, the XM4 shifted clip tab angles and added a left-cup cutout for its optical wear sensor. Meanwhile, the WH-1000XM5 uses a larger ~103 × 82 mm shell and a completely redesigned 4-clip + 2-hook mounting frame.",
+  "keyTakeaways": [
+    "Sony WH-1000XM3 pads lack the left-cup optical wear-sensor cutout and slightly altered clip spacing used on the WH-1000XM4.",
+    "Forcing XM3 pads onto an XM4 leaves loose clip tension on the baffle and blocks the left infrared proximity sensor, breaking auto-pause.",
+    "Sony WH-1000XM5 abandons the XM3/XM4 oval frame entirely, moving to a wider ~103 × 82 mm flat-face shell with a recessed 4-clip + 2-hook plastic plate.",
+    "Even among wired studio icons, Sony MDR-7506 and MDR-V6 cushions use a flexible stretch skirt that shares zero compatibility with WH-1000X snap plates."
+  ],
+  "toc": [
+    {
+      "id": "sony-xm-compatibility-matrix",
+      "label": "Sony WH-1000XM3 vs XM4 vs XM5 Compatibility Matrix"
+    },
+    {
+      "id": "xm3-vs-xm4-trap",
+      "label": "Why XM3 and XM4 Pads Look Identical—Yet Don't Swap Cleanly"
+    },
+    {
+      "id": "why-xm5-breaks-compatibility",
+      "label": "How the WH-1000XM5 Redesigned Clip Frame & Wear Sensor"
+    },
+    {
+      "id": "what-happens-if-you-force-wrong-pads",
+      "label": "Acoustic & ANC Failures From Mismatched Sony Rings"
+    },
+    {
+      "id": "ordering-right-sony-kit",
+      "label": "Checklist Before Ordering Sony Replacement Pads"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "sony-xm-compatibility-matrix",
+      "heading": "Sony WH-1000XM3 vs XM4 vs XM5 Compatibility Matrix",
+      "html": "<p>Unlike Bose—which kept an identical 10-tab cushion lip across five generations of QuietComfort headphones—Sony revised its earpad carrier plate, internal sensor layout, and cup geometry on every single flagship WH-1000X release. That leads to frequent ordering mistakes when shoppers assume an XM3 or XM4 spare kit will snap onto a newer model.</p><p>The comparison table below lays out the exact physical footprint, clip count, and sensor constraints across the three most popular Sony ANC generations.</p><table><thead><tr><th>Sony Model</th><th>Outer Cup Size</th><th>Mounting Hardware</th><th>Left-Cup Wear Sensor</th><th>Cross-Compatible?</th></tr></thead><tbody><tr><td>WH-1000XM3</td><td>~98 × 78 mm oval</td><td>6-tab rigid plastic carrier ring</td><td>None (no cutout window)</td><td>XM3 only (and older XM2 with rim trim)</td></tr><tr><td>WH-1000XM4</td><td>~98 × 78 mm oval</td><td>6-tab ring (shifted clip angles)</td><td>Optical IR sensor cutout in left pad/scrim</td><td>XM4 only (do not use XM3 pads)</td></tr><tr><td>WH-1000XM5</td><td>~103 × 82 mm wide oval</td><td>4-clip + 2-hook recessed flat plate</td><td>Capacitive sensor inside left cup baffle</td><td>XM5 only (completely new chassis)</td></tr></tbody></table>"
+    },
+    {
+      "id": "xm3-vs-xm4-trap",
+      "heading": "Why XM3 and XM4 Pads Look Identical—Yet Don't Swap Cleanly",
+      "html": "<p>Hold a WH-1000XM3 cushion beside a WH-1000XM4 cushion face-up, and it is easy to understand why third-party sellers sometimes lump them together: both measure roughly 98 × 78 mm externally, both sit roughly 18 mm deep, and both wrap soft protein leather around a rigid oval plastic base. Flip them over, however, and two critical engineering changes appear immediately.</p><h3>1. Optical Wear-Detection Sensor Window</h3><p>Sony added an infrared proximity sensor inside the left earcup of the WH-1000XM4 to auto-pause music when you lift the headphones off your head. The genuine XM4 left pad and inner acoustic scrim leave a dedicated rectangular viewing slot for that sensor. Installing an opaque XM3 pad—covered in our <a href=\"/best-sony-wh-1000xm3-replacement-ear-pads\">WH-1000XM3 ear pad review</a>—over an XM4 baffle covers the window, tricking the headset into thinking it is permanently worn or causing erratic auto-pause dropouts.</p><h3>2. Shifted Clip Tab Geometry</h3><p>Even on the right earcup, Sony subtly rotated the placement of several perimeter locking clips between the XM3 and XM4 baffles. Forcing an XM3 ring onto an XM4 housing bends the thin ABS tabs, leaving a hairline perimeter gap that leaks low-frequency rumble right past the feedback ANC microphone. Always inspect your left cup before prying tabs loose using our <a href=\"/how-to-replace-sony-wh-1000xm4-ear-pads\">safe WH-1000XM4 ear pad replacement guide</a>.</p>"
+    },
+    {
+      "id": "why-xm5-breaks-compatibility",
+      "heading": "How the WH-1000XM5 Redesigned Clip Frame & Wear Sensor",
+      "html": "<p>With the WH-1000XM5, Sony scrapped its folding 2016–2020 cup architecture completely, introducing a sleeker ~103 × 82 mm stepless shell and \"soft-fit\" pleatless synthetic leather cushions. Beneath the foam, the mounting frame changed from the older 6-tab ring to a recessed plastic carrier anchored by four perimeter snap clips and two angled locating hooks.</p><p>In addition, Sony replaced the XM4's optical IR window with a capacitive wear sensor embedded directly behind the inner baffle mesh, removing the visible sensor hole altogether. Because the XM5 plate is both wider and clipped at totally different anchor points, neither XM3 nor XM4 pads can latch onto an XM5 baffle at all. Because those recessed XM5 snap tabs sit closer to delicate ribbon cables and soft plastic posts than previous generations, follow the step-by-step spudger technique in our <a href=\"/how-to-replace-sony-wh-1000xm5-ear-pads\">WH-1000XM5 pad removal walkthrough</a> rather than yanking on the foam by hand.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> Beware generic marketplace listings titled \"Universal Fit for Sony WH-1000XM3 / XM4 / XM5.\" Any rigid plate claiming to fit both an XM4 and an XM5 is physically impossible—and stretchy sock-style covers bypass the clip frame poorly, hurting ANC performance.</div>"
+    },
+    {
+      "id": "what-happens-if-you-force-wrong-pads",
+      "heading": "Acoustic & ANC Failures From Mismatched Sony Rings",
+      "html": "<p>Active noise cancellation on Sony's WH-1000X headphones depends on an airtight micro-chamber between your cheek, the closed-back 40 mm (or 30 mm on XM5) driver, and the internal feedback microphone. Even a 1 mm gap around a poorly latched carrier ring breaks that pressure chamber.</p><p>In bench sweeps, an unseated ring drops passive and active attenuation between 40 Hz and 250 Hz by up to 6–9 dB and frequently triggers high-pitched ANC wind-noise howl or mic oscillation when you move your jaw. Equally important, never confuse WH-1000X snap plates with studio stretch-skirt monitors like the MDR-7506—those wired classics rely on an open 2 mm lip groove rather than clipped ABS carrier frames.</p>"
+    },
+    {
+      "id": "ordering-right-sony-kit",
+      "heading": "Checklist Before Ordering Sony Replacement Pads",
+      "html": "<p>Confirm these three specs in thirty seconds before buying replacement cushions:</p><ul><li><strong>Verify Your Exact Generation on the Inner Headband:</strong> Look inside the slider arm above the left earcup for the printed model code (<code>WH-1000XM3</code>, <code>WH-1000XM4</code>, or <code>WH-1000XM5</code>). Never guess by earcup color alone.</li><li><strong>Check Left-Pad Sensor Cutouts (XM4 Only):</strong> For a WH-1000XM4, verify product photos show the asymmetric left-cup sensor slot or matched inner cloth cutout so wear detection continues working.</li><li><strong>Choose Sealed Protein Leather or Hybrid Cooling Gel:</strong> Always pick cushions with sealed outer walls to preserve Sony's class-leading cabin-noise cancellation rather than porous all-velour pads.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "sony-wc-xm4",
+      "badge": "Best for WH-1000XM4",
+      "title": "Wicked Cushions Replacement Pads for Sony WH-1000XM4",
+      "brand": "Wicked Cushions",
+      "subtitle": "Model-specific 6-tab XM4 cushions with left optical wear-sensor cutout",
+      "features": [
+        "Pre-cut left baffle slot keeps XM4 auto-pause working",
+        "Extra-plush PU leather + dense memory foam preserves deep ANC",
+        "Includes plastic prying tool for safe snap-tab removal"
+      ],
+      "queryUS": "Wicked Cushions Sony WH-1000XM4 Replacement Ear Pads",
+      "queryES": "Wicked Cushions Sony WH-1000XM4 almohadillas",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "sony-wc-xm5",
+      "badge": "Best for WH-1000XM5",
+      "title": "Wicked Cushions Replacement Pads for Sony WH-1000XM5",
+      "brand": "Wicked Cushions",
+      "subtitle": "Dedicated 103 × 82 mm 4-clip + 2-hook frame built exclusively for XM5",
+      "features": [
+        "Exact XM5 recessed clip plate snaps flush without gaps",
+        "Reinforced internal seams prevent factory soft-fit leather tearing",
+        "Maintains tight sub-150 Hz ANC cabin isolation"
+      ],
+      "queryUS": "Wicked Cushions Sony WH-1000XM5 Replacement Ear Pads",
+      "queryES": "Wicked Cushions Sony WH-1000XM5 almohadillas",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "sony-soulwit-xm3",
+      "badge": "Best for WH-1000XM3",
+      "title": "Soulwit Protein Leather Ear Pads for Sony WH-1000XM3",
+      "brand": "Soulwit",
+      "subtitle": "Precision 6-clip XM3 carrier frames with slow-rebound noise-isolating foam",
+      "features": [
+        "Matches exact XM3 tab angles for zero ANC air leaks",
+        "Soft protein leather mimics original Sony cushion feel",
+        "Includes fresh acoustic mesh scrims and installation guide"
+      ],
+      "queryUS": "Soulwit Replacement Ear Pads Sony WH-1000XM3",
+      "queryES": "Soulwit almohadillas Sony WH-1000XM3",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use Sony WH-1000XM3 ear pads on a WH-1000XM4?",
+      "answer": "No, you should avoid installing XM3 pads onto a WH-1000XM4. Although both cups share a nearly identical outer oval footprint, XM3 pads lack the left-cup optical proximity sensor cutout—blocking auto-pause—and their slightly altered locking-tab angles can leave small perimeter gaps that weaken active noise cancellation."
+    },
+    {
+      "question": "Do Sony WH-1000XM4 pads fit the WH-1000XM5?",
+      "answer": "No. The Sony WH-1000XM5 uses a completely redesigned, wider ~103 × 82 mm earcup housing with a recessed 4-clip + 2-hook plastic carrier plate rather than the 6-tab ~98 × 78 mm oval ring found on the WH-1000XM4. Trying to mount XM4 cushions onto an XM5 baffle simply will not latch."
+    },
+    {
+      "question": "Does replacing worn Sony WH-1000X pads hurt active noise cancellation?",
+      "answer": "No—replacing compressed, flaking pads with model-specific sealed protein leather or hybrid cooling-gel cushions actually restores lost low-frequency ANC cabin isolation. Only mismatched carrier rings, unlatched perimeter clips, or porous open-cloth pads degrade Sony's active noise cancellation by leaking cabin pressure around the feedback microphone."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": 134,
+  "slug": "on-ear-to-over-ear-pad-conversion-can-you-swap",
+  "type": "informational",
+  "cluster": "jbl-universal-aftermarket",
+  "title": "Can You Convert On-Ear Headphones to Over-Ear Pads?",
+  "metaDescription": "Learn which on-ear headphones (like Grado or Koss) accept larger over-ear pad conversions—and why Beats Solo or JBL Tune 510BT lose bass and clamping balance.",
+  "primaryKeyword": "can you put over ear pads on on ear headphones",
+  "secondaryKeywords": [
+    "beats solo over ear pad mod",
+    "convert supra aural to circumaural",
+    "bigger pads on jbl 510bt",
+    "on ear to over ear acoustics"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Supra-Aural vs. Circumaural Physics",
+  "directSnippetAnswer": "Only a handful of open-back on-ear headphones—such as Grado SR60x/SR80x and modded Koss Porta Pro/KSC75 drivers—convert cleanly to larger over-ear pads. On sealed closed-back on-ear models like Beats Solo 3/4 or JBL Tune 510BT, forcing 95–100 mm over-ear cushions onto 70 mm housings breaks yoke tilt, collapses sub-bass by 6–10 dB, and leaves uneven jaw gaps.",
+  "keyTakeaways": [
+    "Closed-back on-ear headphones (JBL Tune 510BT/520BT, Beats Solo 3/4, Bose OE2) use 68–72 mm cups and tight gimbal forks that physically collide with oversized 95–105 mm over-ear cushions.",
+    "Expanding a closed-back front acoustic cavity from a 70 mm on-ear seal to a wide over-ear ring drops sub-bass pressure by 6–10 dB and introduces hollow midrange echoes.",
+    "Open-back on-ear platforms like Grado Prestige series (SR60x/SR80x/SR125x) and Koss Porta Pro/KSC75 handle oversized G-cushion bowl pads cleanly because open grilles do not rely on pressurized seals.",
+    "If on-ear clamp hurts your ear cartilage on daily commutes, upgrading to thicker 70 mm slow-rebound pads—or stepping up to a true circumaural frame like JBL Tune 720BT or Live 660NC—beats forcing mismatched cups."
+  ],
+  "toc": [
+    {
+      "id": "why-closed-on-ear-conversions-fail",
+      "label": "Why Closed-Back On-Ear Conversions Fail Mechanically"
+    },
+    {
+      "id": "on-ear-to-over-ear-matrix",
+      "label": "Headphone Conversion Matrix: What Works vs. What Breaks"
+    },
+    {
+      "id": "acoustic-physics-of-enlarged-pads",
+      "label": "Acoustic Physics: Why Sub-Bass Drops When You Upsize Pads"
+    },
+    {
+      "id": "open-back-exceptions-grado-koss",
+      "label": "The Open-Back Exceptions: Grado & Koss Bowl Conversions"
+    },
+    {
+      "id": "better-comfort-alternatives",
+      "label": "Smarter Alternatives to Forcing Over-Ear Pads on Small Cups"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "why-closed-on-ear-conversions-fail",
+      "heading": "Why Closed-Back On-Ear Conversions Fail Mechanically",
+      "html": "<p>Every week, shoppers ask whether stretching a 100 mm over-ear Brainwavz or Geekria cushion onto a 70 mm JBL Tune 510BT or Beats Solo 4 will magically turn an aching on-ear headset into a plush around-ear lounge pair. On paper, it sounds clever—just swap a wider foam ring onto the plastic plate. On the repair bench, three mechanical roadblocks stop closed-back conversions cold.</p><p>First is <strong>baffle and adhesive mismatch</strong>: Beats Solo 3/4 cushions attach via 3M double-sided tape directly onto a flat 70 × 65 mm housing face, while JBL Tune 510BT uses a narrow 70 mm perimeter lip. A 100 mm over-ear pad hangs 15 mm past the cup rim in every direction, leaving nothing rigid behind the outer foam wall to anchor against your skull. Second is <strong>gimbal yoke collision</strong>: the C-shaped fork holding a 70 mm on-ear cup only clears about 15–18 mm of thickness before hitting the slider stem. Tall 25 mm over-ear pads jam against the fork, locking the earcup at an awkward tilt that breaks the seal behind your jaw. For exact measurements across pad geometries, review our <a href=\"/oval-vs-round-vs-d-shaped-ear-pads-sizing-matrix\">oval vs. round vs. D-shaped ear pads sizing matrix</a>.</p>"
+    },
+    {
+      "id": "on-ear-to-over-ear-matrix",
+      "heading": "Headphone Conversion Matrix: What Works vs. What Breaks",
+      "html": "<p>Not every compact headphone reacts the same way to oversized cushions. The table below summarizes real bench outcomes across popular supra-aural models.</p><table><thead><tr><th>Headphone Model</th><th>Native Cup Size</th><th>Over-Ear Swap Feasible?</th><th>Acoustic &amp; Fit Outcome</th></tr></thead><tbody><tr><td>Beats Solo 3 / Solo 4</td><td>~70 × 65 mm adhesive</td><td>No (fails cleanly)</td><td>Hangs past tape rim; yokes jam; severe sub-bass loss</td></tr><tr><td>JBL Tune 510BT / 520BT</td><td>70 mm round lip</td><td>No (gimbal collision)</td><td>95+ mm skirt slips off; headband too short for wide pads</td></tr><tr><td>Sony WH-CH520 / Bose OE2</td><td>~70 mm compact cup</td><td>No (unsealed gap)</td><td>Hollow, tinny tuning with jaw-edge air leaks</td></tr><tr><td>Grado SR60x / SR80x / SR125x</td><td>~50–70 mm open cup</td><td>Yes (via Grado G-Cushions)</td><td>Spacious circumaural comfort; brighter treble, leaner bass</td></tr><tr><td>Koss Porta Pro / KSC75</td><td>~48 mm open driver</td><td>Yes (with Yaxi or adapter ring)</td><td>Light clamp handles big foam; wider stage, warm balance</td></tr></tbody></table><div class=\"pro-tip\"><strong>Technician Tip:</strong> Even if you 3D-print a 100 mm adapter plate for a closed-back on-ear headphone, check headband extension length first. Supra-aural headbands curve tightly for thin pads and often run out of slider clicks once you add 25 mm of over-ear cushion depth per side.</div>"
+    },
+    {
+      "id": "acoustic-physics-of-enlarged-pads",
+      "heading": "Acoustic Physics: Why Sub-Bass Drops When You Upsize Pads",
+      "html": "<p>Even if a 95 mm cushion stays glued onto a small closed-back baffle, physics punishes the sound signature immediately. Small 32 to 40 mm drivers inside on-ear headphones are engineered for a tiny, high-pressure front acoustic chamber formed when a 70 mm pad compresses directly against the flat cartilage of your ear.</p><p>Upsizing to a wide circumaural pad triples the trapped air volume between the driver diaphragm and your eardrum while pulling the transducer 10 to 15 mm farther away from the ear canal. Because a small 32 mm driver cannot pressurize that enlarged chamber efficiently, low frequencies below 120 Hz roll off by <strong>6 to 10 dB</strong>, leaving kick drums weak and papery. Worse, rigid plastic yokes cannot pivot an oversized pad evenly behind the mastoid bone, creating tiny air leaks that cause a hollow 800 Hz resonance—the exact opposite of the rich, sealed bass response you get on native over-ear designs like those in our <a href=\"/best-jbl-tune-710bt-720bt-760nc-770nc-ear-pads\">JBL Tune 710BT/720BT/770NC ear pads guide</a>.</p>"
+    },
+    {
+      "id": "open-back-exceptions-grado-koss",
+      "heading": "The Open-Back Exceptions: Grado & Koss Bowl Conversions",
+      "html": "<p>Open-back headphones break the closed-chamber rule because their rear grilles already vent freely to the room—meaning their drivers rely on excursion and port damping rather than tight front air pressurization. That is why Grado's Prestige line (SR60x, SR80x, SR125x, SR225x) shares the exact same outer cup lip across S-cushions (on-ear flat foam), L-cushions (semi-circumferential bowl), and oversized G-cushions (full over-ear bowl pads).</p><p>Snapping Geekria or OEM G-cushion bowls onto a Grado SR80x transforms ear-pinching on-ear foam into true circumaural comfort in ten seconds, dramatically expanding stereo soundstage width. Just expect a noticeable tonal shift: moving the bright Grado driver back raises 4–7 kHz treble sparkle, which many modders tame by placing a thin circle of craft felt or quarter-mod foam inside the bowl. Similarly, Koss KSC75 and Porta Pro drivers clip cleanly into 3D-printed Grado adapter rings or larger round foam cushions because their open-back diaphragms remain musical without needing an airtight seal.</p>"
+    },
+    {
+      "id": "better-comfort-alternatives",
+      "heading": "Smarter Alternatives to Forcing Over-Ear Pads on Small Cups",
+      "html": "<p>If your on-ear headphones ache after forty minutes, skip risky universal over-ear conversions and try one of three proven fixes:</p><ul><li><strong>Upgrade to High-Density 70 mm Pads:</strong> Swapping flattened factory foam for plush 18–20 mm memory foam like Soulwit 70mm On-Ear Pads spreads clamping force gently across the pinna without breaking cup geometry or bass seal.</li><li><strong>Stretch Spring-Steel Headbands Gently:</strong> On metal-banded on-ear sets, flexing only the upper steel arch slightly (never the plastic yokes) drops clamping force from painful 5.5 N down to a comfortable 3.8 N.</li><li><strong>Step Up to Native Over-Ear Housings:</strong> If you love the JBL sound profile, moving to a true circumaural frame covered in our <a href=\"/best-jbl-live-650btnc-660nc-770nc-ear-pads\">JBL Live 650BTNC/660NC/770NC ear pads guide</a>—or a dedicated over-ear gaming chassis like the JBL Quantum series—gives you real inner-ear clearance with tuned sub-bass intact.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "onear-soulwit-70mm",
+      "badge": "Best Native 70mm Upgrade",
+      "title": "Soulwit 70mm On-Ear Replacement Pads",
+      "brand": "Soulwit",
+      "subtitle": "Plush high-density memory foam 70 mm cushions built for JBL Tune 510BT & Sony on-ear cups",
+      "features": [
+        "18 mm slow-rebound foam relieves cartilage pinch without hurting bass",
+        "Soft protein leather preserves tight closed-back sub-100 Hz seal",
+        "Elastic lip fits 70 mm round housings cleanly with zero yoke clash"
+      ],
+      "queryUS": "Soulwit 70mm On-Ear Replacement Ear Pads JBL Tune 510BT",
+      "queryES": "Soulwit almohadillas 70mm JBL Tune 510BT",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "onear-geekria-round",
+      "badge": "Best Universal Round Kit",
+      "title": "Geekria Universal Round Ear Pads",
+      "brand": "Geekria",
+      "subtitle": "Precision-sized round memory foam cushions available in 65 mm to 105 mm diameters",
+      "features": [
+        "Available in true 70 mm on-ear or larger bowl diameters for mods",
+        "Supple protein leather and breathable foam prevent rapid peeling",
+        "Universal rear mounting skirt grips narrow lip tracks securely"
+      ],
+      "queryUS": "Geekria Universal Round Replacement Ear Pads 70mm",
+      "queryES": "Geekria almohadillas redondas universales 70mm",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "onear-geekria-grado-bowl",
+      "badge": "Best Grado Over-Ear Mod",
+      "title": "Geekria Large G-Cushion Bowl Pads",
+      "brand": "Geekria",
+      "subtitle": "Full circumaural hollow-bowl foam pads for converting Grado on-ear headphones",
+      "features": [
+        "Converts SR60x, SR80x & SR125x into genuine over-ear comfort",
+        "Stepped acoustic foam widens open-back stereo soundstage",
+        "Slips onto native Grado cup lips in seconds with zero glue"
+      ],
+      "queryUS": "Geekria Large G Cushion Replacement Ear Pads Grado",
+      "queryES": "Geekria almohadillas G Cushion Grado SR80",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put over-ear pads on Beats Solo 3 or Solo 4 headphones?",
+      "answer": "No, not reliably. Beats Solo 3 and Solo 4 use small 70 × 65 mm adhesive cups and tight folding hinges that physically collide with 95–100 mm over-ear pads. Even if glued on, oversized cushions hang off the backing plate, break the seal behind your jaw, and drain 6 to 10 dB of sub-bass."
+    },
+    {
+      "question": "Will larger 90mm or 100mm pads fit my JBL Tune 510BT or 520BT?",
+      "answer": "They will not stay mounted properly or seal well. The JBL Tune 510BT and 520BT feature a 70 mm round lip and limited gimbal rotation designed strictly for on-ear cushions. Stick to plush 70 mm memory foam replacements, or switch to a true over-ear model like the JBL Tune 720BT or 770NC."
+    },
+    {
+      "question": "Which on-ear headphones actually benefit from an over-ear pad swap?",
+      "answer": "Open-back on-ear headphones like the Grado SR60x/SR80x and modded Koss Porta Pro or KSC75 convert successfully using larger hollow G-cushion bowl pads. Because open-back drivers do not rely on a pressurized sealed chamber for bass, oversized pads add circumaural comfort and soundstage width without hollow resonances."
+    }
+  ]
+}

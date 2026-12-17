@@ -1,0 +1,147 @@
+{
+  "id": 58,
+  "slug": "how-to-replace-logitech-g-pro-x-g-pro-x-2-ear-pads",
+  "type": "informational",
+  "cluster": "gaming-headset-pads",
+  "title": "How to Swap Logitech G Pro X & G Pro X 2 Ear Pads",
+  "metaDescription": "Step-by-step lip-groove removal and installation guide for switching between stock leatherette, spare velour, and aftermarket cooling gel pads on Logitech G Pro X.",
+  "primaryKeyword": "how to replace logitech g pro x ear pads",
+  "secondaryKeywords": [
+    "logitech g pro x leather vs velour",
+    "install wc freeze on g pro x",
+    "g pro x 2 pad removal",
+    "logitech g pro x flange"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Recessed Lip-Groove Track",
+  "directSnippetAnswer": "To replace Logitech G Pro X or G Pro X 2 ear pads, peel the cushion's flexible rear mounting lip straight out of the narrow perimeter groove encircling the earcup housing. Align the new pad's flange inside the small bottom feed notch—or tuck it around the 12 o'clock top arc first—and walk the lip smoothly 360 degrees into the recessed channel.",
+  "keyTakeaways": [
+    "Logitech G Pro X (wired), G Pro X Wireless, and G Pro X 2 Lightspeed share the same ~98 × 78 mm oval cup and recessed 1.5–2 mm perimeter lip-groove channel.",
+    "Unlike snap-ring headsets, G Pro X cushions slide into a tight track between the driver baffle and outer aluminum-fork shell—pulling straight out gently frees the flange in seconds.",
+    "Switching from Logitech's stock leatherette to the included spare velour pads drops skin heat noticeably while trimming sub-100 Hz bass by roughly 2–3 dB.",
+    "Thicker 23–25 mm cooling gel pads with stiffer PU skirts install easiest if you warm the backing lip slightly and use a nylon spudger or thin card to guide the final 20%."
+  ],
+  "toc": [
+    {
+      "id": "gprox-lip-groove-design",
+      "label": "Inside the Logitech G Pro X & G Pro X 2 Lip-Groove Track"
+    },
+    {
+      "id": "removing-stock-gprox-pads",
+      "label": "Removing Worn Leatherette or Velour Cushions Cleanly"
+    },
+    {
+      "id": "installing-new-flange-into-groove",
+      "label": "Feeding & Tucking the Replacement Flange 360°"
+    },
+    {
+      "id": "leatherette-vs-velour-vs-gel",
+      "label": "Stock Leatherette vs. Spare Velour vs. Cooling Gel"
+    },
+    {
+      "id": "gprox-post-swap-checklist",
+      "label": "Post-Swap Alignment & Care Checklist"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "gprox-lip-groove-design",
+      "heading": "Inside the Logitech G Pro X & G Pro X 2 Lip-Groove Track",
+      "html": "<p>Every generation of the Logitech G Pro X—wired USB, Lightspeed Wireless, and the 50 mm graphene-driver G Pro X 2—mounts its ear cushions via a <strong>recessed perimeter lip-groove</strong> rather than glue or plastic snap plates. Look closely where the pad meets the cup housing and you will spot a narrow 1.5–2 mm channel running around the ~98 × 78 mm oval shell, with a slightly wider cutout slot along the bottom edge on several revisions.</p><p>This track holds a thin vinyl or TPU mounting flange (often called a skirt or lip) sewn onto the back of the cushion. The geometry works almost identically to the perimeter tuck method covered in our <a href=\"/how-to-replace-hyperx-cloud-ii-cloud-iii-alpha-ear-pads\">HyperX Cloud II &amp; Alpha pad installation guide</a>, though Logitech's metal-forked housing keeps the groove slightly tighter than HyperX shells—especially when installing thick aftermarket cushions like Wicked Cushions WC FreeZe or Misodiko Cooling Gel.</p><table><thead><tr><th>Pad Option on G Pro X / X 2</th><th>Surface Material</th><th>Thermal Feel (60 min)</th><th>Bass &amp; Isolation Impact</th></tr></thead><tbody><tr><td>Stock Logitech Leatherette</td><td>Sealed smooth PU</td><td>Warmest after 25–30 min</td><td>Tightest sub-100 Hz punch &amp; block</td></tr><tr><td>Logitech Spare Velour</td><td>Open soft velour fabric</td><td>Cool &amp; breathable</td><td>~2–3 dB lighter bass; less isolation</td></tr><tr><td>Aftermarket Cooling Gel (WC FreeZe / Misodiko)</td><td>Ice-silk/cloth gel + PU wall</td><td>Cool for ~45–55 min</td><td>Keeps closed punch; extra ear depth</td></tr></tbody></table>"
+    },
+    {
+      "id": "removing-stock-gprox-pads",
+      "heading": "Removing Worn Leatherette or Velour Cushions Cleanly",
+      "html": "<p>Unplug the detachable Blue VO!CE boom microphone and set the headset on a soft cloth so the brushed aluminum yokes don't scratch against your desk.</p><h3>1. Pinch the Base Seam and Unroll Outward</h3><p>If your stock leatherette pads are still intact—such as when swapping to Logitech's included velour spares—hook two fingers inside the ear opening and gently pull the cushion away from the driver baffle near the 6 o'clock bottom notch. Avoid yanking only on delicate surface pleather; grip down at the firm stitched base so the rear TPU flange slides out of the recessed groove smoothly without stretching or tearing.</p><h3>2. Inspect and Clear the Perimeter Groove</h3><p>Once the pad lifts away, run a dry cotton swab or corner of a microfiber cloth through the empty 1.5 mm perimeter track to clear lint, hair, and dried skin flakes. Do not poke sharp metal pins into the fabric grille covering the 50 mm Pro-G or graphene transducer.</p>"
+    },
+    {
+      "id": "installing-new-flange-into-groove",
+      "heading": "Feeding & Tucking the Replacement Flange 360°",
+      "html": "<p>Whether you are mounting Logitech's thin velour spares or a thicker cooling-gel upgrade, two installation methods make seating the flange effortless without kinking the backing collar:</p><h3>Method A: Bottom Slot Thread-In (Best for Thin Stock Spares)</h3><p>Locate the small wider feed slot along the bottom 6 o'clock track (present on most G Pro X cups). Tuck ~20 mm of the pad's rear flange into that notch, then rotate the entire cushion slowly clockwise—feeding the lip into the groove like threading a key onto a split keyring—until the full oval wraps home.</p><h3>Method B: Top-Down Perimeter Tuck (Best for Thick Cooling Gel)</h3><p>Stiffer 23–25 mm aftermarket pads such as Wicked Cushions WC FreeZe or Misodiko Cooling Gel often resist rotating cleanly around the bottom slot. Instead, tuck the 12 o'clock top section of the mounting lip directly into the upper track, hold it steady with one thumb, and press the remaining flange inward along both sides down to 6 o'clock. For the final tight 20%, slide a dull plastic gift card or nylon spudger gently along the groove behind the lip to tuck it flat.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> Cold aftermarket PU skirts feel noticeably stiffer straight out of a winter shipping box. Hold the rear mounting flange between your palms for 30 seconds before installing—warming the TPU skirt makes it flex smoothly into the G Pro X groove with half the thumb effort.</div>"
+    },
+    {
+      "id": "leatherette-vs-velour-vs-gel",
+      "heading": "Stock Leatherette vs. Spare Velour vs. Cooling Gel",
+      "html": "<p>Because Logitech ships both leatherette and velour cushions inside the G Pro X box, many players wonder how they stack up against modern cooling-gel upgrades—a thermal trade-off we broke down in detail in our <a href=\"/cooling-gel-vs-sports-mesh-vs-velour-skin-temperature\">cooling gel vs. sports mesh vs. velour comparison</a>.</p><ul><li><strong>Stock Leatherette:</strong> Best for noisy LAN events or loud PC fans where sealed passive isolation keeps sub-bass explosions punchy, though it warms up fast and typically peels within 18 months.</li><li><strong>Included Spare Velour:</strong> Much cooler against bare skin and forgiving over glasses arms, at the cost of lighter sub-100 Hz thump and audible room-noise bleed.</li><li><strong>Cooling Gel Hybrids (WC FreeZe / Misodiko):</strong> Combine cool-touch top fabric with sealed PU sidewalls and deeper 50 kg/m³ foam—keeping closed-back bass punch intact like esports headsets in our <a href=\"/best-razer-blackshark-v2-pro-replacement-ear-pads\">Razer BlackShark V2 Pro guide</a> while outlasting stock pleather seams.</li></ul>"
+    },
+    {
+      "id": "gprox-post-swap-checklist",
+      "heading": "Post-Swap Alignment & Care Checklist",
+      "html": "<p>Finish every G Pro X or G Pro X 2 cushion swap with a quick 30-second inspection:</p><ul><li><strong>Check Inner Oval Symmetry:</strong> Ensure the stitched seam sits upright and centered vertically rather than twisted 15 degrees, especially if your aftermarket pads use contoured thicker foam at the rear jawline.</li><li><strong>Pinch-Test the Perimeter Track:</strong> Run a fingertip around the outer seam where cushion meets housing; zero glossy backing flange should remain visible outside the groove.</li><li><strong>Keep Spares Dust-Free:</strong> Store your unused stock leatherette or velour pair flat in a zip pouch away from direct sunlight so the foam doesn't dry out or take a permanent crease.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "gprox-wc-freeze",
+      "badge": "Best Cooling Upgrade",
+      "title": "Wicked Cushions WC FreeZe Logitech G Pro X",
+      "brand": "Wicked Cushions",
+      "subtitle": "24 mm cooling-gel cushions with stitched seams and extra ear-tip clearance",
+      "features": [
+        "Fits G Pro X, G Pro X Wireless, and G Pro X 2 Lightspeed cleanly",
+        "Sealed PU sidewalls preserve tight closed-back gaming bass",
+        "Deeper 50 kg/m³ foam prevents ears from brushing the driver grille"
+      ],
+      "queryUS": "Wicked Cushions WC FreeZe Logitech G Pro X",
+      "queryES": "Wicked Cushions WC FreeZe Logitech G Pro X",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "gprox-misodiko-gel",
+      "badge": "Value Cooling Pick",
+      "title": "Misodiko Cooling Gel G Pro X",
+      "brand": "Misodiko",
+      "subtitle": "Ice-silk gel ear pads engineered for the Logitech G Pro X perimeter groove",
+      "features": [
+        "Cool-touch gel surface cuts sweat during marathon ranked sessions",
+        "Flexible rear skirt feeds cleanly into the 1.5 mm cup channel",
+        "Affordable upgrade over flaky factory leatherette cushions"
+      ],
+      "queryUS": "Misodiko Cooling Gel Ear Pads Logitech G Pro X",
+      "queryES": "Misodiko almohadillas gel frio Logitech G Pro X",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "gprox-ifixit-tool",
+      "badge": "Helpful Tuck Tool",
+      "title": "iFixit Nylon Pry Spudger Set",
+      "brand": "iFixit",
+      "subtitle": "Rounded non-marring nylon tools for seating stiff aftermarket skirts",
+      "features": [
+        "Guides thick cooling-gel flanges smoothly into tight G Pro X tracks",
+        "Safe against brushed aluminum forks and driver baffle rims",
+        "Eliminates sore thumbs when swapping multiple cushion pairs"
+      ],
+      "queryUS": "iFixit Nylon Spudger Opening Tool",
+      "queryES": "iFixit herramienta nylon spudger",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do Logitech G Pro X ear pads fit the Logitech G Pro X 2 Lightspeed?",
+      "answer": "Yes. Logitech kept the exact same ~98 × 78 mm oval earcup perimeter dimensions and recessed lip-groove channel from the original wired G Pro X and G Pro X Wireless through the G Pro X 2 Lightspeed, so stock velour, leatherette, and aftermarket cooling-gel pads swap seamlessly across all three."
+    },
+    {
+      "question": "Should I use the included velour pads or leatherette pads on the Logitech G Pro X?",
+      "answer": "Use the stock leatherette pads if you play in a noisy room or want maximum sub-100 Hz bass punch and passive isolation. Switch to the included velour pads if your ears overheat quickly or you wear thick glasses, accepting roughly 2–3 dB lighter low-end bass and slightly more ambient fan noise."
+    },
+    {
+      "question": "Why is the replacement pad flange so hard to tuck into the G Pro X groove?",
+      "answer": "Aftermarket cooling-gel cushions like WC FreeZe use thicker, stiffer TPU backing skirts that feel tight when cold. Warming the mounting skirt in your hands for 30 seconds, anchoring 12 o'clock first, and sliding a rounded nylon spudger or thin plastic card around the final bottom curve makes seating effortless."
+    }
+  ]
+}

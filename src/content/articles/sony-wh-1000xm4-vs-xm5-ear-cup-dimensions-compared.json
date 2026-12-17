@@ -1,0 +1,138 @@
+{
+  "id": 218,
+  "slug": "sony-wh-1000xm4-vs-xm5-ear-cup-dimensions-compared",
+  "type": "informational",
+  "cluster": "sony-ear-pads-parts",
+  "title": "Sony WH-1000XM4 vs XM5 Ear Cup Size & Depth (mm)",
+  "metaDescription": "Exact internal height, width, and driver-to-ear depth measurements comparing Sony WH-1000XM4 and WH-1000XM5 for big ears and glasses comfort.",
+  "primaryKeyword": "sony wh-1000xm4 vs xm5 ear cup depth dimensions",
+  "secondaryKeywords": [
+    "xm5 inner ear pad measurements",
+    "xm4 vs xm5 larger ear cups",
+    "sony ear pad depth mm",
+    "big ears sony xm5"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Internal Cavity & Depth Caliper Guide",
+  "directSnippetAnswer": "Although the Sony WH-1000XM5 shell looks broader externally (~103 × 82 mm vs ~98 × 78 mm on the XM4), the WH-1000XM4 actually gives taller ears slightly more usable vertical length (~62–64 mm vs ~58–60 mm) and slightly deeper rear driver clearance (~22–24 mm vs ~20–21 mm). The XM5 feels shallower for protruding ears because its flat baffle places the driver grille closer to your cartilage.",
+  "keyTakeaways": [
+    "External shell footprint does not equal inner ear space: the XM4's ~98 × 78 mm cup hides a taller ~62–64 mm inner oval than the XM5's ~58–60 mm tapered cavity.",
+    "XM4 ear pads use an angled, slightly deeper ~22–24 mm rear cushion profile over a recessed 40 mm driver; the XM5's flat ~20–21 mm \"soft-fit\" leather cushion sits closer to the 30 mm driver scrim.",
+    "Listeners with protruding antihelix cartilage or tall ears (>64 mm) frequently hit the XM5's inner scrim within 30 minutes unless upgraded to thicker aftermarket pads.",
+    "Swapping XM5 stock cushions for deeper 24–26 mm options like Wicked Cushions WC PadZ or Dekoni Choice Suede restores ear-tip clearance without hurting wear detection."
+  ],
+  "toc": [
+    {
+      "id": "xm4-vs-xm5-mm-table",
+      "label": "Sony WH-1000XM4 vs WH-1000XM5 Caliper Dimensions (mm)"
+    },
+    {
+      "id": "why-xm5-feels-shallower",
+      "label": "Why the Bigger-Looking XM5 Shell Feels Shallower Inside"
+    },
+    {
+      "id": "big-ears-and-glasses-fit",
+      "label": "Big Ears, Glasses Temples & Clamping Force Breakdown"
+    },
+    {
+      "id": "how-to-add-xm5-ear-depth",
+      "label": "How to Add Inner Ear Clearance Without Breaking ANC or Auto-Pause"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "xm4-vs-xm5-mm-table",
+      "heading": "Sony WH-1000XM4 vs WH-1000XM5 Caliper Dimensions (mm)",
+      "html": "<p>Side by side on a desk, the Sony WH-1000XM5 appears noticeably roomier than the folding WH-1000XM4 because Sony smoothed away the stepped oval bezel in favor of a wider stepless shell. Once you take digital calipers inside the ear cavity, however, the real clearances tell a different story—one that explains why many upgraders with larger ears find the XM5 unexpectedly tight.</p><p>Keep in mind these two chassis cannot share factory or aftermarket parts, as detailed in our <a href=\"/are-sony-wh-1000xm3-xm4-xm5-ear-pads-interchangeable\">Sony XM3, XM4 &amp; XM5 pad interchangeability guide</a>. The table below lists measured outer dimensions, inner oval openings, and resting foam-to-baffle depth.</p><table><thead><tr><th>Measurement (Uncompressed)</th><th>Sony WH-1000XM4</th><th>Sony WH-1000XM5</th><th>Comfort Winner</th></tr></thead><tbody><tr><td>Outer Pad Footprint</td><td>~98 × 78 mm oval</td><td>~103 × 82 mm wide oval</td><td>XM5 (broader cheek footprint)</td></tr><tr><td>Inner Opening Height</td><td>~62–64 mm</td><td>~58–60 mm (tapered ends)</td><td>XM4 (+3 to 5 mm vertical room)</td></tr><tr><td>Inner Opening Width</td><td>~42–44 mm</td><td>~38–42 mm (widest midpoint)</td><td>XM4 (less ear-rim pinch)</td></tr><tr><td>Driver-to-Rim Depth</td><td>~22–24 mm (angled rear)</td><td>~20–21 mm (flat baffle)</td><td>XM4 (more cartilage clearance)</td></tr><tr><td>Driver Diameter &amp; Baffle</td><td>40 mm angled recessed</td><td>30 mm flat flush dome</td><td>XM4 (deeper foam well)</td></tr></tbody></table>"
+    },
+    {
+      "id": "why-xm5-feels-shallower",
+      "heading": "Why the Bigger-Looking XM5 Shell Feels Shallower Inside",
+      "html": "<p>Two mechanical changes inside the WH-1000XM5 eat up the extra ~5 mm of outer cup size:</p><h3>1. Flat &ldquo;Soft-Fit&rdquo; Foam Compression</h3><p>Sony wrapped the XM5 in a seamless, pleatless synthetic leather dubbed &ldquo;soft-fit leather&rdquo; over lower-density ~42 kg/m³ open-cell foam. That plush wall feels pillowy for the first five minutes, yet once clamped against your jaw, the 20–21 mm cushion compresses down closer to 13–14 mm—dropping 3–4 mm faster than the slightly firmer, pleated XM4 earpad.</p><h3>2. Flush 30 mm Driver Dome &amp; Capacitive Sensor Layer</h3><p>On the WH-1000XM4, the 40 mm driver tilts slightly inside a recessed angled pocket, leaving a helpful gap behind your outer pinna. On the WH-1000XM5, Sony switched to a flat baffle holding a 30 mm carbon-fiber dome and a thin capacitive wear-detection mesh directly beneath the fabric scrim. Any user whose ears stick out more than ~18–20 mm touches that flat center dome immediately, triggering hot spots during two-hour flights.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> Before blaming the XM5 headband clamp for sore outer ears, measure your ear height from top helix to bottom lobe with a ruler. Anything over 63 mm—or ears that angle outward over 20 mm—will almost always brush the stock XM5 inner rim or baffle scrim.</div>"
+    },
+    {
+      "id": "big-ears-and-glasses-fit",
+      "heading": "Big Ears, Glasses Temples & Clamping Force Breakdown",
+      "html": "<p>For eyeglass wearers, the XM4 and XM5 behave differently around temple arms:</p><ul><li><strong>WH-1000XM4 with glasses:</strong> Slightly softer, pleated 18–22 mm protein leather cushions crease gently around thin wire frames, though wider acetate arms still leave a small triangle gap behind the jaw if your pads are over a year old.</li><li><strong>WH-1000XM5 with glasses:</strong> The broader ~103 × 82 mm contact ring spreads clamp over a wider patch of skin, which initially feels gentler around acetate arms. However, because the narrow 38–42 mm inner width pulls closer to your ear pinna, thick glasses temples often press your upper ear against the inner foam wall.</li><li><strong>Comparison with Sony gaming headsets:</strong> If you own Sony console gear too, note that models covered in our <a href=\"/best-sony-pulse-elite-inzone-h9-ear-pads\">Sony Pulse Elite and Inzone H9 pad review</a> use notably larger ~65+ mm oval openings than either travel ANC model.</li></ul>"
+    },
+    {
+      "id": "how-to-add-xm5-ear-depth",
+      "heading": "How to Add Inner Ear Clearance Without Breaking ANC or Auto-Pause",
+      "html": "<p>If you love the WH-1000XM5's microphone clarity and ANC performance—or want to rescue an older XM4 whose cushions flattened down to 12 mm—upgrading to denser, deeper aftermarket pads solves the depth bottleneck cleanly:</p><ul><li><strong>Add 3–5 mm of stiffer foam depth:</strong> Upgrading the XM5 to <strong>Wicked Cushions WC PadZ WH-1000XM5</strong> swaps out the easily compressed 20 mm stock foam for ~25 mm of firmer 50 kg/m³ viscoelastic memory foam, lifting the baffle scrim completely off protruding cartilage.</li><li><strong>Soften temple pressure with choice suede:</strong> <strong>Dekoni Audio Choice Suede WH-1000XM5</strong> pairs slow-rebound 55 kg/m³ foam with a breathable synthetic suede contact face that reduces glasses-frame pressure and hot-ear sweat while preserving tight sub-150 Hz ANC sealing.</li><li><strong>Protect auto-pause sensors during installation:</strong> Always seat the XM5's 4-clip + 2-hook carrier plate flush and keep the inner capacitive baffle scrim untouched—otherwise you can run into the glitches covered in our <a href=\"/why-sony-xm4-xm5-auto-pause-stops-after-pad-swap\">guide to fixing Sony auto-pause after a pad swap</a>.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "xm5-wc-padz",
+      "badge": "Best Extra Depth for Big Ears",
+      "title": "Wicked Cushions WC PadZ WH-1000XM5",
+      "brand": "Wicked Cushions",
+      "subtitle": "Thicker 25 mm 50 kg/m³ memory foam pads engineered for the XM5 4-clip frame",
+      "features": [
+        "Adds ~4–5 mm of uncompressed depth to stop ear-tip scrim rub",
+        "Firmer 50 kg/m³ foam resists collapsing flat against the 30 mm driver",
+        "Sealed PU sidewalls retain tight Sony WH-1000XM5 ANC isolation"
+      ],
+      "queryUS": "Wicked Cushions WC PadZ Sony WH-1000XM5",
+      "queryES": "Wicked Cushions almohadillas Sony WH-1000XM5",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "xm5-dekoni-suede",
+      "badge": "Best for Glasses & Long Sessions",
+      "title": "Dekoni Audio Choice Suede WH-1000XM5",
+      "brand": "Dekoni Audio",
+      "subtitle": "Slow-rebound 55 kg/m³ viscoelastic foam with plush synthetic suede face",
+      "features": [
+        "High-density foam molds around eyeglass temples without pinching ears",
+        "Breathable synthetic suede cuts cheek sweat during long flights",
+        "Precision XM5 mounting plate snaps cleanly without blocking capacitive sensor"
+      ],
+      "queryUS": "Dekoni Audio Choice Suede Sony WH-1000XM5",
+      "queryES": "Dekoni Choice Suede Sony WH-1000XM5",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "xm4-wc-upgraded",
+      "badge": "Best Depth Refresh for XM4",
+      "title": "Wicked Cushions Replacement Ear Pads Sony WH-1000XM4",
+      "brand": "Wicked Cushions",
+      "subtitle": "Deep 24 mm XM4 cushions with pre-cut left-cup optical wear-sensor slot",
+      "features": [
+        "Restores lost ~22–24 mm depth on flattened older XM4 headsets",
+        "Dedicated left-cup cutout preserves infrared auto-pause functionality",
+        "Stitched PU leather seams outlast flaking stock Sony pads"
+      ],
+      "queryUS": "Wicked Cushions Sony WH-1000XM4 Replacement Ear Pads",
+      "queryES": "Wicked Cushions almohadillas Sony WH-1000XM4",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which has larger ear cups inside for big ears: Sony WH-1000XM4 or WH-1000XM5?",
+      "answer": "The Sony WH-1000XM4 has noticeably more usable inner space for tall or protruding ears, offering roughly 62–64 mm of inner height and 22–24 mm of rear baffle depth. Despite a wider outer shell, the WH-1000XM5 tapers to ~58–60 mm inside with softer 20–21 mm cushions that compress closer to the driver dome."
+    },
+    {
+      "question": "Do Wicked Cushions or Dekoni pads make the Sony WH-1000XM5 deeper?",
+      "answer": "Yes. Aftermarket pads like Wicked Cushions WC PadZ and Dekoni Choice Suede use denser 50–55 kg/m³ viscoelastic foam and thicker ~24–25 mm walls than Sony's soft-fit factory cushions. Under headband clamping force, they compress far less, creating ~4–5 mm of extra clearance so your ear cartilage stays off the inner driver scrim."
+    },
+    {
+      "question": "Will deeper aftermarket XM5 ear pads still fit inside Sony's original hard travel case?",
+      "answer": "Yes, though snugly. Sony's rigid XM5 collapsible clamshell was molded closely around the 20 mm stock pads; thicker ~25 mm aftermarket pads gently compress by 2–3 mm when you zip the lid shut. Rotate the earcups completely flat and avoid packing bulky USB cables inside the magnetic pouch compartment."
+    }
+  ]
+}

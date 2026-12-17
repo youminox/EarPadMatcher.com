@@ -1,0 +1,147 @@
+{
+  "id": 52,
+  "slug": "are-sennheiser-hd-559-560s-569-598-599-pads-compatible",
+  "type": "informational",
+  "cluster": "sennheiser-audiophile-pads",
+  "title": "Sennheiser HD 500-Series Ear Pad Compatibility Matrix",
+  "metaDescription": "Verify exact cross-compatibility across Sennheiser HD 518, 558, 559, 560S, 569, 579, 598, and 599 — plus how closed-back HD 569 pads differ acoustically.",
+  "primaryKeyword": "are sennheiser hd 559 560s 598 599 pads compatible",
+  "secondaryKeywords": [
+    "do hd 599 pads fit hd 560s",
+    "sennheiser hd 598 vs 560s pads",
+    "500 series pad chart",
+    "hd 569 vs 599 cushions"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "heroImage": null,
+  "heroImageAlt": null,
+  "mountingBadge": "Oval Snap-In Carrier Ring",
+  "directSnippetAnswer": "Yes—physically, Sennheiser HD 518, HD 558, HD 559, HD 560S, HD 569, HD 579, HD 598, and HD 599 all share the same ~108 × 84 mm oval snap-in mounting ring, so their pads click onto any cup in that group. Acoustically, closed-back HD 569 pads and open-back velour pads are NOT interchangeable without altering bass and treble.",
+  "keyTakeaways": [
+    "Every modern 500-series Sennheiser (HD 518, 558, 559, 560S, 569, 579, 598, 599) uses an identical ~108 × 84 mm rigid plastic snap-in carrier ring with perimeter locking tabs.",
+    "Putting open-back velour HD 599 or HD 560S pads onto a closed-back HD 569 or HD 598 CS causes a massive 5–7 dB sub-bass drop because porous velour vents cup pressure.",
+    "Even among open-back models, OEM HD 560S velour uses slightly firmer foam and denser acoustic weave than softer HD 599/598 velour—swapping them shifts 4–6 kHz upper midrange clarity.",
+    "Older Sennheiser HD 600, HD 650, and HD 6XX headphones use a completely different snap-ring geometry and cannot share pads with the 500 series."
+  ],
+  "toc": [
+    {
+      "id": "hd500-compatibility-matrix",
+      "label": "Complete Sennheiser HD 500-Series Pad Compatibility Matrix"
+    },
+    {
+      "id": "shared-oval-snap-ring",
+      "label": "Why All 500-Series Cups Snap Together Mechanically"
+    },
+    {
+      "id": "hd560s-vs-hd599-vs-hd569-acoustics",
+      "label": "Acoustic Differences: HD 560S vs HD 599 vs Closed-Back HD 569"
+    },
+    {
+      "id": "models-that-do-not-fit",
+      "label": "Sennheiser Models That Do NOT Share 500-Series Rings"
+    },
+    {
+      "id": "ordering-right-500-pad-checklist",
+      "label": "Checklist Before Ordering 500-Series Cushions"
+    },
+    {
+      "id": "faq",
+      "label": "Frequently Asked Questions"
+    }
+  ],
+  "comparisonTable": null,
+  "reviewedProducts": [],
+  "sections": [
+    {
+      "id": "hd500-compatibility-matrix",
+      "heading": "Complete Sennheiser HD 500-Series Pad Compatibility Matrix",
+      "html": "<p>Across more than a decade of audiophile and studio releases, Sennheiser kept the exact same ergonomic earcup shell across its E.A.R. (Ergonomic Acoustic Refinement) 500-series lineup. That mechanical consistency makes finding replacement parts easy, yet online product titles often omit newer models like the HD 560S or closed-back HD 569.</p><p>The matrix below verifies both physical snap-ring fitment and acoustic matching across every model in the modern 500-series family.</p><table><thead><tr><th>Sennheiser Model</th><th>Cup Type</th><th>Physical Ring Fit</th><th>OEM Cushion Material &amp; Acoustic Role</th></tr></thead><tbody><tr><td>HD 518 / HD 558 / HD 559</td><td>Open-back</td><td>108 × 84 mm oval snap ring (identical)</td><td>Porous black velour; balanced open venting</td></tr><tr><td>HD 560S</td><td>Open-back (reference)</td><td>108 × 84 mm oval snap ring (identical)</td><td>Denser acoustic velour + firmer foam for linear bass/treble</td></tr><tr><td>HD 579 / HD 598 / HD 598 SE</td><td>Open-back</td><td>108 × 84 mm oval snap ring (identical)</td><td>Plush brown or black velour; warm open-back damping</td></tr><tr><td>HD 599 / HD 599 SE</td><td>Open-back</td><td>108 × 84 mm oval snap ring (identical)</td><td>Soft beige/black velour; identical mount to HD 598</td></tr><tr><td>HD 569 / HD 598 CS</td><td>Closed-back</td><td>108 × 84 mm oval snap ring (identical)</td><td>Microfiber/leatherette sealed-back pad (traps sub-bass)</td></tr></tbody></table>"
+    },
+    {
+      "id": "shared-oval-snap-ring",
+      "heading": "Why All 500-Series Cups Snap Together Mechanically",
+      "html": "<p>Pop a worn cushion off an HD 598 and hold it beside a fresh pad pulled from an HD 560S: both cushions are pre-mounted onto a rigid ~108 × 84 mm oval plastic carrier ring featuring spaced locking tabs along the rear rim. Because Sennheiser retained the same angled baffle plate and ~68 × 43 mm inner ear opening across the HD 518, 558, 559, 560S, 569, 579, 598, and 599, any third-party or OEM ring built for one model clicks cleanly onto the locking posts of the others.</p><p>When swapping pads, line up the oval ring gently over the baffle hooks and press around the perimeter until you hear crisp clicks—following the exact technique detailed in our <a href=\"/how-to-replace-sennheiser-hd-599-hd-560s-ear-pads\">Sennheiser HD 599 and HD 560S pad replacement guide</a>. Note that Sennheiser's gaming cousins built on the same chassis—such as the PC 373D, Game One, Game Zero, and Drop PC38X—also share this oval snap-ring footprint, though gaming headsets sometimes ship with sealed leatherette instead of velour.</p>"
+    },
+    {
+      "id": "hd560s-vs-hd599-vs-hd569-acoustics",
+      "heading": "Acoustic Differences: HD 560S vs HD 599 vs Closed-Back HD 569",
+      "html": "<p>Physical snap fit does not mean identical sound. As we explain in our guide on <a href=\"/how-ear-pad-material-changes-headphone-sound-signature\">how ear pad material alters bass, treble, and soundstage</a>, pad weave density and rear sealing act as the primary acoustic tuning network behind an angled Sennheiser driver.</p><h3>Open-Back Velour Variations (HD 560S vs HD 599)</h3><p>Although genuine HD 599 and HD 560S cushions look nearly identical in photos, Sennheiser specifies slightly firmer foam and a tighter acoustic cloth density on the reference HD 560S pad. Installing softer, fluffier HD 599 velour pads (or plush Dekoni Choice Suede) onto an HD 560S adds ~1.5 dB of mid-bass warmth and softens the 4.5–6 kHz analytical bite slightly. Conversely, putting genuine HD 560S pads onto an HD 599 tightens bloated 150 Hz warmth for cleaner vocal separation.</p><h3>The Closed-Back HD 569 &amp; HD 598 CS Trap</h3><p>Closed-back HD 569 and HD 598 CS headphones rely on an airtight rear liner behind their microfiber/leatherette pads to sustain 30–80 Hz sub-bass and block office noise. If you snap porous open-back HD 599 velour pads onto an HD 569, air leaks directly through the foam pores, dropping sub-bass by 5–7 dB and turning vocals thin and hollow. Keep closed-back pads on closed-back cups unless you deliberately want a bright, bass-light sound.</p><div class=\"pro-tip\"><strong>Technician Tip:</strong> Look closely at the back of your pad's carrier plate before installing. Open-back OEM pads show exposed foam or breathable mesh behind the ring, whereas closed-back HD 569 pads have a continuous solid vinyl or sealed plastic barrier wrapping the cushion core.</div>"
+    },
+    {
+      "id": "models-that-do-not-fit",
+      "heading": "Sennheiser Models That Do NOT Share 500-Series Rings",
+      "html": "<p>Before clicking checkout, make sure you do not confuse the 500 series with Sennheiser's 600-series reference family or older vintage platforms:</p><ul><li><strong>HD 600, HD 650, HD 660S, HD 660S2 &amp; HD 6XX:</strong> These flagship models use a taller, narrower oval snap frame (~105 × 81 mm with different perimeter lip channels) covered in our <a href=\"/best-sennheiser-hd-600-hd-650-hd-6xx-ear-pads\">Sennheiser HD 600, 650 &amp; 6XX ear pad review</a>—zero cross-fit with 500-series rings.</li><li><strong>HD 555 &amp; HD 595 (Older Generation):</strong> While visually close in cup shape, older HD 555/595 pads attach with an adhesive-backed or slightly altered rear plate rather than modern 598/599 snap tabs, though some aftermarket universal 500-series rings bridge the gap if specified.</li><li><strong>Closed Studio Monitors (HD 280 Pro / HD 380 Pro):</strong> Unlike Sennheiser's rigid snap plates, these clamp via flexible stretch skirts around a perimeter lip groove—the same style used on many closed studio monitors.</li></ul>"
+    },
+    {
+      "id": "ordering-right-500-pad-checklist",
+      "heading": "Checklist Before Ordering 500-Series Cushions",
+      "html": "<p>Follow these three quick checks to guarantee a hassle-free swap:</p><ul><li><strong>Match Acoustic Design First:</strong> Buy open-weave velour for HD 518/558/559/560S/579/598/599, and sealed-back microfiber or suede/leatherette only for HD 569/598 CS.</li><li><strong>Verify Pre-Mounted Plastic Rings:</strong> Always purchase cushions that already include the rigid oval snap ring pre-glued to the pad—reusing and re-gluing bare replacement pads onto cracked OEM plastic rings rarely lasts.</li><li><strong>Watch Foam Firmness on HD 560S:</strong> If you mix music on the HD 560S, stick to genuine Sennheiser OEM pads so your 100 Hz–6 kHz reference curve stays calibrated.</li></ul>"
+    }
+  ],
+  "amazonRecommendations": [
+    {
+      "id": "senn500-oem-velour",
+      "badge": "Reference OEM Pick",
+      "title": "Sennheiser Genuine Velour Pads (HD 599 / HD 560S / HD 598)",
+      "brand": "Sennheiser",
+      "subtitle": "Factory oval snap-ring velour cushions preserving exact open-back tonal balance",
+      "features": [
+        "Pre-mounted rigid 108 × 84 mm snap ring clicks cleanly onto all open 500-series cups",
+        "Calibrated velour acoustic impedance keeps HD 560S/599 frequency curves accurate",
+        "Breathable soft velour prevents heat buildup during long studio mixes"
+      ],
+      "queryUS": "Sennheiser Genuine Replacement Ear Pads HD 599 HD 560S HD 598",
+      "queryES": "Sennheiser almohadillas originales terciopelo HD 599 HD 560S",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "senn500-dekoni-suede",
+      "badge": "Best Comfort Upgrade",
+      "title": "Dekoni Audio Choice Suede (HD 598 / HD 599 / HD 560S)",
+      "brand": "Dekoni Audio",
+      "subtitle": "Plush synthetic suede + 55 kg/m³ viscoelastic foam with pre-attached snap ring",
+      "features": [
+        "Dense slow-rebound foam outlasts OEM sponge by years",
+        "Soft synthetic suede tames sharp 5 kHz treble glare slightly",
+        "Includes integrated 500-series snap-in mounting plate"
+      ],
+      "queryUS": "Dekoni Audio Choice Suede Sennheiser HD 598 HD 599 HD 560S",
+      "queryES": "Dekoni Choice Suede almohadillas Sennheiser HD 598 HD 599",
+      "ctaLabel": "Check Price on Amazon"
+    },
+    {
+      "id": "senn500-hd569-sealed",
+      "badge": "For Closed-Back HD 569",
+      "title": "Geekria Protein Leather / Suede Pads for Sennheiser HD 569 & 598 CS",
+      "brand": "Geekria",
+      "subtitle": "Sealed-back 500-series snap-ring cushions built to preserve closed-back bass",
+      "features": [
+        "Sealed interior barrier maintains 30–80 Hz sub-bass on HD 569",
+        "Pre-installed oval snap frame clicks onto all 500-series housings",
+        "Soft memory foam improves passive isolation in shared offices"
+      ],
+      "queryUS": "Geekria Replacement Ear Pads Sennheiser HD 569 HD 598 CS",
+      "queryES": "Geekria almohadillas Sennheiser HD 569 HD 598 CS",
+      "ctaLabel": "Check Price on Amazon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do Sennheiser HD 599 ear pads fit the HD 560S without modification?",
+      "answer": "Yes. Both the Sennheiser HD 599 and HD 560S share identical ~108 × 84 mm oval snap-in mounting rings, so they click on identically. Just keep in mind that softer HD 599 velour pads warm up the HD 560S's mid-bass slightly (~1–1.5 dB) and soften upper-mid treble compared with stock HD 560S OEM cushions."
+    },
+    {
+      "question": "Can I put velour HD 598 or HD 599 pads onto a closed-back HD 569?",
+      "answer": "They will snap onto the HD 569 plastic frame physically, but we advise against it. Porous open-back velour leaks sub-bass pressure out of a closed-back housing, cutting low-end weight by 5–7 dB and hurting passive noise isolation. Use sealed-back microfiber or protein-leather pads on the HD 569."
+    },
+    {
+      "question": "Will Sennheiser HD 600 or HD 650 pads fit the HD 560S or HD 599?",
+      "answer": "No. The Sennheiser HD 600, HD 650, HD 660S, and Drop HD 6XX use a completely different snap-in ring geometry and smaller baffle lip than the 500 series. Always verify that replacement pads explicitly list HD 518, 558, 559, 560S, 569, 579, 598, or 599."
+    }
+  ]
+}
