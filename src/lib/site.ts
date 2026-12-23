@@ -5,7 +5,7 @@ export const SITE_TAGLINE = "Headphone Ear Pad Fit Finder, Acoustic Guides & Rep
 export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
 export const LAUNCH_DATE = "2026-12-17";
 
-export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_NAME = "CARLOS EDEN LINGAN BORJA";
 export const OWNER_LOCATION = "Lima, Peru";
 export const OWNER_EMAIL = "info@charlielingan.com";
 

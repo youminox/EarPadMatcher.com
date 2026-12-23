@@ -43,6 +43,12 @@ export async function GET(
         priority: "0.85",
       });
     }
+    urls.push({
+      loc: `${SITE_URL}/carlos-eden-lingan-borja`,
+      lastmod: "2026-12-23",
+      changefreq: "monthly",
+      priority: "0.7",
+    });
     for (const p of ["/about", "/affiliate-disclosure", "/privacy-policy", "/terms-of-service", "/legal-notice"]) {
       urls.push({
         loc: `${SITE_URL}${p}`,

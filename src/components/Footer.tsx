@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CLUSTERS, OWNER_EMAIL, OWNER_LOCATION, OWNER_NAME, SITE_DOMAIN } from "@/lib/site";
+import { CLUSTERS, OWNER_EMAIL, OWNER_LOCATION, SITE_DOMAIN } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -54,6 +54,11 @@ export default function Footer() {
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               <li>
+                <Link href="/carlos-eden-lingan-borja" className="transition hover:text-violet-300">
+                  Website Ownership
+                </Link>
+              </li>
+              <li>
                 <Link href="/about" className="transition hover:text-violet-300">
                   About Us &amp; Testing Methodology
                 </Link>
@@ -87,13 +92,25 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
-          <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Operated by {OWNER_NAME} ({OWNER_LOCATION}). Contact:{" "}
-            <a href={`mailto:${OWNER_EMAIL}`} className="text-slate-300 hover:text-violet-300">
-              {OWNER_EMAIL}
-            </a>
-          </p>
+        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
+          <div className="space-y-1">
+            <p className="text-slate-300">
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja"
+                className="font-semibold text-violet-300 underline decoration-violet-400/50 underline-offset-4 transition hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
+            </p>
+            <p>
+              © {new Date().getFullYear()} {SITE_DOMAIN} ({OWNER_LOCATION}) · Contact:{" "}
+              <a href={`mailto:${OWNER_EMAIL}`} className="text-slate-300 hover:text-violet-300">
+                {OWNER_EMAIL}
+              </a>
+            </p>
+          </div>
           <p>All brand names &amp; headphone trademarks belong to their respective owners.</p>
         </div>
       </div>
