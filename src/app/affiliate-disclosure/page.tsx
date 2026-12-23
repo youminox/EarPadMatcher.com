@@ -22,7 +22,7 @@ export default function AffiliateDisclosurePage() {
         </p>
         <h2>How Our Affiliate Links Work</h2>
         <ul>
-          <li>All outbound product links to Amazon carry <code>rel=&quot;nofollow sponsored&quot;</code> and open in a new tab.</li>
+          <li>All outbound product links to Amazon are clearly disclosed affiliate links and open in a new tab.</li>
           <li>Clicking an Amazon link and purchasing replacement ear pads, headbands, cables, or cases earns a small referral commission at <strong>zero additional cost</strong> to you.</li>
           <li>Product prices and availability on Amazon fluctuate frequently; the price displayed on Amazon at checkout always applies.</li>
           <li>Editorial recommendations are based on physical mounting compatibility, acoustic seal, material durability, and user feedback—not commission rates.</li>

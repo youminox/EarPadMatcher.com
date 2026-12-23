@@ -14,7 +14,7 @@ export default function Footer() {
               Independent US headphone replacement ear pad compatibility lab, acoustic comparison guides, and maintenance resource covering Sony, Bose, Apple, Beats, JBL, Sennheiser, Logitech, Razer, and HyperX.
             </p>
             <p className="mt-4 text-xs text-slate-500">
-              As an Amazon Associate, {SITE_DOMAIN} earns from qualifying purchases. Links to Amazon carry <code className="text-slate-400">rel=&quot;nofollow sponsored&quot;</code> at zero extra cost to you.
+              As an Amazon Associate, {SITE_DOMAIN} earns from qualifying purchases at no extra cost to you.
             </p>
           </div>
 
